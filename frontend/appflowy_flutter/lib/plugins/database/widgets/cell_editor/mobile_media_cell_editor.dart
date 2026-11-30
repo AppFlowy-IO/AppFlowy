@@ -27,8 +27,11 @@ class MobileMediaCellEditor extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    // the modal bottom sheet doesn't avoid the system navigation bar on its own
+    final bottomInset = MediaQuery.viewPaddingOf(context).bottom;
     return Container(
-      constraints: const BoxConstraints.tightFor(height: 420),
+      constraints: BoxConstraints.tightFor(height: 420 + bottomInset),
+      padding: EdgeInsets.only(bottom: bottomInset),
       child: BlocProvider.value(
         value: context.read<MediaCellBloc>(),
         child: BlocBuilder<MediaCellBloc, MediaCellState>(
