@@ -51,32 +51,37 @@ class _MobileSelectOptionEditorState extends State<MobileSelectOptionEditor> {
 
   @override
   Widget build(BuildContext context) {
+    // the modal bottom sheet doesn't avoid the system navigation bar on its own
+    final bottomInset = MediaQuery.viewPaddingOf(context).bottom;
     return ConstrainedBox(
-      constraints: const BoxConstraints.tightFor(height: 420),
-      child: BlocProvider(
-        create: (context) => SelectOptionCellEditorBloc(
-          cellController: widget.cellController,
-        ),
-        child: BlocBuilder<SelectOptionCellEditorBloc,
-            SelectOptionCellEditorState>(
-          builder: (context, state) {
-            return Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                const DragHandle(),
-                _buildHeader(context),
-                const Divider(height: 0.5),
-                Expanded(
-                  child: Padding(
-                    padding: EdgeInsets.symmetric(
-                      horizontal: showMoreOptions ? 0.0 : 16.0,
+      constraints: BoxConstraints.tightFor(height: 420 + bottomInset),
+      child: Padding(
+        padding: EdgeInsets.only(bottom: bottomInset),
+        child: BlocProvider(
+          create: (context) => SelectOptionCellEditorBloc(
+            cellController: widget.cellController,
+          ),
+          child: BlocBuilder<SelectOptionCellEditorBloc,
+              SelectOptionCellEditorState>(
+            builder: (context, state) {
+              return Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  const DragHandle(),
+                  _buildHeader(context),
+                  const Divider(height: 0.5),
+                  Expanded(
+                    child: Padding(
+                      padding: EdgeInsets.symmetric(
+                        horizontal: showMoreOptions ? 0.0 : 16.0,
+                      ),
+                      child: _buildBody(context),
                     ),
-                    child: _buildBody(context),
                   ),
-                ),
-              ],
-            );
-          },
+                ],
+              );
+            },
+          ),
         ),
       ),
     );

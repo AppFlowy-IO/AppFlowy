@@ -25,19 +25,24 @@ class _MobileChecklistCellEditScreenState
     extends State<MobileChecklistCellEditScreen> {
   @override
   Widget build(BuildContext context) {
+    // the modal bottom sheet doesn't avoid the system navigation bar on its own
+    final bottomInset = MediaQuery.viewPaddingOf(context).bottom;
     return ConstrainedBox(
-      constraints: const BoxConstraints.tightFor(height: 420),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
-          const DragHandle(),
-          Padding(
-            padding: const EdgeInsets.symmetric(horizontal: 8.0),
-            child: _buildHeader(context),
-          ),
-          const Divider(),
-          const Expanded(child: _TaskList()),
-        ],
+      constraints: BoxConstraints.tightFor(height: 420 + bottomInset),
+      child: Padding(
+        padding: EdgeInsets.only(bottom: bottomInset),
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            const DragHandle(),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8.0),
+              child: _buildHeader(context),
+            ),
+            const Divider(),
+            const Expanded(child: _TaskList()),
+          ],
+        ),
       ),
     );
   }
