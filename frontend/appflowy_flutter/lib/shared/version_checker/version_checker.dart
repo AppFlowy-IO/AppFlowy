@@ -60,6 +60,23 @@ class VersionChecker {
     return null;
   }
 
+  /// Fetches the latest release information and stores it in [ApplicationInfo],
+  /// so that [ApplicationInfo.isUpdateAvailable] reflects the newest release.
+  ///
+  /// Returns `false` if the latest version could not be determined, e.g. when
+  /// the feed URL is not set or the network request failed.
+  Future<bool> refreshLatestVersion() async {
+    final item = await checkForUpdateInformation();
+    if (item == null) {
+      return false;
+    }
+
+    ApplicationInfo.latestAppcastItem = item;
+    ApplicationInfo.latestVersionNotifier.value =
+        item.displayVersionString ?? '';
+    return true;
+  }
+
   /// For Windows and macOS, calling this API will trigger the auto updater to check for updates
   /// For Linux, it will open the official website in the browser if there is a new version
 

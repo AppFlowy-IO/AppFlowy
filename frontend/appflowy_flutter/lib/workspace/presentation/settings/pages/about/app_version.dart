@@ -1,7 +1,10 @@
 import 'package:appflowy/core/helpers/url_launcher.dart';
 import 'package:appflowy/generated/locale_keys.g.dart';
 import 'package:appflowy/shared/version_checker/version_checker.dart';
+import 'package:appflowy/startup/tasks/app_widget.dart';
 import 'package:appflowy/startup/tasks/device_info_task.dart';
+import 'package:appflowy/workspace/presentation/home/menu/sidebar/space/shared_widget.dart';
+import 'package:appflowy/workspace/presentation/widgets/dialogs.dart';
 import 'package:appflowy_backend/log.dart';
 import 'package:appflowy_ui/appflowy_ui.dart';
 import 'package:easy_localization/easy_localization.dart';
@@ -15,34 +18,120 @@ class SettingsAppVersion extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ApplicationInfo.isUpdateAvailable
-        ? const _UpdateAppSection()
-        : _buildIsUpToDate(context);
+    // Rebuild when the latest version changes, e.g. after the user manually
+    // checks for updates.
+    return ValueListenableBuilder<String>(
+      valueListenable: ApplicationInfo.latestVersionNotifier,
+      builder: (context, _, __) => ApplicationInfo.isUpdateAvailable
+          ? const _UpdateAppSection()
+          : _buildIsUpToDate(context),
+    );
   }
 
   Widget _buildIsUpToDate(BuildContext context) {
     final theme = AppFlowyTheme.of(context);
-    return Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
+    return Row(
       children: [
-        Text(
-          LocaleKeys.settings_accountPage_isUpToDate.tr(),
-          style: theme.textStyle.body.enhanced(
-            color: theme.textColorScheme.primary,
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                LocaleKeys.settings_accountPage_isUpToDate.tr(),
+                style: theme.textStyle.body.enhanced(
+                  color: theme.textColorScheme.primary,
+                ),
+              ),
+              VSpace(theme.spacing.s),
+              Text(
+                LocaleKeys.settings_accountPage_officialVersion.tr(
+                  namedArgs: {
+                    'version': ApplicationInfo.applicationVersion,
+                  },
+                ),
+                style: theme.textStyle.caption.standard(
+                  color: theme.textColorScheme.secondary,
+                ),
+              ),
+            ],
           ),
         ),
-        VSpace(theme.spacing.s),
-        Text(
-          LocaleKeys.settings_accountPage_officialVersion.tr(
-            namedArgs: {
-              'version': ApplicationInfo.applicationVersion,
-            },
-          ),
-          style: theme.textStyle.caption.standard(
-            color: theme.textColorScheme.secondary,
-          ),
-        ),
+        const _CheckForUpdatesButton(),
       ],
+    );
+  }
+}
+
+/// Lets the user manually check whether a newer version is available.
+class _CheckForUpdatesButton extends StatefulWidget {
+  const _CheckForUpdatesButton();
+
+  @override
+  State<_CheckForUpdatesButton> createState() => _CheckForUpdatesButtonState();
+}
+
+class _CheckForUpdatesButtonState extends State<_CheckForUpdatesButton> {
+  bool _isChecking = false;
+
+  @override
+  Widget build(BuildContext context) {
+    return OutlinedRoundedButton(
+      text: _isChecking
+          ? LocaleKeys.autoUpdate_checkingForUpdates.tr()
+          : LocaleKeys.autoUpdate_checkForUpdates.tr(),
+      margin: const EdgeInsets.symmetric(horizontal: 24, vertical: 8),
+      onTap: _isChecking ? null : _checkForUpdates,
+    );
+  }
+
+  Future<void> _checkForUpdates() async {
+    setState(() => _isChecking = true);
+    Log.info('[AutoUpdater] Manually checking for updates');
+
+    final success = await versionChecker.refreshLatestVersion();
+
+    // Refreshing the version may rebuild the parent and dispose this widget
+    // (the "up to date" section is replaced by the "update available" one),
+    // so don't rely on this widget being mounted from here on.
+    if (mounted) {
+      setState(() => _isChecking = false);
+    }
+
+    if (!success) {
+      showToastNotification(
+        message: LocaleKeys.autoUpdate_checkForUpdatesFailed.tr(),
+        type: ToastificationType.error,
+      );
+      return;
+    }
+
+    if (!ApplicationInfo.isUpdateAvailable) {
+      showToastNotification(
+        message: LocaleKeys.autoUpdate_upToDateMessage.tr(),
+      );
+      return;
+    }
+
+    final dialogContext = AppGlobals.rootNavKey.currentContext;
+    if (dialogContext == null || !dialogContext.mounted) {
+      return;
+    }
+
+    await showCustomConfirmDialog(
+      context: dialogContext,
+      title: LocaleKeys.autoUpdate_updateAvailableTitle.tr(),
+      description: LocaleKeys.autoUpdate_updateAvailableDescription.tr(
+        namedArgs: {
+          'currentVersion': ApplicationInfo.applicationVersion,
+          'newVersion': ApplicationInfo.latestVersion,
+        },
+      ),
+      builder: (_) => const SizedBox.shrink(),
+      style: ConfirmPopupStyle.cancelAndOk,
+      confirmLabel: LocaleKeys.autoUpdate_settingsUpdateButton.tr(),
+      onConfirm: () {
+        versionChecker.checkForUpdate();
+      },
     );
   }
 }
