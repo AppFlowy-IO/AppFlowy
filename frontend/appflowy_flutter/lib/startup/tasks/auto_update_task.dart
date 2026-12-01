@@ -69,12 +69,7 @@ class AutoUpdateTask extends LaunchTask {
     Log.info('[AutoUpdate] feed url: $feedUrl');
 
     versionChecker.setFeedUrl(feedUrl);
-    final item = await versionChecker.checkForUpdateInformation();
-    if (item != null) {
-      ApplicationInfo.latestAppcastItem = item;
-      ApplicationInfo.latestVersionNotifier.value =
-          item.displayVersionString ?? '';
-    }
+    await versionChecker.refreshLatestVersion();
   }
 
   void _showCriticalUpdateDialog() {

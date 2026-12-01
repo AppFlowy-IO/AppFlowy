@@ -6,16 +6,17 @@ void main() {
   group('VersionChecker.refreshLatestVersion', () {
     setUp(() {
       ApplicationInfo.applicationVersion = '0.11.4';
-      ApplicationInfo.latestVersionNotifier.value = '';
+      ApplicationInfo.latestVersionNotifier.value = '0.11.5';
     });
 
-    test('returns false and keeps the current state if no feed url is set',
+    test('returns false and keeps the known version if no feed url is set',
         () async {
       final result = await VersionChecker().refreshLatestVersion();
 
       expect(result, isFalse);
-      expect(ApplicationInfo.latestVersion, isEmpty);
-      expect(ApplicationInfo.isUpdateAvailable, isFalse);
+      // a failed refresh must not erase the previously known latest version
+      expect(ApplicationInfo.latestVersion, '0.11.5');
+      expect(ApplicationInfo.isUpdateAvailable, isTrue);
     });
   });
 

@@ -16,6 +16,13 @@ class VersionChecker {
   VersionChecker._internal();
   String? _feedUrl;
 
+  /// Prevents a stalled connection from blocking the update check forever.
+  static const _requestTimeout = Duration(seconds: 10);
+
+  /// Incremented on every [refreshLatestVersion] call, so that an older
+  /// response can't overwrite the result of a newer one.
+  int _refreshSequence = 0;
+
   static final VersionChecker _instance = VersionChecker._internal();
 
   /// Sets the appcast XML feed URL
@@ -38,7 +45,8 @@ class VersionChecker {
     }
 
     try {
-      final response = await http.get(Uri.parse(_feedUrl!));
+      final response =
+          await http.get(Uri.parse(_feedUrl!)).timeout(_requestTimeout);
       if (response.statusCode != 200) {
         Log.info('Failed to fetch appcast XML: ${response.statusCode}');
         return null;
@@ -66,14 +74,22 @@ class VersionChecker {
   /// Returns `false` if the latest version could not be determined, e.g. when
   /// the feed URL is not set or the network request failed.
   Future<bool> refreshLatestVersion() async {
+    final sequence = ++_refreshSequence;
     final item = await checkForUpdateInformation();
     if (item == null) {
       return false;
     }
 
-    ApplicationInfo.latestAppcastItem = item;
+    // A newer refresh has been started in the meantime, let it win.
+    if (sequence != _refreshSequence) {
+      return true;
+    }
+
+    // Update the version first: setting the appcast item notifies the critical
+    // update listener, which reads the latest version to build its dialog.
     ApplicationInfo.latestVersionNotifier.value =
         item.displayVersionString ?? '';
+    ApplicationInfo.latestAppcastItem = item;
     return true;
   }
 

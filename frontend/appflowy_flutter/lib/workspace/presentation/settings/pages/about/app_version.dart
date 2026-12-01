@@ -10,6 +10,7 @@ import 'package:appflowy_ui/appflowy_ui.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flowy_infra_ui/flowy_infra_ui.dart';
 import 'package:flutter/material.dart';
+import 'package:universal_platform/universal_platform.dart';
 
 class SettingsAppVersion extends StatelessWidget {
   const SettingsAppVersion({
@@ -56,7 +57,8 @@ class SettingsAppVersion extends StatelessWidget {
             ],
           ),
         ),
-        const _CheckForUpdatesButton(),
+        // The update feed is only set up on desktop platforms.
+        if (!UniversalPlatform.isMobile) const _CheckForUpdatesButton(),
       ],
     );
   }
@@ -109,6 +111,12 @@ class _CheckForUpdatesButtonState extends State<_CheckForUpdatesButton> {
       showToastNotification(
         message: LocaleKeys.autoUpdate_upToDateMessage.tr(),
       );
+      return;
+    }
+
+    // A critical update is already handled by the mandatory, non-dismissible
+    // dialog shown by AutoUpdateTask, don't stack another prompt on top of it.
+    if (ApplicationInfo.isCriticalUpdate) {
       return;
     }
 
