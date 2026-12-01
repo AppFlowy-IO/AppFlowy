@@ -3398,7 +3398,13 @@
     "settingsUpdateTitle": "New Version ({newVersion}) Available!",
     "settingsUpdateDescription": "Current version: {currentVersion} (Official build) → {newVersion}",
     "settingsUpdateButton": "Update",
-    "settingsUpdateWhatsNew": "What's new"
+    "settingsUpdateWhatsNew": "What's new",
+    "checkForUpdates": "Check for updates",
+    "checkingForUpdates": "Checking...",
+    "upToDateMessage": "You're on the latest version",
+    "updateAvailableTitle": "New version available",
+    "updateAvailableDescription": "Version {newVersion} is available (current: {currentVersion}). Do you want to update now?",
+    "checkForUpdatesFailed": "Couldn't check for updates. Please try again later."
   },
   "lockPage": {
     "lockPage": "Locked",
