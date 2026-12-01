@@ -64,6 +64,7 @@ class UserWorkspaceBloc extends Bloc<UserWorkspaceEvent, UserWorkspaceState> {
   final WorkspaceRepository repository;
   final UserProfilePB userProfile;
   final UserListener _listener;
+  bool _isCreatingWorkspace = false;
 
   @override
   Future<void> close() {
@@ -117,50 +118,62 @@ class UserWorkspaceBloc extends Bloc<UserWorkspaceEvent, UserWorkspaceState> {
     WorkspaceEventCreateWorkspace event,
     Emitter<UserWorkspaceState> emit,
   ) async {
-    emit(
-      state.copyWith(
-        actionResult: const WorkspaceActionResult(
-          actionType: WorkspaceActionType.create,
-          isLoading: true,
-          result: null,
-        ),
-      ),
-    );
+    // BLoC event handlers run concurrently by default. Ignore duplicate create
+    // events while the current request is in flight to avoid sending multiple
+    // workspace creation requests to the server.
+    if (_isCreatingWorkspace) {
+      return;
+    }
 
-    final result = await repository.createWorkspace(
-      name: event.name,
-      workspaceType: event.workspaceType,
-    );
-
-    final workspaces = result.fold(
-      (s) => [...state.workspaces, s],
-      (e) => state.workspaces,
-    );
-
-    emit(
-      state.copyWith(
-        workspaces: _sortWorkspaces(workspaces),
-        actionResult: WorkspaceActionResult(
-          actionType: WorkspaceActionType.create,
-          isLoading: false,
-          result: result.map((_) {}),
-        ),
-      ),
-    );
-
-    result
-      ..onSuccess((s) {
-        Log.info('create workspace success: $s');
-        add(
-          UserWorkspaceEvent.openWorkspace(
-            workspaceId: s.workspaceId,
-            workspaceType: s.workspaceType,
+    _isCreatingWorkspace = true;
+    try {
+      emit(
+        state.copyWith(
+          actionResult: const WorkspaceActionResult(
+            actionType: WorkspaceActionType.create,
+            isLoading: true,
+            result: null,
           ),
-        );
-      })
-      ..onFailure((f) {
-        Log.error('create workspace error: $f');
-      });
+        ),
+      );
+
+      final result = await repository.createWorkspace(
+        name: event.name,
+        workspaceType: event.workspaceType,
+      );
+
+      final workspaces = result.fold(
+        (s) => [...state.workspaces, s],
+        (e) => state.workspaces,
+      );
+
+      emit(
+        state.copyWith(
+          workspaces: _sortWorkspaces(workspaces),
+          actionResult: WorkspaceActionResult(
+            actionType: WorkspaceActionType.create,
+            isLoading: false,
+            result: result.map((_) {}),
+          ),
+        ),
+      );
+
+      result
+        ..onSuccess((s) {
+          Log.info('create workspace success: $s');
+          add(
+            UserWorkspaceEvent.openWorkspace(
+              workspaceId: s.workspaceId,
+              workspaceType: s.workspaceType,
+            ),
+          );
+        })
+        ..onFailure((f) {
+          Log.error('create workspace error: $f');
+        });
+    } finally {
+      _isCreatingWorkspace = false;
+    }
   }
 
   Future<void> _onDeleteWorkspace(
