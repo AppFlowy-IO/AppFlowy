@@ -2019,7 +2019,6 @@ impl FolderManager {
     }
   }
 
-  /// Delete the trash permanently.
   /// Delete the view will delete all the resources that the view holds. For example, if the view
   /// is a database view. Then the database will be deleted as well.
   #[tracing::instrument(level = "debug", skip(self, view_id), err)]
@@ -2029,9 +2028,12 @@ impl FolderManager {
         let mut folder = lock.write().await;
         let view = folder.get_view(view_id);
         folder.delete_trash_view_ids(vec![view_id.to_string()]);
+        folder.delete_recent_view_ids(vec![view_id.to_string()]);
         folder.delete_views(vec![view_id]);
         view
       };
+
+      self.send_update_recent_views_notification().await;
 
       if let Some(view) = view {
         let view_id = Uuid::from_str(view_id)?;
