@@ -97,6 +97,7 @@ class InitAppWidgetTask extends LaunchTask {
           Locale('pt', 'BR'),
           Locale('ru', 'RU'),
           Locale('sv', 'SE'),
+          Locale('ta', 'IN'),
           Locale('th', 'TH'),
           Locale('tr', 'TR'),
           Locale('uk', 'UA'),

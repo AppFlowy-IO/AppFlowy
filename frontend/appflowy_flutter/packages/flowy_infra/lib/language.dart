@@ -77,6 +77,8 @@ String languageFromLocale(Locale locale) {
       return "русский";
     case "sv":
       return "Svenska";
+    case "ta":
+      return "தமிழ்";
     case "th":
       return "ไทย";
     case "tr":
