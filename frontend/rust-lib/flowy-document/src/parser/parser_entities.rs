@@ -160,6 +160,46 @@ pub struct InsertDelta {
   pub attributes: Option<HashMap<String, Value>>,
 }
 
+fn escape_html_attribute(value: &str) -> String {
+  value
+    .replace('&', "&amp;")
+    .replace('"', "&quot;")
+    .replace('\'', "&#x27;")
+    .replace('<', "&lt;")
+    .replace('>', "&gt;")
+}
+
+fn is_safe_href(href: &str) -> bool {
+  let trimmed = href.trim_start_matches(|c: char| c.is_ascii_control() || c.is_whitespace());
+  let mut scheme = String::new();
+  let mut saw_colon = false;
+  for c in trimmed.chars() {
+    if c.is_ascii_control() {
+      continue;
+    }
+    if c == ':' {
+      saw_colon = true;
+      break;
+    }
+    if matches!(c, '/' | '?' | '#') {
+      return true;
+    }
+    if c.is_ascii_alphanumeric() || matches!(c, '+' | '-' | '.') {
+      scheme.push(c.to_ascii_lowercase());
+    } else {
+      return true;
+    }
+  }
+  !saw_colon || matches!(scheme.as_str(), "http" | "https" | "mailto" | "tel")
+}
+
+fn safe_href(attrs: &HashMap<String, Value>) -> Option<&str> {
+  attrs
+    .get(HREF)
+    .and_then(Value::as_str)
+    .filter(|href| is_safe_href(href))
+}
+
 impl InsertDelta {
   pub fn to_text(&self) -> String {
     self.insert.clone()
@@ -180,8 +220,13 @@ impl InsertDelta {
         BACKGROUND_COLOR,
       ));
       // Serialize the href attributes.
-      if let Some(href) = attrs.get(HREF) {
-        html.push_str(&format!("<{} {}={}>", A_TAG_NAME, HREF, href));
+      if let Some(href) = safe_href(attrs) {
+        html.push_str(&format!(
+          "<{} {}=\"{}\">",
+          A_TAG_NAME,
+          HREF,
+          escape_html_attribute(href)
+        ));
       }
       // Serialize the code attributes.
       if let Some(code) = attrs.get(CODE) {
@@ -249,7 +294,7 @@ impl InsertDelta {
       {
         html.push_str(&format!("</{}>", CODE_TAG_NAME));
       }
-      if attrs.contains_key(HREF) {
+      if safe_href(attrs).is_some() {
         html.push_str(&format!("</{}>", A_TAG_NAME));
       }
     }

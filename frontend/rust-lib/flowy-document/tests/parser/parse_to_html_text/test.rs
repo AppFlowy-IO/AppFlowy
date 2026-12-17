@@ -79,6 +79,59 @@ fn insert_delta_to_html_keeps_plain_text_unchanged() {
 }
 
 #[test]
+fn insert_delta_to_html_escapes_href_attributes() {
+  let href = "https://example.com/?a=1&b=\"quoted\"<x>";
+  let delta = insert_delta("link", Some(json!({ "href": href })));
+  assert_eq!(
+    delta.to_html(),
+    "<a href=\"https://example.com/?a=1&amp;b=&quot;quoted&quot;&lt;x&gt;\">link</a>"
+  );
+
+  let relative = insert_delta("relative", Some(json!({ "href": "/docs?x=1&y=2#top" })));
+  assert_eq!(
+    relative.to_html(),
+    "<a href=\"/docs?x=1&amp;y=2#top\">relative</a>"
+  );
+}
+
+#[test]
+fn insert_delta_to_html_skips_unsafe_href_schemes() {
+  for href in [
+    "javascript:alert(1)",
+    "JaVaScRiPt:alert(1)",
+    "java\nscript:alert(1)",
+    "data:text/html,<script>alert(1)</script>",
+    "vbscript:msgbox(1)",
+  ] {
+    let delta = insert_delta("click", Some(json!({ "href": href })));
+    assert_eq!(
+      delta.to_html(),
+      "click",
+      "href should be rejected: {href:?}"
+    );
+  }
+}
+
+#[test]
+fn insert_delta_to_html_allows_safe_href_schemes() {
+  for href in [
+    "https://example.com",
+    "http://example.com",
+    "mailto:user@example.com",
+    "tel:+123456",
+    "/relative/path",
+    "#anchor",
+    "?q=1",
+  ] {
+    let delta = insert_delta("link", Some(json!({ "href": href })));
+    assert!(
+      delta.to_html().starts_with("<a href=\"") && delta.to_html().ends_with("</a>"),
+      "href should be allowed: {href:?}"
+    );
+  }
+}
+
+#[test]
 fn document_html_escapes_delta_text_and_respects_code_attribute() {
   let json = r#"{
     "type": "page",
