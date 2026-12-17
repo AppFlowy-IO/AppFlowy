@@ -228,7 +228,13 @@ impl InsertDelta {
       html.push_str(&format!("<{}{}>", SPAN_TAG_NAME, html_attributes));
     }
     // Serialize the insert field.
-    html.push_str(&self.insert);
+    html.push_str(
+      &self
+        .insert
+        .replace('&', "&amp;")
+        .replace('<', "&lt;")
+        .replace('>', "&gt;"),
+    );
 
     // Close the style tag.
     if !html_attributes.is_empty() {
@@ -236,7 +242,11 @@ impl InsertDelta {
     }
     // Close the tags: <a>, <code>.
     if let Some(attrs) = &self.attributes {
-      if attrs.contains_key(CODE) {
+      if attrs
+        .get(CODE)
+        .and_then(|code| code.as_bool())
+        .unwrap_or(false)
+      {
         html.push_str(&format!("</{}>", CODE_TAG_NAME));
       }
       if attrs.contains_key(HREF) {
