@@ -140,6 +140,52 @@
     "manageAllSites": "管理所有站点",
     "updatePathName": "更新路径名称"
   },
+  "shareTab": {
+    "accessLevel": {
+      "view": "查看",
+      "comment": "评论",
+      "edit": "编辑",
+      "fullAccess": "完全访问权限"
+    },
+    "inviteByEmail": "通过邮箱邀请",
+    "invite": "邀请",
+    "anyoneAtWorkspace": "{workspace} 中的任何人",
+    "anyoneInGroupWithLinkCanEdit": "此群组中任何拥有链接的人都可以编辑",
+    "copyLink": "复制链接",
+    "copiedLinkToClipboard": "链接已复制到剪贴板",
+    "removeAccess": "移除访问权限",
+    "turnIntoMember": "转为成员",
+    "you": "（你）",
+    "guest": "访客",
+    "onlyFullAccessCanInvite": "只有拥有完全访问权限的用户才能邀请其他人",
+    "invitationSent": "邀请已发送",
+    "emailAlreadyInList": "该邮箱已在列表中",
+    "upgradeToProToInviteGuests": "请升级至 Pro 方案以邀请更多访客",
+    "maxGuestsReached": "访客数量已达上限",
+    "removedGuestSuccessfully": "已成功移除访客",
+    "updatedAccessLevelSuccessfully": "已成功更新访问权限",
+    "turnedIntoMemberSuccessfully": "已成功转为成员",
+    "peopleAboveCanAccessWithLink": "上述人员可通过链接访问",
+    "cantMakeChanges": "无法进行更改",
+    "canMakeAnyChanges": "可以进行任何更改",
+    "generalAccess": "常规访问权限",
+    "peopleWithAccess": "拥有访问权限的人员",
+    "peopleAboveCanAccessWithTheLink": "上述人员可通过链接访问",
+    "upgrade": "升级",
+    "toProPlanToInviteGuests": "至 Pro 方案即可邀请访客访问此页面",
+    "upgradeToInviteGuest": {
+      "title": {
+        "owner": "升级以邀请访客",
+        "member": "升级以邀请访客",
+        "guest": "升级以邀请访客"
+      },
+      "description": {
+        "owner": "你的工作区目前使用的是免费方案。升级至 Pro 方案后，外部用户即可作为访客访问此页面。",
+        "member": "部分受邀者不在你的工作区内。如需邀请他们作为访客，请联系工作区所有者升级至 Pro 方案。",
+        "guest": "部分受邀者不在你的工作区内。如需邀请他们作为访客，请联系工作区所有者升级至 Pro 方案。"
+      }
+    }
+  },
   "moreAction": {
     "small": "小",
     "medium": "中",
