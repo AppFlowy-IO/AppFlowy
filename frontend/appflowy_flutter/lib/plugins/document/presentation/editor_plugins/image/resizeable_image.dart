@@ -81,17 +81,23 @@ class _ResizableImageState extends State<ResizableImage> {
   Widget build(BuildContext context) {
     return LayoutBuilder(
       builder: (context, constraints) {
+        final baseWidth = constraints.hasBoundedWidth
+            ? min(imageWidth, constraints.maxWidth)
+            : imageWidth;
         final requestedWidth =
-            max(_kImageBlockComponentMinWidth, imageWidth - moveDistance);
+            max(_kImageBlockComponentMinWidth, baseWidth - moveDistance);
         final displayWidth = constraints.hasBoundedWidth
             ? min(requestedWidth, constraints.maxWidth)
             : requestedWidth;
+        final displayHeight = widget.height == null
+            ? null
+            : widget.height! * displayWidth / imageWidth;
 
         return Align(
           alignment: widget.alignment,
           child: SizedBox(
             width: displayWidth,
-            height: widget.height,
+            height: displayHeight,
             child: MouseRegion(
               onEnter: (_) => setState(() => onFocus = true),
               onExit: (_) => setState(() => onFocus = false),
@@ -162,6 +168,12 @@ class _ResizableImageState extends State<ResizableImage> {
             bottom: 0,
             width: 5,
             onUpdate: (distance) => setState(() => moveDistance = distance),
+            onResizeEnd: () {
+              imageWidth = displayWidth;
+              initialOffset = 0;
+              moveDistance = 0;
+              widget.onResize(imageWidth);
+            },
           ),
           _buildEdgeGesture(
             context,
@@ -170,6 +182,12 @@ class _ResizableImageState extends State<ResizableImage> {
             bottom: 0,
             width: 5,
             onUpdate: (distance) => setState(() => moveDistance = -distance),
+            onResizeEnd: () {
+              imageWidth = displayWidth;
+              initialOffset = 0;
+              moveDistance = 0;
+              widget.onResize(imageWidth);
+            },
           ),
         ],
       ],
@@ -177,18 +195,15 @@ class _ResizableImageState extends State<ResizableImage> {
   }
 
   Widget _buildLoading(BuildContext context) {
-    return SizedBox(
+    // Keep the loading state within narrow table cells.
+    return const SizedBox(
       height: 150,
-      child: Row(
-        mainAxisAlignment: MainAxisAlignment.center,
-        children: [
-          SizedBox.fromSize(
-            size: const Size(18, 18),
-            child: const CircularProgressIndicator(),
-          ),
-          SizedBox.fromSize(size: const Size(10, 10)),
-          Text(AppFlowyEditorL10n.current.loading),
-        ],
+      child: Center(
+        child: SizedBox(
+          width: 18,
+          height: 18,
+          child: CircularProgressIndicator(strokeWidth: 2),
+        ),
       ),
     );
   }
@@ -201,6 +216,7 @@ class _ResizableImageState extends State<ResizableImage> {
     double? bottom,
     double? width,
     void Function(double distance)? onUpdate,
+    VoidCallback? onResizeEnd,
   }) {
     return Positioned(
       top: top,
@@ -222,12 +238,7 @@ class _ResizableImageState extends State<ResizableImage> {
           }
         },
         onHorizontalDragEnd: (details) {
-          imageWidth =
-              max(_kImageBlockComponentMinWidth, imageWidth - moveDistance);
-          initialOffset = 0;
-          moveDistance = 0;
-
-          widget.onResize(imageWidth);
+          onResizeEnd?.call();
         },
         child: MouseRegion(
           cursor: SystemMouseCursors.resizeLeftRight,
@@ -274,12 +285,14 @@ class _ImageLoadFailedWidget extends StatelessWidget {
         borderRadius: const BorderRadius.all(Radius.circular(4.0)),
         border: Border.all(color: Colors.grey.withValues(alpha: 0.6)),
       ),
-      child: Column(
-        mainAxisSize: MainAxisSize.min,
-        children: [
+      child: FittedBox(
+        fit: BoxFit.scaleDown,
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
           const FlowySvg(
             FlowySvgs.broken_image_xl,
-            size: Size.square(36),
+            size: Size.square(28),
           ),
           FlowyText(
             AppFlowyEditorL10n.current.imageLoadFailed,
@@ -304,7 +317,8 @@ class _ImageLoadFailedWidget extends StatelessWidget {
               onTap: () {},
             ),
           ),
-        ],
+          ],
+        ),
       ),
     );
   }
