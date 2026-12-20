@@ -349,9 +349,14 @@ class SimpleTableCellBlockWidgetState extends State<SimpleTableCellBlockWidget>
   Widget _buildCellContent(Node childNode) {
     final alignment = _buildAlignment();
 
-    Widget child = IntrinsicWidth(
-      child: editorState.renderer.build(context, childNode),
-    );
+    // Image blocks use LayoutBuilder to adapt to the available cell width.
+    // Keep them outside IntrinsicWidth, which cannot query LayoutBuilder's
+    // intrinsic dimensions.
+    Widget child = childNode.type == CustomImageBlockKeys.type
+        ? editorState.renderer.build(context, childNode)
+        : IntrinsicWidth(
+            child: editorState.renderer.build(context, childNode),
+          );
 
     final notSupportAlignmentBlocks = [
       DividerBlockKeys.type,
