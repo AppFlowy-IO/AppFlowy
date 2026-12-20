@@ -79,30 +79,40 @@ class _ResizableImageState extends State<ResizableImage> {
 
   @override
   Widget build(BuildContext context) {
-    return Align(
-      alignment: widget.alignment,
-      child: SizedBox(
-        width: max(_kImageBlockComponentMinWidth, imageWidth - moveDistance),
-        height: widget.height,
-        child: MouseRegion(
-          onEnter: (_) => setState(() => onFocus = true),
-          onExit: (_) => setState(() => onFocus = false),
-          child: GestureDetector(
-            onDoubleTap: widget.onDoubleTap,
-            child: _buildResizableImage(context),
+    return LayoutBuilder(
+      builder: (context, constraints) {
+        final requestedWidth =
+            max(_kImageBlockComponentMinWidth, imageWidth - moveDistance);
+        final displayWidth = constraints.hasBoundedWidth
+            ? min(requestedWidth, constraints.maxWidth)
+            : requestedWidth;
+
+        return Align(
+          alignment: widget.alignment,
+          child: SizedBox(
+            width: displayWidth,
+            height: widget.height,
+            child: MouseRegion(
+              onEnter: (_) => setState(() => onFocus = true),
+              onExit: (_) => setState(() => onFocus = false),
+              child: GestureDetector(
+                onDoubleTap: widget.onDoubleTap,
+                child: _buildResizableImage(context, displayWidth),
+              ),
+            ),
           ),
-        ),
-      ),
+        );
+      },
     );
   }
 
-  Widget _buildResizableImage(BuildContext context) {
+  Widget _buildResizableImage(BuildContext context, double displayWidth) {
     Widget child;
     final src = widget.src;
     if (isURL(src)) {
       _cacheImage = FlowyNetworkImage(
         url: widget.src,
-        width: imageWidth - moveDistance,
+        width: displayWidth,
         userProfilePB: _userProfilePB,
         onImageLoaded: (isImageInCache) {
           if (isImageInCache) {
@@ -123,7 +133,7 @@ class _ResizableImageState extends State<ResizableImage> {
         errorWidgetBuilder: (_, __, error) {
           widget.onStateChange?.call(ResizableImageState.failed);
           return _ImageLoadFailedWidget(
-            width: imageWidth,
+            width: displayWidth,
             error: error,
             onRetry: () {
               setState(() {
