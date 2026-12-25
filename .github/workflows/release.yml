@@ -15,6 +15,7 @@ jobs:
     env:
       RELEASE_NOTES_PATH: /tmp/release_notes
     outputs:
+      id: ${{ steps.create_release.outputs.id }}
       upload_url: ${{ steps.create_release.outputs.upload_url }}
     steps:
       - name: Checkout
@@ -34,6 +35,7 @@ jobs:
           tag_name: ${{ github.ref }}
           release_name: v${{ github.ref }}
           body_path: ${{ env.RELEASE_NOTES_PATH }}
+          draft: true
 
   # the package name should be with the format: AppFlowy-<version>-<os>-<arch>
 
@@ -411,10 +413,10 @@ jobs:
 
       - name: Build Linux package (.AppImage)
         working-directory: frontend
-        continue-on-error: true
         run: |
           sh scripts/linux_distribution/appimage/build_appimage.sh ${{ github.ref_name }}
-          cp ${{ env.LINUX_PACKAGE_APPIMAGE_NAME }} ${{ env.LINUX_PACKAGE_APPIMAGE_ZSYNC_NAME }} ../${{ env.LINUX_APP_RELEASE_PATH }}/
+          cp ${{ env.LINUX_PACKAGE_APPIMAGE_NAME }} ../${{ env.LINUX_APP_RELEASE_PATH }}/
+          cp ${{ env.LINUX_PACKAGE_APPIMAGE_ZSYNC_NAME }} ../${{ env.LINUX_APP_RELEASE_PATH }}/
 
       - name: Upload Asset
         id: upload-release-asset
@@ -503,6 +505,7 @@ jobs:
       - build-for-macOS-x86_64
       - build-for-windows
       - build-for-linux
+      - publish-release
     if: failure()
     steps:
       - uses: 8398a7/action-slack@v3
@@ -518,14 +521,32 @@ jobs:
   notify-discord:
     runs-on: ubuntu-latest
     needs:
-      [
-        build-for-linux,
-        build-for-windows,
-        build-for-macOS-x86_64,
-        build-for-macOS-universal,
-      ]
+      - publish-release
     steps:
       - name: Notify Discord
         run: |
           curl -H "Content-Type: application/json" -d '{"username": "release@appflowy", "content": "🎉 AppFlowy ${{ github.ref_name }} is available. https://github.com/AppFlowy-IO/AppFlowy/releases/tag/'${{ github.ref_name }}'"}' "https://discord.com/api/webhooks/${{ secrets.DISCORD }}"
         shell: bash
+
+  publish-release:
+    runs-on: ubuntu-latest
+    needs:
+      - create-release
+      - build-for-windows
+      - build-for-macOS-x86_64
+      - build-for-macOS-universal
+      - build-for-linux
+    permissions:
+      contents: write
+    steps:
+      - name: Publish draft release
+        uses: actions/github-script@v7
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          script: |
+            await github.rest.repos.updateRelease({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              release_id: ${{ needs.create-release.outputs.id }},
+              draft: false,
+            });
