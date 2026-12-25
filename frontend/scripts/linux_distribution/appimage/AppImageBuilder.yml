@@ -7,6 +7,8 @@ script:
   # Icon
   - mkdir -p AppDir/usr/share/icons/hicolor/scalable/apps
   - cp scripts/linux_distribution/packaging/appflowy.svg AppDir/usr/share/icons/hicolor/scalable/apps/
+  - mkdir -p AppDir/usr/share/applications
+  - cp scripts/linux_distribution/appimage/io.appflowy.AppFlowy.desktop AppDir/usr/share/applications/
 
 AppDir:
   path: ./AppDir
@@ -85,4 +87,5 @@ AppDir:
       command: ./AppRun
 AppImage:
   arch: x86_64
-  update-information: guess
+  file_name: AppFlowy-[CHANGE_THIS]-linux-x86_64.AppImage
+  update-information: 'gh-releases-zsync|AppFlowy-IO|AppFlowy|latest|AppFlowy-*-linux-x86_64.AppImage.zsync'
