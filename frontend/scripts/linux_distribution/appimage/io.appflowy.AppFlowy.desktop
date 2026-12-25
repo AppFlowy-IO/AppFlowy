@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=AppFlowy
+Icon=appflowy
+Exec=AppFlowy %U
+Categories=Office;
+Keywords=Notes;
+Terminal=false
+MimeType=x-scheme-handler/appflowy-flutter;
+X-AppImage-Homepage=https://github.com/AppFlowy-IO/AppFlowy
+X-AppImage-UpdateURL=https://github.com/AppFlowy-IO/AppFlowy

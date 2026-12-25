@@ -1,6 +1,9 @@
 #!/usr/bin/env bash
+set -eu
 
-VERSION=$1
+VERSION=${1:?Usage: build_appimage.sh <version>}
+RECIPE=scripts/linux_distribution/appimage/AppImageBuilder.yml
+APPIMAGE="AppFlowy-${VERSION}-linux-x86_64.AppImage"
 
 # if the appimage-builder not exist, download it
 if [ ! -e /usr/local/bin/appimage-builder ]; then
@@ -13,6 +16,7 @@ fi
 
 
 # update version
-grep -rl "\[CHANGE_THIS\]" scripts/linux_distribution/appimage/AppImageBuilder.yml | xargs sed -i "s/\[CHANGE_THIS\]/$VERSION/"
+sed -i "s/\[CHANGE_THIS\]/$VERSION/g" "$RECIPE"
 
-appimage-builder --recipe scripts/linux_distribution/appimage/AppImageBuilder.yml --skip-tests
+appimage-builder --recipe "$RECIPE" --skip-tests
+zsyncmake -u "$APPIMAGE" "$APPIMAGE"
