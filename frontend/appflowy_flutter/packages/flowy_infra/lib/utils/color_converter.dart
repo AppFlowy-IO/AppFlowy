@@ -8,7 +8,11 @@ class ColorConverter implements JsonConverter<Color, String> {
 
   @override
   Color fromJson(String radixString) {
-    final int? color = int.tryParse(radixString);
+    final value = radixString.trim();
+    final hasHexPrefix = value.startsWith('0x') || value.startsWith('0X');
+    final int? color = hasHexPrefix
+        ? int.tryParse(value.substring(2), radix: 16)
+        : int.tryParse(value);
     return color == null ? fallback : Color(color);
   }
 
