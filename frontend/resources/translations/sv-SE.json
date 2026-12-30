@@ -257,10 +257,10 @@
   },
   "emojiIconPicker": {
     "iconUploader": {
-      "placeholderLeft": "Dra och släpp en fil, klicka för att ",
-      "placeholderUpload": "läsa in",
-      "placeholderRight": ", eller klistra in en bildlänk.",
-      "dropToUpload": "Släpp filen här för att läsa in den",
+      "placeholderLeft": "Dra och släpp en fil eller klicka för att ",
+      "placeholderUpload": "ladda upp",
+      "placeholderRight": " en fil eller klistra in en bildlänk.",
+      "dropToUpload": "Släpp en fil här för att ladda upp den",
       "change": "Byt"
     }
   },
@@ -293,7 +293,7 @@
     "mobile": {
       "title": "Uppdateringar"
     },
-    "emptyTitle": "Du är ikapp!",
+    "emptyTitle": "Allt är klart!",
     "emptyBody": "Inga väntande aviseringar eller åtgärder. Njut av lugnet.",
     "tabs": {
       "inbox": "Inkorg",
@@ -309,7 +309,7 @@
       "descending": "Fallande",
       "groupByDate": "Gruppera efter datum",
       "showUnreadsOnly": "Visa endast olästa",
-      "resetToDefault": "Återställ standardvärden"
+      "resetToDefault": "Återställ till standard"
     }
   },
   "trash": {
