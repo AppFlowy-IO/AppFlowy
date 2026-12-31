@@ -67,6 +67,8 @@ String languageFromLocale(Locale locale) {
       return "Italiano";
     case "ja":
       return "日本語";
+    case "kab":
+      return "Taqbaylit";
     case "ko":
       return "한국어";
     case "pl":

@@ -7,6 +7,7 @@ import 'package:appflowy/plugins/inline_actions/inline_actions_result.dart';
 import 'package:appflowy/plugins/inline_actions/service_handler.dart';
 import 'package:appflowy/user/application/reminder/reminder_bloc.dart';
 import 'package:appflowy/user/application/reminder/reminder_extension.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy/workspace/presentation/widgets/date_picker/widgets/reminder_selector.dart';
 import 'package:appflowy_backend/protobuf/flowy-user/reminder.pb.dart';
 import 'package:appflowy_editor/appflowy_editor.dart';
@@ -24,7 +25,7 @@ final _keywords = [
 class ReminderReferenceService extends InlineActionsDelegate {
   ReminderReferenceService(this.context) {
     // Initialize locale
-    _locale = context.locale.toLanguageTag();
+    _locale = context.locale.toSafeDateFormatLocale();
 
     // Initializes options
     _setOptions();
@@ -200,7 +201,7 @@ class ReminderReferenceService extends InlineActionsDelegate {
   /// Sets Locale on each search to make sure
   /// keywords are localized
   void _setLocale() {
-    final locale = context.locale.toLanguageTag();
+    final locale = context.locale.toSafeDateFormatLocale();
 
     if (locale != _locale) {
       _locale = locale;

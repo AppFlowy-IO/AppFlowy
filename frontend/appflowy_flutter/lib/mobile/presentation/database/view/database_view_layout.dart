@@ -5,6 +5,7 @@ import 'package:appflowy/plugins/database/application/database_controller.dart';
 import 'package:appflowy/plugins/database/application/field/field_info.dart';
 import 'package:appflowy/plugins/database/calendar/application/calendar_setting_bloc.dart';
 import 'package:appflowy/plugins/database/widgets/database_layout_ext.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy_backend/protobuf/flowy-database2/protobuf.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flowy_infra_ui/flowy_infra_ui.dart';
@@ -94,7 +95,8 @@ class MobileCalendarViewLayoutSettings extends StatelessWidget {
   }
 
   List<Widget> _startWeek(BuildContext context, int? firstDayOfWeek) {
-    final symbols = DateFormat.EEEE(context.locale.toLanguageTag()).dateSymbols;
+    final symbols =
+        DateFormat.EEEE(context.locale.toSafeDateFormatLocale()).dateSymbols;
     return [
       Padding(
         padding: const EdgeInsets.fromLTRB(16.0, 0.0, 16.0, 4.0),

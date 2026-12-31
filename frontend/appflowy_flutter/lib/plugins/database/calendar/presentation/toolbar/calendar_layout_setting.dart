@@ -6,6 +6,7 @@ import 'package:appflowy/plugins/database/application/database_controller.dart';
 import 'package:appflowy/plugins/database/application/setting/property_bloc.dart';
 import 'package:appflowy/plugins/database/calendar/application/calendar_setting_bloc.dart';
 import 'package:appflowy/plugins/database/grid/presentation/layout/sizes.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy/workspace/presentation/widgets/toggle/toggle.dart';
 import 'package:appflowy_backend/protobuf/flowy-database2/protobuf.dart';
 import 'package:easy_localization/easy_localization.dart';
@@ -279,7 +280,8 @@ class FirstDayOfWeek extends StatelessWidget {
       offset: const Offset(-14, 0),
       popupBuilder: (context) {
         final symbols =
-            DateFormat.EEEE(context.locale.toLanguageTag()).dateSymbols;
+            DateFormat.EEEE(context.locale.toSafeDateFormatLocale())
+                .dateSymbols;
         // starts from sunday
         const len = 2;
         final items = symbols.WEEKDAYS.take(len).indexed.map((entry) {

@@ -1,5 +1,6 @@
 import 'package:any_date/any_date.dart';
 import 'package:appflowy/plugins/database/widgets/cell/editable_cell_skeleton/date.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy_backend/protobuf/flowy-database2/date_entities.pbenum.dart';
 import 'package:appflowy_popover/appflowy_popover.dart';
 import 'package:easy_localization/easy_localization.dart';
@@ -217,7 +218,7 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
   }
 
   DateTime? parseDateTimeStr(String string) {
-    final locale = context.locale.toLanguageTag();
+    final locale = context.locale.toSafeDateFormatLocale();
     final parser = AnyDate.fromLocale(locale);
     final result = parser.tryParse(string);
     if (result == null ||
