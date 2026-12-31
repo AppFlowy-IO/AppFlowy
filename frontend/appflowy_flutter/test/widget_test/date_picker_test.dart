@@ -11,6 +11,8 @@ import 'package:appflowy_backend/protobuf/flowy-database2/protobuf.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:intl/date_symbol_data_local.dart';
+import 'package:intl/intl.dart' show Intl;
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:table_calendar/table_calendar.dart';
 import 'package:time/time.dart';
@@ -203,6 +205,36 @@ void main() {
       await tester.testTextInput.receiveAction(TextInputAction.done);
       await tester.pumpAndSettle();
 
+      expect(submitted, DateTime(2026, 3, 7, 14, 35));
+    });
+
+    testWidgets('keeps localized PM text across a locale change',
+        (tester) async {
+      await initializeDateFormatting();
+      final previousLocale = Intl.defaultLocale;
+      addTearDown(() => Intl.defaultLocale = previousLocale);
+      Intl.defaultLocale = 'zh';
+      DateTime? submitted;
+      await tester.pumpWidget(
+        WidgetTestApp(
+          child: DateTimeTextField(
+            dateTime: DateTime(2026, 3, 7, 9),
+            includeTime: true,
+            dateFormat: DateFormatPB.Friendly,
+            timeFormat: TimeFormatPB.TwelveHour,
+            showHint: false,
+            onSubmitted: (value) => submitted = value,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      final field = find.byKey(const ValueKey('date_time_text_field_time'));
+      await tester.enterText(field, '02:35 下午');
+      expect(find.text('02:35 下午'), findsOneWidget);
+
+      Intl.defaultLocale = 'en_US';
+      await tester.testTextInput.receiveAction(TextInputAction.done);
+      await tester.pumpAndSettle();
       expect(submitted, DateTime(2026, 3, 7, 14, 35));
     });
 

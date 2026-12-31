@@ -49,6 +49,10 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
 
   final statesController = WidgetStatesController();
 
+  // Compare against what was displayed, even if the locale has changed.
+  String _displayedDate = '';
+  DateFormat? _displayedTimeFormat;
+
   bool justSubmitted = false;
 
   DateFormat get dateFormat => DateFormat(widget.dateFormat.pattern);
@@ -137,10 +141,7 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
       return;
     }
 
-    final expected = widget.dateTime == null
-        ? ""
-        : DateFormat(widget.dateFormat.pattern).format(widget.dateTime!);
-    if (expected != dateTextController.text.trim()) {
+    if (_displayedDate != dateTextController.text.trim()) {
       onDateTextFieldSubmitted();
     }
   }
@@ -167,13 +168,17 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
 
   void updateTextControllers() {
     if (widget.dateTime == null) {
+      _displayedDate = '';
+      _displayedTimeFormat = null;
       dateTextController.clear();
       timeTextController.clear();
       return;
     }
 
-    dateTextController.text = dateFormat.format(widget.dateTime!);
-    timeTextController.text = timeFormat.format(widget.dateTime!);
+    _displayedDate = dateFormat.format(widget.dateTime!);
+    _displayedTimeFormat = timeFormat;
+    dateTextController.text = _displayedDate;
+    timeTextController.text = _displayedTimeFormat!.format(widget.dateTime!);
   }
 
   void onDateTextFieldSubmitted() {
@@ -209,8 +214,14 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
     final date = dateTextController.text.trim();
     final time = timeTextController.text.trim();
     // Respect pending date edits, but never reinterpret an unchanged date.
-    final dateTime = date == dateFormat.format(selectedDate)
-        ? parseTimeOnDate(selectedDate, time)
+    final format = _displayedTimeFormat ?? timeFormat;
+    final dateTime = date == _displayedDate
+        ? parseTimeOnDate(
+            selectedDate,
+            time,
+            dayPeriods: format.dateSymbols.AMPMS,
+            zeroDigit: format.localeZeroCodeUnit,
+          )
         : parseDateTimeStr('$date $time');
 
     if (dateTime == null ||
@@ -308,14 +319,7 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
                         focusNode: timeFocusNode,
                         controller: timeTextController,
                         style: Theme.of(context).textTheme.bodyMedium,
-                        maxLength: widget.timeFormat == TimeFormatPB.TwelveHour
-                            ? 8 // 12:34 PM = 8 characters
-                            : 5, // 12:34 = 5 characters
-                        inputFormatters: [
-                          FilteringTextInputFormatter.allow(
-                            RegExp('[0-9:AaPpMm]'),
-                          ),
-                        ],
+                        // Localized day periods can contain spaces and punctuation.
                         decoration: getInputDecoration(
                           const EdgeInsetsDirectional.fromSTEB(6, 6, 12, 6),
                           timeFormat.format(hintDate),

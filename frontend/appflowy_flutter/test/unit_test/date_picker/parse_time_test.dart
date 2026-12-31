@@ -17,6 +17,30 @@ void main() {
       expect(parseTimeOnDate(date, '2:35pm'), DateTime(2026, 3, 7, 14, 35));
     });
 
+    test('accepts localized periods and native digits', () {
+      expect(
+        parseTimeOnDate(date, '02:35 下午', dayPeriods: ['上午', '下午']),
+        DateTime(2026, 3, 7, 14, 35),
+      );
+      expect(
+        parseTimeOnDate(
+          date,
+          '١٢:٠٥ ص',
+          dayPeriods: ['ص', 'م'],
+          zeroDigit: 0x0660,
+        ),
+        DateTime(2026, 3, 7, 0, 5),
+      );
+    });
+
+    // Run with TZ=America/New_York to exercise the spring-forward gap.
+    test('never submits a normalized local time', () {
+      final day = DateTime(2026, 3, 8);
+      final local = DateTime(2026, 3, 8, 2, 30);
+      expect(parseTimeOnDate(day, '02:30'), local.hour == 2 ? local : isNull);
+      expect(parseTimeOnDate(day, '03:30'), DateTime(2026, 3, 8, 3, 30));
+    });
+
     test('rejects invalid times instead of rolling into another day', () {
       for (final input in ['', '24:00', '12:60', '0am', '13pm', '9:']) {
         expect(parseTimeOnDate(date, input), isNull, reason: input);
