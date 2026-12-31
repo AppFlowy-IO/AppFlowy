@@ -1,0 +1,3468 @@
+{
+  "appName": "AppFlowy",
+  "defaultUsername": "Nekk",
+  "welcomeText": "Anṣuf ɣer @:appName",
+  "welcomeTo": "Anṣuf ɣer",
+  "githubStarText": "Efk itri deg GitHub",
+  "subscribeNewsletterText": "Melteɣ ɣer uɣmis n yisallen",
+  "letsGoButtonText": "Tazwara taruradt",
+  "title": "Azwel",
+  "youCanAlso": "Tzemreḍ daɣen",
+  "and": "d",
+  "failedToOpenUrl": "Ur yeddi ara ulday n URL: {}",
+  "blockActions": {
+    "addBelowTooltip": "Sit i wakken ad ternuḍ ddaw-as",
+    "addAboveCmd": "Alt+asiti",
+    "addAboveMacCmd": "Option+asiti",
+    "addAboveTooltip": "i tmerniwt nnig-s",
+    "dragTooltip": "Zuɣer i usmutti",
+    "openMenuTooltip": "Sit i ulday n wumuɣ"
+  },
+  "signUp": {
+    "buttonText": "Jerred",
+    "title": "Jerred ɣer @:appName",
+    "getStartedText": "Bdu",
+    "emptyPasswordError": "Awal uffir ur yezmir ara ad yili d ilem",
+    "repeatPasswordEmptyError": "Allus n wawal uffir ur yezmir ara ad yili d ilem",
+    "unmatchedPasswordError": "Allus n wawal uffir ur yemṣada ara d wawal uffir",
+    "alreadyHaveAnAccount": "Tesɛiḍ yakan amiḍan?",
+    "emailHint": "Imayl",
+    "passwordHint": "Awal uffir",
+    "repeatPasswordHint": "Ales awal uffir",
+    "signUpWith": "Jerred s:"
+  },
+  "signIn": {
+    "loginTitle": "Kcem ɣer @:appName",
+    "loginButtonText": "Kcem",
+    "loginStartWithAnonymous": "Kemmel s tɣimit tudrigt",
+    "continueAnonymousUser": "Kemmel s tɣimit tudrigt",
+    "continueWithLocalModel": "Kemmel s tmudemt tadigant",
+    "switchToAppFlowyCloud": "AppFlowy Cloud",
+    "anonymousMode": "Askar udrig",
+    "buttonText": "Kcem",
+    "signingInText": "Anekcum...",
+    "forgotPassword": "Tettuḍ awal uffir?",
+    "emailHint": "Imayl",
+    "passwordHint": "Awal uffir",
+    "dontHaveAnAccount": "Ur tesɛiḍ ara amiḍan?",
+    "createAccount": "Snulfu-d amiḍan",
+    "repeatPasswordEmptyError": "Allus n wawal uffir ur yezmir ara ad yili d ilem",
+    "unmatchedPasswordError": "Allus n wawal uffir ur yemṣada ara d wawal uffir",
+    "passwordMustContain": "Awal uffir yessefk ad yesɛu ma drus yiwen n usekkil, yiwen n uzwil d yiwen n uzamul.",
+    "syncPromptMessage": "Amtawi n yisefka yezmer ad yeṭṭef kra n wakud. Ma ulac aɣilif, ur meddel ara asebter-a",
+    "or": "neɣ",
+    "signInWithGoogle": "Kemmel s Google",
+    "signInWithGithub": "Kemmel s GitHub",
+    "signInWithDiscord": "Kemmel s Discord",
+    "signInWithApple": "Kemmel s Apple",
+    "continueAnotherWay": "Kemmel s tarrayt-nniḍen",
+    "signUpWithGoogle": "Jerred s Google",
+    "signUpWithGithub": "Jerred s GitHub",
+    "signUpWithDiscord": "Jerred s Discord",
+    "signInWith": "Kemmel s:",
+    "signInWithEmail": "Kemmel s yimayl",
+    "signInWithMagicLink": "Kemmel",
+    "signUpWithMagicLink": "Jerred s useɣwen n tuqqna",
+    "pleaseInputYourEmail": "Ma ulac aɣilif, sekcem tansa n yimayl",
+    "settings": "Iɣewwaren",
+    "magicLinkSent": "Aseɣwen n tuqqna yettwazen!",
+    "invalidEmail": "Ma ulac aɣilif, sekcem tansa n yimayl tameɣtut",
+    "alreadyHaveAnAccount": "Tesɛiḍ yakan amiḍan?",
+    "logIn": "Kcem",
+    "generalError": "Teḍra-d tuccḍa. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki",
+    "limitRateError": "I tmentilin n tɣellist, tzemreḍ ad tessutreḍ aseɣwen n tuqqna yal 60 n tesinin kan",
+    "magicLinkSentDescription": "Yettwazen-d useɣwen n tuqqna ɣer yimayl. Sit ɣef useɣwen akken ad tfakkeḍ anekcum. Aseɣwen ad yezri wakud-is deffir 5 n tesdidin.",
+    "tokenHasExpiredOrInvalid": "Tangalt yezri wakud-is neɣ d tarameɣtut. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen.",
+    "signingIn": "Anekcum...",
+    "checkYourEmail": "Senqed imayl",
+    "temporaryVerificationLinkSent": "Yettwazen-d useɣwen n uselken akudan.\nMa ulac aɣilif, senqed tanaka n tebratin deg",
+    "temporaryVerificationCodeSent": "Tettwazen-d tengalt n uselken takudant.\nMa ulac aɣilif, senqed tanaka n tebratin deg",
+    "continueToSignIn": "Kemmel akken ad tekcmeḍ",
+    "continueWithLoginCode": "Kemmel s tengalt n tuqqna",
+    "backToLogin": "Uɣal ɣer unekcum",
+    "enterCode": "Sekcem tangalt",
+    "enterCodeManually": "Sekcem tangalt s ufus",
+    "continueWithEmail": "Kemmel s yimayl",
+    "enterPassword": "Sekcem awal uffir",
+    "loginAs": "Kcem s yisem n",
+    "invalidVerificationCode": "Ma ulac aɣilif, sekcem tangalt n uselken tameɣtut",
+    "tooFrequentVerificationCodeRequest": "Tgiḍ aṭas n yisutren. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki.",
+    "invalidLoginCredentials": "Awal uffir d ucciḍ, ɛreḍ tikkelt-nniḍen",
+    "resetPassword": "Ales awennez n wawal uffir",
+    "resetPasswordDescription": "Sekcem imayl akken ad talseḍ awennez n wawal uffir",
+    "continueToResetPassword": "Kemmel akken ad talseḍ awennez n wawal uffir",
+    "resetPasswordSuccess": "Awal uffir yettwales uwennez-is akken iwata",
+    "resetPasswordFailed": "Ur yeddi ara wallus n uwennez n wawal uffir",
+    "resetPasswordLinkSent": "Yettwazen-d useɣwen n wallus n uwennez n wawal uffir ɣer yimayl. Ma ulac aɣilif, senqed tanaka n tebratin deg",
+    "resetPasswordLinkExpired": "Aseɣwen n wallus n uwennez n wawal uffir yezri wakud-is. Ma ulac aɣilif, suter aseɣwen amaynut.",
+    "resetPasswordLinkInvalid": "Aseɣwen n wallus n uwennez n wawal uffir d arameɣtu. Ma ulac aɣilif, suter aseɣwen amaynut.",
+    "enterNewPasswordFor": "Sekcem awal uffir amaynut i ",
+    "newPassword": "Awal uffir amaynut",
+    "enterNewPassword": "Sekcem awal uffir amaynut",
+    "confirmPassword": "Sentem awal uffir",
+    "confirmNewPassword": "Sekcem awal uffir amaynut",
+    "newPasswordCannotBeEmpty": "Awal uffir amaynut ur yezmir ara ad yili d ilem",
+    "confirmPasswordCannotBeEmpty": "Asentem n wawal uffir ur yezmir ara ad yili d ilem",
+    "passwordsDoNotMatch": "Awalen uffiren ur mṣadan ara",
+    "verifying": "Aselken...",
+    "continueWithPassword": "Kemmel s wawal uffir",
+    "youAreInLocalMode": "Telliḍ deg uskar adigan.",
+    "loginToAppFlowyCloud": "Kcem ɣer AppFlowy Cloud"
+  },
+  "workspace": {
+    "chooseWorkspace": "Fren tallunt n umahil",
+    "defaultName": "Tallunt-iw n umahil",
+    "create": "Snulfu-d tallunt n umahil",
+    "new": "Tallunt n umahil tamaynut",
+    "importFromNotion": "Kter seg Notion",
+    "learnMore": "Issin ugar",
+    "reset": "Ales awennez n tallunt n umahil",
+    "renameWorkspace": "Snifel isem n tallunt n umahil",
+    "workspaceNameCannotBeEmpty": "Isem n tallunt n umahil ur yezmir ara ad yili d ilem",
+    "resetWorkspacePrompt": "Allus n uwennez n tallunt n umahil ad yekkes akk isebtar d yisefka i yellan deg-s. Tebɣiḍ s tidet ad talseḍ awennez n tallunt n umahil? Tzemreḍ daɣen ad tnermseḍ tarbaɛt n tedhelt akken ad d-terreḍ tallunt n umahil",
+    "hint": "tallunt n umahil",
+    "notFoundError": "Tallunt n umahil ulac-itt",
+    "failedToLoad": "Teḍra-d tuccḍa! Ur yeddi ara usali n tallunt n umahil. Ɛreḍ ad tmedleḍ kra n tummant yeldin n @:appName sakin ɛreḍ tikkelt-nniḍen.",
+    "errorActions": {
+      "reportIssue": "Mmel-d ugur",
+      "reportIssueOnGithub": "Mmel-d ugur ɣef GitHub",
+      "exportLogFiles": "Sifeḍ ifuyla n uɣmis",
+      "reachOut": "Nermes-aɣ ɣef Discord"
+    },
+    "menuTitle": "Tallunin n umahil",
+    "deleteWorkspaceHintText": "Tebɣiḍ s tidet ad tekkseḍ tallunt n umahil? Tigawt-a ur tezmir ara ad tettwasemmet, yerna akk isebtar i d-tessuffɣeḍ ad yettwakkes usuffeɣ-nsen.",
+    "createSuccess": "Tallunt n umahil tettwasnulfa-d akken iwata",
+    "createFailed": "Ur yeddi ara usnulfu n tallunt n umahil",
+    "createLimitExceeded": "Tewwḍeḍ ɣer tlast tafellayt n tallunin n umahil yettwasirgen i umiḍan. Ma tesriḍ tallunin-nniḍen n umahil akken ad tkemmleḍ amahil, ma ulac aɣilif, suter-itent ɣef GitHub",
+    "deleteSuccess": "Tallunt n umahil tettwakkes akken iwata",
+    "deleteFailed": "Ur teddi ara tukksa n tallunt n umahil",
+    "openSuccess": "Tallunt n umahil teldi akken iwata",
+    "openFailed": "Ur yeddi ara ulday n tallunt n umahil",
+    "renameSuccess": "Isem n tallunt n umahil yettwasnifel akken iwata",
+    "renameFailed": "Ur yeddi ara usnifel n yisem n tallunt n umahil",
+    "updateIconSuccess": "Tignit n tallunt n umahil tettwamucceḍ akken iwata",
+    "updateIconFailed": "Ur yeddi ara umucceḍ n tignit n tallunt n umahil",
+    "cannotDeleteTheOnlyWorkspace": "Ur tezmireḍ ara ad tekkseḍ tallunt n umahil tawḥidt",
+    "fetchWorkspacesFailed": "Ur yeddi ara ujbad n tallunin n umahil",
+    "leaveCurrentWorkspace": "Ffeɣ seg tallunt n umahil",
+    "leaveCurrentWorkspacePrompt": "Tebɣiḍ s tidet ad teffɣeḍ seg tallunt n umahil tamirant?"
+  },
+  "shareAction": {
+    "buttonText": "Bḍu",
+    "workInProgress": "Qrib ad d-yas",
+    "markdown": "Markdown",
+    "html": "HTML",
+    "clipboard": "Nɣel ɣer ufus-tira",
+    "csv": "CSV",
+    "copyLink": "Nɣel aseɣwen",
+    "publishToTheWeb": "Suffeɣ-d ɣer Web",
+    "publishToTheWebHint": "Snulfu-d asmel web s AppFlowy",
+    "publish": "Suffeɣ-d",
+    "unPublish": "Kkes asuffeɣ",
+    "visitSite": "Rzu ɣer usmel",
+    "exportAsTab": "Sifeḍ s umasal",
+    "publishTab": "Suffeɣ-d",
+    "shareTab": "Bḍu",
+    "publishOnAppFlowy": "Suffeɣ-d ɣef AppFlowy",
+    "shareTabTitle": "Nced i umedhel",
+    "shareTabDescription": "I umedhel fessusen akked yal yiwen",
+    "copyLinkSuccess": "Aseɣwen yettwanɣel ɣer ufus-tira",
+    "copyShareLink": "Nɣel aseɣwen n beṭṭu",
+    "copyLinkFailed": "Anɣel n useɣwen ɣer ufus-tira ur yeddi ara",
+    "copyLinkToBlockSuccess": "Aseɣwen n yiḥder yettwanɣel ɣer ufus-tira",
+    "copyLinkToBlockFailed": "Anɣel n useɣwen n yiḥder ɣer ufus-tira ur yeddi ara",
+    "manageAllSites": "Sefrek akk ismal",
+    "updatePathName": "Mucceḍ isem n ubrid"
+  },
+  "moreAction": {
+    "small": "ameẓyan",
+    "medium": "alemmas",
+    "large": "ameqqran",
+    "fontSize": "Tiddi n tsefsit",
+    "import": "Kter",
+    "moreOptions": "Ugar n tnefrunin",
+    "wordCount": "Amḍan n wawalen: {}",
+    "charCount": "Amḍan n yisekkilen: {}",
+    "createdAt": "Yettwasnulfa-d deg: {}",
+    "deleteView": "Kkes",
+    "duplicateView": "Sleg",
+    "wordCountLabel": "Amḍan n wawalen: ",
+    "charCountLabel": "Amḍan n yisekkilen: ",
+    "createdAtLabel": "Yettwasnulfa-d deg: ",
+    "syncedAtLabel": "Yemtawi deg: ",
+    "saveAsNewPage": "Rnu iznan ɣer usebter",
+    "saveAsNewPageDisabled": "Ulac iznan i yellan"
+  },
+  "importPanel": {
+    "textAndMarkdown": "Aḍris d Markdown",
+    "documentFromV010": "Asemli seg v0.1.0",
+    "databaseFromV010": "Taffa n yisefka seg v0.1.0",
+    "notionZip": "Afaylu Zip yettwasifḍen seg Notion",
+    "csv": "CSV",
+    "database": "Taffa n yisefka"
+  },
+  "emojiIconPicker": {
+    "iconUploader": {
+      "placeholderLeft": "Zuɣer sakin sers afaylu, sit i ",
+      "placeholderUpload": "usali",
+      "placeholderRight": ", neɣ senteḍ aseɣwen n tugna.",
+      "dropToUpload": "Sers afaylu i usali",
+      "change": "Snifel"
+    }
+  },
+  "disclosureAction": {
+    "rename": "Snifel isem",
+    "delete": "Kkes",
+    "duplicate": "Sleg",
+    "unfavorite": "Kkes seg yimenyifen",
+    "favorite": "Rnu ɣer yimenyifen",
+    "openNewTab": "Ldi deg yiccer amaynut",
+    "moveTo": "Smutti ɣer",
+    "addToFavorites": "Rnu ɣer yimenyifen",
+    "copyLink": "Nɣel aseɣwen",
+    "changeIcon": "Snifel tignit",
+    "collapseAllPages": "Fneẓ akk isebtar inaddawen",
+    "movePageTo": "Smutti asebter ɣer",
+    "move": "Smutti",
+    "lockPage": "Sekkweṛ asebter"
+  },
+  "blankPageTitle": "Asebter ilem",
+  "newPageText": "Asebter amaynut",
+  "newDocumentText": "Asemli amaynut",
+  "newGridText": "Iẓiki amaynut",
+  "newCalendarText": "Awitay amaynut",
+  "newBoardText": "Tafelwit tamaynut",
+  "chat": {
+    "newChat": "Asqerdec s AI",
+    "inputMessageHint": "Steqsi @:appName AI",
+    "inputLocalAIMessageHint": "Steqsi @:appName AI adigan",
+    "unsupportedCloudPrompt": "Tamahilt-a tella kan mi ara tseqdaceḍ @:appName Cloud",
+    "relatedQuestion": "Yettwasumren",
+    "serverUnavailable": "Tuqqna teɣli. Ma ulac aɣilif, senqed tuqqna ɣer Internet sakin",
+    "aiServerUnavailable": "Ameẓlu n AI ur yelli ara tura. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki.",
+    "retry": "Ɛreḍ tikkelt-nniḍen",
+    "clickToRetry": "Sit akken ad tɛerḍeḍ tikkelt-nniḍen",
+    "regenerateAnswer": "Ales asirew",
+    "question1": "Amek ara tseqdceḍ Kanban i usefrek n twura",
+    "question2": "Sefhem tarrayt n tuddma n rray",
+    "question3": "Ayɣer ara nseqdec Rust",
+    "question4": "Tarrayt n usewwi s wayen yellan deg tenwalt-iw",
+    "question5": "Snulfu-d tugna i usebter-iw",
+    "question6": "Heggi-d tabdart n twura i yimalas i d-iteddun",
+    "aiMistakePrompt": "AI yezmer ad yeg tuccḍiwin. Senqed tilɣa tixatarin.",
+    "chatWithFilePrompt": "Tebɣiḍ ad tesqerdceḍ akked ufaylu?",
+    "indexFileSuccess": "Asmatar n ufaylu yedda akken iwata",
+    "inputActionNoPages": "Ulac igmaḍ n yisebtar",
+    "referenceSource": {
+      "zero": "0 n yiɣbula yettwafen",
+      "one": "{count} n uɣbalu yettwafen",
+      "other": "{count} n yiɣbula yettwafen"
+    },
+    "clickToMention": "Bder asebter",
+    "uploadFile": "Seddu ifuyla PDF, n uḍris neɣ n Markdown",
+    "questionDetail": "Azul {}! Amek i zemreɣ ad d-muddeɣ tallalt ass-a?",
+    "indexingFile": "Asmatar n {}",
+    "generatingResponse": "Asirew n tririt",
+    "selectSources": "Fren iɣbula",
+    "currentPage": "Asebter amiran",
+    "sourcesLimitReached": "Tzemreḍ ad tferneḍ alamma d 3 n yisemliyen n uswir afellay d yisebtar-nsen inaddawen kan",
+    "sourceUnsupported": "Asqerdec akked taffiwin n yisefka ur yettusefrak ara akka tura",
+    "regenerate": "Ɛreḍ tikkelt-nniḍen",
+    "addToPageButton": "Rnu izen ɣer usebter",
+    "addToPageTitle": "Rnu izen ɣer...",
+    "addToNewPage": "Snulfu-d asebter amaynut",
+    "addToNewPageName": "Iznan i d-yettwasuffɣen seg \"{}\"",
+    "addToNewPageSuccessToast": "Izen yettwarna ɣer",
+    "openPagePreviewFailedToast": "Ur yeddi ara ulday n usebter",
+    "changeFormat": {
+      "actionButton": "Snifel amasal",
+      "confirmButton": "Ales asirew s umasal-a",
+      "textOnly": "Aḍris",
+      "imageOnly": "Tugna kan",
+      "textAndImage": "Aḍris d tugna",
+      "text": "Taseddart",
+      "bullet": "Tabdart s tneqqiḍin",
+      "number": "Tabdart s wuṭṭunen",
+      "table": "Tafelwit",
+      "blankDescription": "Amasal n tririt",
+      "defaultDescription": "Amasal awurman n tririt",
+      "textWithImageDescription": "@:chat.changeFormat.text s tugna",
+      "numberWithImageDescription": "@:chat.changeFormat.number s tugna",
+      "bulletWithImageDescription": "@:chat.changeFormat.bullet s tugna",
+      "tableWithImageDescription": "@:chat.changeFormat.table s tugna"
+    },
+    "switchModel": {
+      "label": "Snifel tamudemt",
+      "localModel": "Tamudemt tadigant",
+      "cloudModel": "Tamudemt n usigna",
+      "autoModel": "Awurman"
+    },
+    "selectBanner": {
+      "saveButton": "Rnu ɣer …",
+      "selectMessages": "Fren iznan",
+      "nSelected": "{} yettwafernen",
+      "allSelected": "Akk ttwafernen"
+    },
+    "stopTooltip": "Seḥbes asirew"
+  },
+  "trash": {
+    "text": "Taqecwalt",
+    "restoreAll": "Err-d akk",
+    "restore": "Err-d",
+    "deleteAll": "Kkes akk",
+    "pageHeader": {
+      "fileName": "Isem n ufaylu",
+      "lastModified": "Abeddel aneggaru",
+      "created": "Yettwasnulfa-d"
+    },
+    "confirmDeleteAll": {
+      "title": "Akk isebtar deg tqecwalt",
+      "caption": "Tebɣiḍ s tidet ad tekkseḍ ayen akk yellan deg tqecwalt? Tigawt-a ur tezmir ara ad tettwasemmet."
+    },
+    "confirmRestoreAll": {
+      "title": "Err-d akk isebtar yellan deg tqecwalt",
+      "caption": "Tigawt-a ur tezmir ara ad tettwasemmet."
+    },
+    "restorePage": {
+      "title": "Err-d: {}",
+      "caption": "Tebɣiḍ s tidet ad d-terreḍ asebter-a?"
+    },
+    "mobile": {
+      "actions": "Tigawin n tqecwalt",
+      "empty": "Ulac isebtar neɣ tallunin deg tqecwalt",
+      "emptyDescription": "Smutti ayen ur teḥwaǧeḍ ara ɣer tqecwalt.",
+      "isDeleted": "yettwakkes",
+      "isRestored": "yettwarra-d"
+    },
+    "confirmDeleteTitle": "Tebɣiḍ s tidet ad tekkseḍ asebter-a i lebda?"
+  },
+  "deletePagePrompt": {
+    "text": "Asebter-a yella deg tqecwalt",
+    "restore": "Err-d asebter",
+    "deletePermanent": "Kkes i lebda",
+    "deletePermanentDescription": "Tebɣiḍ s tidet ad tekkseḍ asebter-a i lebda? Tigawt-a ur tezmir ara ad tettwasemmet."
+  },
+  "dialogCreatePageNameHint": "Isem n usebter",
+  "questionBubble": {
+    "shortcuts": "Inegzumen",
+    "whatsNew": "D acu i d amaynut?",
+    "helpAndDocumentation": "Tallalt d tsemlit",
+    "getSupport": "Awi tadhelt",
+    "markdown": "Markdown",
+    "debug": {
+      "name": "Tilɣa n useɣti",
+      "success": "Tilɣa n useɣti ttwaneɣlent ɣer ufus-tira!",
+      "fail": "Ur yezmir ara ad yenɣel tilɣa n useɣti ɣer ufus-tira"
+    },
+    "feedback": "Iwenniten"
+  },
+  "menuAppHeader": {
+    "moreButtonToolTip": "Kkes, snifel isem, d wayen-nniḍen...",
+    "addPageTooltip": "Rnu s tɣawla asebter sdaxel",
+    "defaultNewPageName": "War azwel",
+    "renameDialog": "Snifel isem",
+    "pageNameSuffix": "Anɣel"
+  },
+  "noPagesInside": "Ulac isebtar sdaxel",
+  "toolbar": {
+    "undo": "Semmet",
+    "redo": "Ales",
+    "bold": "Azuran",
+    "italic": "Yeknan",
+    "underline": "Aderrer",
+    "strike": "Ajerreḍ",
+    "numList": "Tabdart s wuṭṭunen",
+    "bulletList": "Tabdart s tneqqiḍin",
+    "checkList": "Tabdart n usenqed",
+    "inlineCode": "Tangalt deg yizirig",
+    "quote": "Iḥder n tnebdurt",
+    "header": "Tasenṭit",
+    "highlight": "Asebrureq",
+    "color": "Ini",
+    "addLink": "Rnu aseɣwen"
+  },
+  "tooltip": {
+    "lightMode": "Snifel ɣer uskar aceɛlal",
+    "darkMode": "Snifel ɣer uskar ubrik",
+    "openAsPage": "Ldi d asebter",
+    "addNewRow": "Rnu izirig amaynut",
+    "openMenu": "Sit i ulday n wumuɣ",
+    "dragRow": "Zuɣer i usmizzwer n yizirig",
+    "viewDataBase": "Wali taffa n yisefka",
+    "referencePage": "Aya d {name} yettwabedren",
+    "addBlockBelow": "Rnu iḥder ddaw-as",
+    "aiGenerate": "Sirew"
+  },
+  "sideBar": {
+    "closeSidebar": "Mdel agalis adisan",
+    "openSidebar": "Ldi agalis adisan",
+    "expandSidebar": "Semɣer agalis adisan",
+    "personal": "Udmawan",
+    "private": "Uslig",
+    "workspace": "Tallunt n umahil",
+    "favorites": "Imenyifen",
+    "clickToHidePrivate": "Sit akken ad teffreḍ tallunt tusligt\nIsebtar i d-tesnulfaḍ da ur ten-ttwalin ara wiyaḍ",
+    "clickToHideWorkspace": "Sit akken ad teffreḍ tallunt n umahil\nIsebtar i d-tesnulfaḍ da zemren ad ten-walin akk yimaslaḍen",
+    "clickToHidePersonal": "Sit akken ad teffreḍ tallunt tudmawant",
+    "clickToHideFavorites": "Sit akken ad teffreḍ tallunt n yimenyifen",
+    "addAPage": "Rnu asebter amaynut",
+    "addAPageToPrivate": "Rnu asebter ɣer tallunt tusligt",
+    "addAPageToWorkspace": "Rnu asebter ɣer tallunt n umahil",
+    "recent": "Melmi kan",
+    "today": "Ass-a",
+    "thisWeek": "Imalas-a",
+    "others": "Imenyifen iqburen",
+    "earlier": "Zik-nni",
+    "justNow": "tura kan",
+    "minutesAgo": "{count} n tesdatin aya",
+    "lastViewed": "Tamuɣli taneggarut",
+    "favoriteAt": "Yettwarna ɣer yimenyifen",
+    "emptyRecent": "Ulac isebtar n melmi kan",
+    "emptyRecentDescription": "Mi ara tettwaliḍ isebtar, ad d-banen da i wakken ad ten-tafeḍ s tefses.",
+    "emptyFavorite": "Ulac isebtar imenyifen",
+    "emptyFavoriteDescription": "Creḍ isebtar d imenyifen—ad d-banen da i wadduf s tɣawla!",
+    "removePageFromRecent": "Kkes asebter-a seg yisebtar n melmi kan?",
+    "removeSuccess": "Yettwakkes akken iwata",
+    "favoriteSpace": "Imenyifen",
+    "RecentSpace": "Melmi kan",
+    "Spaces": "Tallunin",
+    "upgradeToPro": "Ali ɣer Pro",
+    "upgradeToAIMax": "Ldi AI war tilisa",
+    "storageLimitDialogTitle": "Tfuk tallunt n uḥraz baṭel. Snerni aɣawas akken ad tesɛuḍ aḥraz war tilisa",
+    "storageLimitDialogTitleIOS": "Tfuk tallunt n uḥraz baṭel.",
+    "aiResponseLimitTitle": "Fukent tririyin baṭel n AI. Ali ɣer uɣawas Pro neɣ aɣ amarnu n AI akken ad tesɛuḍ tiririyin war tilisa",
+    "aiResponseLimitDialogTitle": "Tewwḍeḍ ɣer tlast n tririyin n AI",
+    "aiResponseLimit": "Fukent tririyin baṭel n AI.\n\nDdu ɣer Iɣewwaren -> Aɣawas -> Sit ɣef AI Max neɣ Aɣawas Pro akken ad d-tawiḍ ugar n tririyin n AI",
+    "askOwnerToUpgradeToPro": "Tallunt n umahil qrib ad as-tfak tallunt n uḥraz baṭel. Ma ulac aɣilif, suter i bab n tallunt n umahil ad yali ɣer uɣawas Pro",
+    "askOwnerToUpgradeToProIOS": "Tallunt n umahil qrib ad as-tfak tallunt n uḥraz baṭel.",
+    "askOwnerToUpgradeToAIMax": "Tallunt n umahil fukent-as tririyin baṭel n AI. Ma ulac aɣilif, suter i bab n tallunt n umahil ad yesnerni aɣawas neɣ ad d-yaɣ imarnuyen n AI",
+    "askOwnerToUpgradeToAIMaxIOS": "Tallunt n umahil fukent-as tririyin baṭel n AI.",
+    "purchaseAIMax": "Tallunt n umahil fukent-as tririyin n tugniwin n AI. Ma ulac aɣilif, suter i bab n tallunt n umahil ad d-yaɣ AI Max",
+    "aiImageResponseLimit": "Fukent tririyin n tugniwin n AI.\n\nDdu ɣer Iɣewwaren -> Aɣawas -> Sit ɣef AI Max akken ad d-tawiḍ ugar n tririyin n tugniwin n AI",
+    "purchaseStorageSpace": "Aɣ tallunt n uḥraz",
+    "singleFileProPlanLimitationDescription": "Tɛeddaḍ i tiddi tafellayt n usali n ufaylu yettwasirgen deg uɣawas baṭel. Ma ulac aɣilif, ali ɣer uɣawas Pro akken ad tessaliḍ ifuyla meqqren",
+    "purchaseAIResponse": "Aɣ ",
+    "askOwnerToUpgradeToLocalAI": "Suter i bab n tallunt n umahil ad isermed AI ɣef yibenk",
+    "upgradeToAILocal": "Selkem timudmiwin tidiganin ɣef yibenk i tbaḍnit tafellayt",
+    "upgradeToAILocalDesc": "Mmeslay d yifuyla PDF, selhu tira, sakin ččaṛ tifelwa s wudem awurman s AI adigan"
+  },
+  "notifications": {
+    "export": {
+      "markdown": "Tazmilt tettusifeḍ ɣer Markdown",
+      "path": "Documents/flowy"
+    }
+  },
+  "contactsPage": {
+    "title": "Inermisen",
+    "whatsHappening": "D acu i iḍerrun imalas-a?",
+    "addContact": "Rnu anermis",
+    "editContact": "Ẓreg anermis"
+  },
+  "button": {
+    "ok": "IH",
+    "confirm": "Sentem",
+    "done": "Immed",
+    "cancel": "Semmet",
+    "signIn": "Kcem",
+    "signOut": "Ffeɣ",
+    "complete": "Fakk",
+    "change": "Snifel",
+    "save": "Sekles",
+    "generate": "Sirew",
+    "esc": "ESC",
+    "keep": "Eǧǧ",
+    "tryAgain": "Ɛreḍ tikkelt-nniḍen",
+    "discard": "Anef",
+    "replace": "Semselsi",
+    "insertBelow": "Ger ddaw-as",
+    "insertAbove": "Ger nnig-s",
+    "upload": "Sali",
+    "edit": "Ẓreg",
+    "delete": "Kkes",
+    "copy": "Nɣel",
+    "duplicate": "Sleg",
+    "putback": "Err-d",
+    "update": "Mucceḍ",
+    "share": "Bḍu",
+    "removeFromFavorites": "Kkes seg yimenyifen",
+    "removeFromRecent": "Kkes seg yisebtar n melmi kan",
+    "addToFavorites": "Rnu ɣer yimenyifen",
+    "favoriteSuccessfully": "Yettwarna ɣer yimenyifen akken iwata",
+    "unfavoriteSuccessfully": "Yettwakkes seg yimenyifen akken iwata",
+    "duplicateSuccessfully": "Yettwasleg akken iwata",
+    "rename": "Snifel isem",
+    "helpCenter": "Ammas n tallalt",
+    "add": "Rnu",
+    "yes": "Ih",
+    "no": "Ala",
+    "clear": "Sfeḍ",
+    "remove": "Kkes",
+    "dontRemove": "Ur ttekkes ara",
+    "copyLink": "Nɣel aseɣwen",
+    "align": "Rigel",
+    "login": "Kcem",
+    "logout": "Ffeɣ",
+    "deleteAccount": "Kkes amiḍan",
+    "back": "Uɣal",
+    "signInGoogle": "Kemmel s Google",
+    "signInGithub": "Kemmel s GitHub",
+    "signInDiscord": "Kemmel s Discord",
+    "more": "Ugar",
+    "create": "Snulfu-d",
+    "close": "Mdel",
+    "next": "Uḍfir",
+    "previous": "Uzwir",
+    "submit": "Azen",
+    "download": "Sider",
+    "backToHome": "Uɣal ɣer usebter agejdan",
+    "viewing": "Tamuɣli",
+    "editing": "Aẓrag",
+    "gotIt": "Fehmeɣ",
+    "retry": "Ɛreḍ tikkelt-nniḍen",
+    "uploadFailed": "Asali ur yeddi ara.",
+    "copyLinkOriginal": "Nɣel aseɣwen ɣer uneṣli"
+  },
+  "label": {
+    "welcome": "Anṣuf!",
+    "firstName": "Isem",
+    "middleName": "Isem alemmas",
+    "lastName": "Isem n twacult",
+    "stepX": "Amecwaṛ {X}"
+  },
+  "oAuth": {
+    "err": {
+      "failedTitle": "Ur yezmir ara ad yeqqen ɣer umiḍan.",
+      "failedMsg": "Ma ulac aɣilif, ḍmen belli tfukeḍ akala n unekcum deg yiminig."
+    },
+    "google": {
+      "title": "ANEKCUM S GOOGLE",
+      "instruction1": "I wakken ad d-tektereḍ inermisen n Google, yessefk ad tefkeḍ tasiregt i usnas-a s useqdec n yiminig web.",
+      "instruction2": "Nɣel tangalt-a ɣer ufus-tira s usiti ɣef tignit neɣ s ufran n uḍris:",
+      "instruction3": "Ddu ɣer useɣwen-a deg yiminig web, sakin sekcem tangalt n ufella:",
+      "instruction4": "Sit ɣef tqeffalt n wadda mi ara tfakkeḍ ajerred:"
+    }
+  },
+  "settings": {
+    "title": "Iɣewwaren",
+    "popupMenuItem": {
+      "settings": "Iɣewwaren",
+      "members": "Imaslaḍen",
+      "trash": "Taqecwalt",
+      "helpAndDocumentation": "Tallalt d tsemlit",
+      "getSupport": "Awi tadhelt"
+    },
+    "sites": {
+      "title": "Ismal",
+      "namespaceTitle": "Tallunt n yismawen",
+      "namespaceDescription": "Sefrek tallunt n yismawen d usebter agejdan",
+      "namespaceHeader": "Tallunt n yismawen",
+      "homepageHeader": "Asebter agejdan",
+      "updateNamespace": "Mucceḍ tallunt n yismawen",
+      "removeHomepage": "Kkes asebter agejdan",
+      "selectHomePage": "Fren asebter",
+      "clearHomePage": "Sfeḍ asebter agejdan i tallunt-a n yismawen",
+      "customUrl": "URL udmawan",
+      "homePage": {
+        "upgradeToPro": "Ali ɣer uɣawas Pro akken ad tesbaduḍ asebter agejdan"
+      },
+      "namespace": {
+        "description": "Abeddel-a ad yeddu ɣef akk yisebtar i d-yettwasuffɣen deg tallunt-a n yismawen",
+        "tooltip": "Nesɛa azref ad nekkes yal tallunt n yismawen ur iwatan ara",
+        "updateExistingNamespace": "Mucceḍ tallunt n yismawen yellan",
+        "upgradeToPro": "Ali ɣer uɣawas Pro akken ad d-tawiḍ tallunt n yismawen tudmawant",
+        "redirectToPayment": "Awelleh ɣer usebter n ufru...",
+        "onlyWorkspaceOwnerCanSetHomePage": "Ala bab n tallunt n umahil i izemren ad isbadu asebter agejdan",
+        "pleaseAskOwnerToSetHomePage": "Ma ulac aɣilif, suter i bab n tallunt n umahil ad yali ɣer uɣawas Pro"
+      },
+      "publishedPage": {
+        "title": "Akk isebtar i d-yettwasuffɣen",
+        "description": "Sefrek isebtar i d-yettwasuffɣen",
+        "page": "Asebter",
+        "pathName": "Isem n ubrid",
+        "date": "Azemz n usuffeɣ",
+        "emptyHinText": "Ulac isebtar i d-yettwasuffɣen deg tallunt-a n umahil",
+        "noPublishedPages": "Ulac isebtar i d-yettwasuffɣen",
+        "settings": "Iɣewwaren n usuffeɣ",
+        "clickToOpenPageInApp": "Ldi asebter deg usnas",
+        "clickToOpenPageInBrowser": "Ldi asebter deg yiminig"
+      },
+      "error": {
+        "failedToGeneratePaymentLink": "Ur yeddi ara usirew n useɣwen n ufru i uɣawas Pro",
+        "failedToUpdateNamespace": "Ur yeddi ara umucceḍ n tallunt n yismawen",
+        "proPlanLimitation": "Yessefk ad taliḍ ɣer uɣawas Pro akken ad tmuccḍeḍ tallunt n yismawen",
+        "namespaceAlreadyInUse": "Tallunt-a n yismawen tettwaṭṭef yakan, ma ulac aɣilif ɛreḍ tayeḍ",
+        "invalidNamespace": "Tallunt n yismawen d tarameɣtut, ma ulac aɣilif ɛreḍ tayeḍ",
+        "namespaceLengthAtLeast2Characters": "Tallunt n yismawen yessefk ad tesɛu ma drus 2 n yisekkilen",
+        "onlyWorkspaceOwnerCanUpdateNamespace": "Ala bab n tallunt n umahil i izemren ad imucceḍ tallunt n yismawen",
+        "onlyWorkspaceOwnerCanRemoveHomepage": "Ala bab n tallunt n umahil i izemren ad yekkes asebter agejdan",
+        "setHomepageFailed": "Ur yeddi ara usbadu n usebter agejdan",
+        "namespaceTooLong": "Tallunt n yismawen ɣezzifet aṭas, ma ulac aɣilif ɛreḍ tayeḍ",
+        "namespaceTooShort": "Tallunt n yismawen wezzilet aṭas, ma ulac aɣilif ɛreḍ tayeḍ",
+        "namespaceIsReserved": "Tallunt n yismawen tettwaḥrez, ma ulac aɣilif ɛreḍ tayeḍ",
+        "updatePathNameFailed": "Ur yeddi ara umucceḍ n yisem n ubrid",
+        "removeHomePageFailed": "Ur teddi ara tukksa n usebter agejdan",
+        "publishNameContainsInvalidCharacters": "Isem n ubrid yegber isekkilen irameɣta, ma ulac aɣilif ɛreḍ wayeḍ",
+        "publishNameTooShort": "Isem n ubrid wezzil aṭas, ma ulac aɣilif ɛreḍ wayeḍ",
+        "publishNameTooLong": "Isem n ubrid ɣezzif aṭas, ma ulac aɣilif ɛreḍ wayeḍ",
+        "publishNameAlreadyInUse": "Isem n ubrid yettwaseqdac yakan, ma ulac aɣilif ɛreḍ wayeḍ",
+        "namespaceContainsInvalidCharacters": "Tallunt n yismawen tegber isekkilen irameɣta, ma ulac aɣilif ɛreḍ tayeḍ",
+        "publishPermissionDenied": "Ala bab n tallunt n umahil neɣ amsuffeɣ n usebter i izemren ad isefrek iɣewwaren n usuffeɣ",
+        "publishNameCannotBeEmpty": "Isem n ubrid ur yezmir ara ad yili d ilem, ma ulac aɣilif ɛreḍ wayeḍ"
+      },
+      "success": {
+        "namespaceUpdated": "Tallunt n yismawen tettwamucceḍ akken iwata",
+        "setHomepageSuccess": "Asebter agejdan yettwasbadu akken iwata",
+        "updatePathNameSuccess": "Isem n ubrid yettwamucceḍ akken iwata",
+        "removeHomePageSuccess": "Asebter agejdan yettwakkes akken iwata"
+      }
+    },
+    "accountPage": {
+      "menuLabel": "Amiḍan d usnas",
+      "title": "Amiḍan-iw",
+      "general": {
+        "title": "Isem n umiḍan d tugna n umaɣnu",
+        "changeProfilePicture": "Snifel tugna n umaɣnu"
+      },
+      "email": {
+        "title": "Imayl",
+        "actions": {
+          "change": "Snifel imayl"
+        }
+      },
+      "login": {
+        "title": "Anekcum ɣer umiḍan",
+        "loginLabel": "Kcem",
+        "logoutLabel": "Ffeɣ"
+      },
+      "isUpToDate": "@:appName yella deg lqem aneggaru!",
+      "officialVersion": "Lqem {version} (Lqem unṣib)"
+    },
+    "workspacePage": {
+      "menuLabel": "Tallunt n umahil",
+      "title": "Tallunt n umahil",
+      "description": "Sagen timeẓri, asentel, tasefsit, taneɣruft n uḍris, amasal n uzemz d wakud, akked tutlayt n tallunt n umahil.",
+      "workspaceName": {
+        "title": "Isem n tallunt n umahil"
+      },
+      "workspaceIcon": {
+        "title": "Tignit n tallunt n umahil",
+        "description": "Sali tugna neɣ seqdec imuji i tallunt n umahil. Tignit ad d-tban deg ugalis adisan d yilɣa."
+      },
+      "appearance": {
+        "title": "Timeẓri",
+        "description": "Sagen timeẓri, asentel, tasefsit, taneɣruft n uḍris, azemz, akud d tutlayt n tallunt n umahil.",
+        "options": {
+          "system": "Awurman",
+          "light": "Aceɛlal",
+          "dark": "Ubrik"
+        }
+      },
+      "resetCursorColor": {
+        "title": "Ales awennez n yini n tḥnaccaṭ n usemli",
+        "description": "Tebɣiḍ s tidet ad talseḍ awennez n yini n tḥnaccaṭ?"
+      },
+      "resetSelectionColor": {
+        "title": "Ales awennez n yini n tefrayt n usemli",
+        "description": "Tebɣiḍ s tidet ad talseḍ awennez n yini n tefrayt?"
+      },
+      "resetWidth": {
+        "resetSuccess": "Tehri n usemli yettwales uwennez-is akken iwata"
+      },
+      "theme": {
+        "title": "Asentel",
+        "description": "Fren asentel azarbadu, neɣ sali asentel udmawan.",
+        "uploadCustomThemeTooltip": "Sali asentel udmawan",
+        "failedToLoadThemes": "Ur yeddi ara usali n yisental, ma ulac aɣilif senqed iɣewwaren n tsirag deg Iɣewwaren n unagraw > Tabaḍnit d tɣellist > Ifuyla d yikaramen > @:appName"
+      },
+      "workspaceFont": {
+        "title": "Tasefsit n tallunt n umahil",
+        "noFontHint": "Ulac tasefsit i d-yettwafen, ɛreḍ awal-nniḍen."
+      },
+      "textDirection": {
+        "title": "Tanila n uḍris",
+        "leftToRight": "Seg zelmeḍ ɣer yeffus",
+        "rightToLeft": "Seg yeffus ɣer zelmeḍ",
+        "auto": "Awurman",
+        "enableRTLItems": "Sermed iferdisen RTL deg tfeggagt n yifecka"
+      },
+      "layoutDirection": {
+        "title": "Tanila n tneɣruft",
+        "leftToRight": "Seg zelmeḍ ɣer yeffus",
+        "rightToLeft": "Seg yeffus ɣer zelmeḍ"
+      },
+      "dateTime": {
+        "title": "Azemz d wakud",
+        "example": "{} ɣef {} ({})",
+        "24HourTime": "Akud n 24 n yisragen",
+        "dateFormat": {
+          "label": "Amasal n uzemz",
+          "local": "Adigan",
+          "us": "US",
+          "iso": "ISO",
+          "friendly": "Agaman",
+          "dmy": "Ass/Ayyur/Aseggas"
+        }
+      },
+      "language": {
+        "title": "Tutlayt"
+      },
+      "deleteWorkspacePrompt": {
+        "title": "Kkes tallunt n umahil",
+        "content": "Tebɣiḍ s tidet ad tekkseḍ tallunt-a n umahil? Tigawt-a ur tezmir ara ad tettwasemmet, yerna akk isebtar i d-yettwasuffɣen ad yettwakkes usuffeɣ-nsen."
+      },
+      "leaveWorkspacePrompt": {
+        "title": "Ffeɣ seg tallunt n umahil",
+        "content": "Tebɣiḍ s tidet ad teffɣeḍ seg tallunt-a n umahil? Ad tesṛuḥeḍ adduf ɣer akk yisebtar d yisefka yellan deg-s.",
+        "success": "Teffɣeḍ seg tallunt n umahil akken iwata.",
+        "fail": "Ur teddi ara tuffɣa seg tallunt n umahil."
+      },
+      "manageWorkspace": {
+        "title": "Sefrek tallunt n umahil",
+        "leaveWorkspace": "Ffeɣ seg tallunt n umahil",
+        "deleteWorkspace": "Kkes tallunt n umahil"
+      }
+    },
+    "manageDataPage": {
+      "menuLabel": "Sefrek isefka",
+      "title": "Sefrek isefka",
+      "description": "Sefrek aḥraz adigan n yisefka neɣ kter isefka yellan ɣer @:appName.",
+      "dataStorage": {
+        "title": "Adig n uḥraz n yifuyla",
+        "tooltip": "Sefrek anda i ttwasekelsen yisefka",
+        "actions": {
+          "change": "Snifel abrid",
+          "open": "Ldi akaram",
+          "openTooltip": "Ldi adig n ukaram n yisefka amiran",
+          "copy": "Nɣel abrid",
+          "copiedHint": "Abrid yettwanɣel!",
+          "resetTooltip": "Ales awennez ɣer wadig amezwer"
+        },
+        "resetDialog": {
+          "title": "Tebɣiḍ s tidet?",
+          "description": "Allus n uwennez n ubrid ɣer wadig amezwer n yisefka ur ittekkes ara isefka. Ma tebɣiḍ ad talseḍ taktert n yisefka imiranen, nɣel uqbel abrid n wadig amiran."
+        }
+      },
+      "importData": {
+        "title": "Kter isefka",
+        "tooltip": "Kter isefka seg yikaramen n uḥraz neɣ n yisefka n @:appName",
+        "description": "Nɣel isefka seg ukaram uffiɣ n yisefka n @:appName",
+        "action": "Snirem afaylu"
+      },
+      "encryption": {
+        "title": "Awgelhen",
+        "tooltip": "Sefrek amek i ttwasekelsen d wamek i ttwawgelhnen yisefka",
+        "descriptionNoEncryption": "Asermed n uwgelhen ad iwgelhen akk isefka. Tigawt-a ur tezmir ara ad tettwasemmet.",
+        "descriptionEncrypted": "Isefka ttwawgelhnen.",
+        "action": "Wgelhen isefka",
+        "dialog": {
+          "title": "Wgelhen akk isefka?",
+          "description": "Awgelhen n akk yisefka ad ten-yeǧǧ d iɣelsanen. Tigawt-a UR TEZMIR ARA ad tettwasemmet. Tebɣiḍ s tidet ad tkemmleḍ?"
+        }
+      },
+      "cache": {
+        "title": "Sfeḍ tazarkatut",
+        "description": "Yettɛawan deg uferru n wuguren am tugniwin ur nettali ara, isebtar ixuṣṣen deg tallunt, d tsefsayin ur nettali ara. Aya ur yettḥaz ara isefka.",
+        "dialog": {
+          "title": "Sfeḍ tazarkatut",
+          "description": "Yettɛawan deg uferru n wuguren am tugniwin ur nettali ara, isebtar ixuṣṣen deg tallunt, d tsefsayin ur nettali ara. Aya ur yettḥaz ara isefka.",
+          "successHint": "Tazarkatut tettwasfeḍ!"
+        }
+      },
+      "data": {
+        "fixYourData": "Seɣti isefka",
+        "fixButton": "Seɣti",
+        "fixYourDataDescription": "Ma tufiḍ uguren deg yisefka, tzemreḍ ad tɛerḍeḍ ad ten-tseɣtiḍ da."
+      }
+    },
+    "shortcutsPage": {
+      "menuLabel": "Inegzumen",
+      "title": "Inegzumen",
+      "editBindingHint": "Sekcem anegzum amaynut",
+      "searchHint": "Nadi",
+      "actions": {
+        "resetDefault": "Ales awennez ɣer umezwer"
+      },
+      "errorPage": {
+        "message": "Ur yeddi ara usali n yinegzumen: {}",
+        "howToFix": "Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen. Ma yeqqim wugur, nermes-aɣ ɣef GitHub."
+      },
+      "resetDialog": {
+        "title": "Ales awennez n yinegzumen",
+        "description": "Aya ad yales awennez n akk yinegzumen n unasiw ɣer umezwer, ur tezmireḍ ara ad tsemmteḍ aya ticki. Tebɣiḍ s tidet ad tkemmleḍ?",
+        "buttonLabel": "Ales awennez"
+      },
+      "conflictDialog": {
+        "title": "{} yettwaseqdac tura",
+        "descriptionPrefix": "Anegzum-a n unasiw yettwaseqdac tura sɣur ",
+        "descriptionSuffix": ". Ma tsemselsiḍ anegzum-a n unasiw, ad yettwakkes seg {}.",
+        "confirmLabel": "Kemmel"
+      },
+      "editTooltip": "Sit akken ad tebduḍ aẓrag n unegzum n unasiw",
+      "keybindings": {
+        "toggleToDoList": "Sermed/ssens tabdart n twura",
+        "insertNewParagraphInCodeblock": "Ger taseddart tamaynut",
+        "pasteInCodeblock": "Senteḍ deg yiḥder n tengalt",
+        "selectAllCodeblock": "Fren akk",
+        "indentLineCodeblock": "Ger snat n tallunin deg tezwara n yizirig",
+        "outdentLineCodeblock": "Kkes snat n tallunin deg tezwara n yizirig",
+        "twoSpacesCursorCodeblock": "Ger snat n tallunin deg wadig n tḥnaccaṭ",
+        "copy": "Nɣel tafrayt",
+        "paste": "Senteḍ agbur",
+        "cut": "Gzem tafrayt",
+        "alignLeft": "Rigel aḍris ɣer zelmeḍ",
+        "alignCenter": "Rigel aḍris deg tlemmast",
+        "alignRight": "Rigel aḍris ɣer yeffus",
+        "insertInlineMathEquation": "Ger tagda n tusnakt deg yizirig",
+        "undo": "Semmet",
+        "redo": "Ales",
+        "convertToParagraph": "Selket iḥder ɣer tseddart",
+        "backspace": "Kkes",
+        "deleteLeftWord": "Kkes awal n zelmeḍ",
+        "deleteLeftSentence": "Kkes tafyirt n zelmeḍ",
+        "delete": "Kkes asekkil n yeffus",
+        "deleteMacOS": "Kkes asekkil n zelmeḍ",
+        "deleteRightWord": "Kkes awal n yeffus",
+        "moveCursorLeft": "Smutti taḥnaccaṭ ɣer zelmeḍ",
+        "moveCursorBeginning": "Smutti taḥnaccaṭ ɣer tezwara",
+        "moveCursorLeftWord": "Smutti taḥnaccaṭ s yiwen n wawal ɣer zelmeḍ",
+        "moveCursorLeftSelect": "Fren sakin smutti taḥnaccaṭ ɣer zelmeḍ",
+        "moveCursorBeginSelect": "Fren sakin smutti taḥnaccaṭ ɣer tezwara",
+        "moveCursorLeftWordSelect": "Fren sakin smutti taḥnaccaṭ s yiwen n wawal ɣer zelmeḍ",
+        "moveCursorRight": "Smutti taḥnaccaṭ ɣer yeffus",
+        "moveCursorEnd": "Smutti taḥnaccaṭ ɣer taggara",
+        "moveCursorRightWord": "Smutti taḥnaccaṭ s yiwen n wawal ɣer yeffus",
+        "moveCursorRightSelect": "Fren sakin smutti taḥnaccaṭ ɣer yeffus",
+        "moveCursorEndSelect": "Fren sakin smutti taḥnaccaṭ ɣer taggara",
+        "moveCursorRightWordSelect": "Fren sakin smutti taḥnaccaṭ s yiwen n wawal ɣer yeffus",
+        "moveCursorUp": "Smutti taḥnaccaṭ ɣer ufella",
+        "moveCursorTopSelect": "Fren sakin smutti taḥnaccaṭ ɣer ufella maḍi",
+        "moveCursorTop": "Smutti taḥnaccaṭ ɣer ufella maḍi",
+        "moveCursorUpSelect": "Fren sakin smutti taḥnaccaṭ ɣer ufella",
+        "moveCursorBottomSelect": "Fren sakin smutti taḥnaccaṭ ɣer wadda maḍi",
+        "moveCursorBottom": "Smutti taḥnaccaṭ ɣer wadda maḍi",
+        "moveCursorDown": "Smutti taḥnaccaṭ ɣer wadda",
+        "moveCursorDownSelect": "Fren sakin smutti taḥnaccaṭ ɣer wadda",
+        "home": "Ddu ɣer ufella maḍi",
+        "end": "Ddu ɣer wadda maḍi",
+        "toggleBold": "Sermed/ssens azuran",
+        "toggleItalic": "Sermed/ssens aḍris yeknan",
+        "toggleUnderline": "Sermed/ssens aderrer",
+        "toggleStrikethrough": "Sermed/ssens ajerreḍ",
+        "toggleCode": "Sermed/ssens tangalt deg yizirig",
+        "toggleHighlight": "Sermed/ssens asebrureq",
+        "showLinkMenu": "Sken umuɣ n yiseɣwan",
+        "openInlineLink": "Ldi aseɣwen deg yizirig",
+        "openLinks": "Ldi akk iseɣwan yettwafernen",
+        "indent": "Siẓ",
+        "outdent": "Kkes asiẓi",
+        "exit": "Ffeɣ seg uẓrag",
+        "pageUp": "Ddu s yiwen n usebter ɣer ufella",
+        "pageDown": "Ddu s yiwen n usebter ɣer wadda",
+        "selectAll": "Fren akk",
+        "pasteWithoutFormatting": "Senteḍ agbur war amasal",
+        "showEmojiPicker": "Sken amefran n yimujiyen",
+        "enterInTableCell": "Rnu tuɣalin ɣer yizirig deg tfelwit",
+        "leftInTableCell": "Smutti s yiwet n tebniqt ɣer zelmeḍ deg tfelwit",
+        "rightInTableCell": "Smutti s yiwet n tebniqt ɣer yeffus deg tfelwit",
+        "upInTableCell": "Ali s yiwet n tebniqt deg tfelwit",
+        "downInTableCell": "Ader s yiwet n tebniqt deg tfelwit",
+        "tabInTableCell": "Ddu ɣer tebniqt tuḍfirt yellan deg tfelwit",
+        "shiftTabInTableCell": "Ddu ɣer tebniqt tuzwirt yellan deg tfelwit",
+        "backSpaceInTableCell": "Ḥbes deg tezwara n tebniqt"
+      },
+      "commands": {
+        "codeBlockNewParagraph": "Ger taseddart tamaynut ɣer tama n yiḥder n tengalt",
+        "codeBlockIndentLines": "Ger snat n tallunin deg tezwara n yizirig deg yiḥder n tengalt",
+        "codeBlockOutdentLines": "Kkes snat n tallunin deg tezwara n yizirig deg yiḥder n tengalt",
+        "codeBlockAddTwoSpaces": "Ger snat n tallunin deg wadig n teḥnaccaṭ deg yiḥder n tengalt",
+        "codeBlockSelectAll": "Fren akk agbur yellan daxel n yiḥder n tengalt",
+        "codeBlockPasteText": "Senteḍ aḍris deg yiḥder n tengalt",
+        "textAlignLeft": "Rigel aḍris ɣer zelmeḍ",
+        "textAlignCenter": "Rigel aḍris deg tlemmast",
+        "textAlignRight": "Rigel aḍris ɣer yeffus"
+      },
+      "couldNotLoadErrorMsg": "Ur yeddi ara usali n yinegzumen, ɛreḍ tikkelt-nniḍen",
+      "couldNotSaveErrorMsg": "Ur yeddi ara usekles n yinegzumen, ɛreḍ tikkelt-nniḍen"
+    },
+    "aiPage": {
+      "title": "Iɣewwaren n AI",
+      "menuLabel": "Iɣewwaren n AI",
+      "keys": {
+        "enableAISearchTitle": "Anadi s AI",
+        "aiSettingsDescription": "Fren tamudemt tamenyift i uselkem n AppFlowy AI. Tura yegber GPT-4o, GPT-o3-mini, DeepSeek R1, Claude 3.5 Sonnet, d tmudmiwin yellan deg Ollama",
+        "loginToEnableAIFeature": "Timahilin n AI ttusremdent kan seld unekcum s @:appName Cloud. Ma ulac amiḍan @:appName, ddu ɣer 'Amiḍan-iw' akken ad tjerrdeḍ",
+        "llmModel": "Tamudemt n tutlayt",
+        "globalLLMModel": "Tamudemt n tutlayt tamatut",
+        "readOnlyField": "Urti-a i tɣuri kan",
+        "llmModelType": "Tawsit n tmudemt n tutlayt",
+        "downloadLLMPrompt": "Sider {}",
+        "downloadAppFlowyOfflineAI": "Asader n ukemmus n AI war tuqqna ad isermed aselkem n AI ɣef yibenk. Tebɣiḍ ad tkemmleḍ?",
+        "downloadLLMPromptDetail": "Asader n tmudemt tadigant {} ad yeṭṭef alamma d {} seg tallunt n uḥraz. Tebɣiḍ ad tkemmleḍ?",
+        "downloadBigFilePrompt": "Asader yezmer ad yeṭṭef azal n 10 n tesdatin akken ad yemmed",
+        "downloadAIModelButton": "Sider",
+        "downloadingModel": "Asader...",
+        "localAILoaded": "Tamudemt n AI adigan tettwarna akken iwata yerna tewjed i useqdec",
+        "localAIStart": "AI adigan la yettnekkar. Ma yeẓẓay, ɛreḍ ad t-tessenseḍ sakin ad t-tesremdeḍ",
+        "localAILoading": "Tamudemt n usqerdec n AI adigan la tettali...",
+        "localAIStopped": "AI adigan yeḥbes",
+        "localAIRunning": "AI adigan la iteddu",
+        "localAINotReadyRetryLater": "AI adigan la yettwawennaz, ma ulac aɣilif ɛreḍ ticki",
+        "localAIDisabled": "La tseqdaceḍ AI adigan, maca yensa. Ma ulac aɣilif ddu ɣer yiɣewwaren akken ad t-tesremdeḍ neɣ ɛreḍ tamudemt-nniḍen",
+        "localAIInitializing": "AI adigan la yettali. Aya yezmer ad yeṭṭef kra n tsinin almend n yibenk",
+        "localAINotReadyTextFieldPrompt": "Ur tezmireḍ ara ad tẓergeḍ deg wakud n usali n AI adigan",
+        "localAIDisabledTextFieldPrompt": "Ur tezmireḍ ara ad tẓergeḍ mi ara yili AI adigan yensa",
+        "failToLoadLocalAI": "Ur yeddi ara usenker n AI adigan.",
+        "restartLocalAI": "Ales asenker",
+        "disableLocalAITitle": "Ssens AI adigan",
+        "disableLocalAIDescription": "Tebɣiḍ ad tessenseḍ AI adigan?",
+        "localAIToggleTitle": "AppFlowy Local AI (LAI)",
+        "localAIToggleSubTitle": "Selkem timudmiwin n AI adigan yennernan akk daxel n AppFlowy i tbaḍnit d tɣellist tafellayt",
+        "offlineAIInstruction1": "Ḍfer",
+        "offlineAIInstruction2": "tinaḍin",
+        "offlineAIInstruction3": "akken ad tesremdeḍ AI war tuqqna.",
+        "offlineAIDownload1": "Ma ur tessidreḍ ara yakan AppFlowy AI, ma ulac aɣilif",
+        "offlineAIDownload2": "sider-it",
+        "offlineAIDownload3": "qbel",
+        "activeOfflineAI": "Urmid",
+        "downloadOfflineAI": "Sider",
+        "openModelDirectory": "Ldi akaram",
+        "laiNotReady": "Asnas Local AI ur yettusbedd ara akken iwata.",
+        "ollamaNotReady": "Aqeddac Ollama ur yewjid ara.",
+        "pleaseFollowThese": "Ma ulac aɣilif, ḍfer",
+        "instructions": "tinaḍin-a",
+        "installOllamaLai": "akken ad tesbeddeḍ Ollama d AppFlowy Local AI.",
+        "modelsMissing": "Ur d-ttwafent ara tmudmiwin yettwasutren: ",
+        "downloadModel": "akken ad tent-tessidreḍ."
+      }
+    },
+    "planPage": {
+      "menuLabel": "Aɣawas",
+      "title": "Aɣawas n wazalen",
+      "planUsage": {
+        "title": "Agzul n useqdec n uɣawas",
+        "storageLabel": "Aḥraz",
+        "storageUsage": "{} seg {} GB",
+        "unlimitedStorageLabel": "Aḥraz war talast",
+        "collaboratorsLabel": "Imaslaḍen",
+        "collaboratorsUsage": "{} seg {}",
+        "aiResponseLabel": "Tiririyin n AI",
+        "aiResponseUsage": "{} seg {}",
+        "unlimitedAILabel": "Tiririyin war talast",
+        "proBadge": "Pro",
+        "aiMaxBadge": "AI Max",
+        "aiOnDeviceBadge": "AI ɣef yibenk i Mac",
+        "memberProToggle": "Ugar n yimaslaḍen, AI war talast d wadduf n yinebgiwen",
+        "aiMaxToggle": "AI war talast d wadduf ɣer tmudmiwin leqqayen",
+        "aiOnDeviceToggle": "AI adigan i tbaḍnit tafellayt",
+        "aiCredit": {
+          "title": "Rnu asmad n @:appName AI",
+          "price": "{}",
+          "priceDescription": "i 1,000 n yismaden",
+          "purchase": "Aɣ AI",
+          "info": "Rnu 1,000 n yismaden n AI i yal tallunt n umahil sakin seddu AI udmawan deg umahil i yigmaḍ uḥricen d yiruraden alamma d:",
+          "infoItemOne": "10,000 n tririyin i yal taffa n yisefka",
+          "infoItemTwo": "1,000 n tririyin i yal tallunt n umahil"
+        },
+        "currentPlan": {
+          "bannerLabel": "Aɣawas amiran",
+          "freeTitle": "Baṭel",
+          "proTitle": "Pro",
+          "teamTitle": "Tarbaɛt",
+          "freeInfo": "Iwata i yimdanen alamma d 2 n yimaslaḍen akken ad suddsen kullec",
+          "proInfo": "Iwata i trebbaɛ timeẓyanin d tlemmasin alamma d 10 n yimaslaḍen.",
+          "teamInfo": "Iwata i trebbaɛ akk tinfarasin yettusuddsen akken iwata.",
+          "upgrade": "Snifel aɣawas",
+          "canceledInfo": "Aɣawas yettwasemmet, ad yuɣal ɣer uɣawas Baṭel deg {}."
+        },
+        "addons": {
+          "title": "Imarnuyen",
+          "addLabel": "Rnu",
+          "activeLabel": "Yettwarna",
+          "aiMax": {
+            "title": "AI Max",
+            "description": "Tiririyin n AI war talast s tmudmiwin n AI leqqayen, akked 50 n tugniwin n AI deg wayyur",
+            "price": "{}",
+            "priceInfo": "I yal aseqdac deg wayyur s ufru aseggasan"
+          },
+          "aiOnDevice": {
+            "title": "AI ɣef yibenk i Mac",
+            "description": "Selkem Mistral 7B, LLAMA 3, d wugar n tmudmiwin tidiganin ɣef uselkim",
+            "price": "{}",
+            "priceInfo": "I yal aseqdac deg wayyur s ufru aseggasan",
+            "recommend": "Yettuwelleh M1 neɣ amaynut ugar"
+          }
+        },
+        "deal": {
+          "bannerLabel": "Asumer n useggas amaynut!",
+          "title": "Semɣer tarbaɛt!",
+          "info": "Snerni aɣawas sakin segfer 10% deg yiɣuwas Pro d Tarbaɛt! Snerni tinfarist n tallunt n umahil s tmahilin timaynutin ijehden, gar-asent @:appName AI.",
+          "viewPlans": "Wali iɣuwas"
+        }
+      }
+    },
+    "billingPage": {
+      "menuLabel": "Tifatturin",
+      "title": "Tifatturin",
+      "plan": {
+        "title": "Aɣawas",
+        "freeLabel": "Baṭel",
+        "proLabel": "Pro",
+        "planButtonLabel": "Snifel aɣawas",
+        "billingPeriod": "Tawala n tfatturt",
+        "periodButtonLabel": "Ẓreg tawala"
+      },
+      "paymentDetails": {
+        "title": "Ifatusen n ufru",
+        "methodLabel": "Tarrayt n ufru",
+        "methodButtonLabel": "Ẓreg tarrayt"
+      },
+      "addons": {
+        "title": "Imarnuyen",
+        "addLabel": "Rnu",
+        "removeLabel": "Kkes",
+        "renewLabel": "Smaynu",
+        "aiMax": {
+          "label": "AI Max",
+          "description": "Ldi AI war talast d tmudmiwin leqqayen",
+          "activeDescription": "Tafatturt tuḍfirt ass n {}",
+          "canceledDescription": "AI Max ad yili yewjed alamma d {}"
+        },
+        "aiOnDevice": {
+          "label": "AI ɣef yibenk i Mac",
+          "description": "Ldi AI ɣef yibenk war talast",
+          "activeDescription": "Tafatturt tuḍfirt ass n {}",
+          "canceledDescription": "AI ɣef yibenk i Mac ad yili yewjed alamma d {}"
+        },
+        "removeDialog": {
+          "title": "Kkes {}",
+          "description": "Tebɣiḍ s tidet ad tekkseḍ {plan}? Ad tesṛuḥeḍ adduf ɣer tmahilin d yibɣuren n {plan} imiren kan."
+        }
+      },
+      "currentPeriodBadge": "AMIRAN",
+      "changePeriod": "Snifel tawala",
+      "planPeriod": "Tawala: {}",
+      "monthlyInterval": "Ayyuran",
+      "monthlyPriceInfo": "i yal amkan s ufru ayyuran",
+      "annualInterval": "Aseggasan",
+      "annualPriceInfo": "i yal amkan s ufru aseggasan"
+    },
+    "comparePlanDialog": {
+      "title": "Semzazal sakin fren aɣawas",
+      "planFeatures": "Aɣawas\nTimahilin",
+      "current": "Amiran",
+      "actions": {
+        "upgrade": "Snerni",
+        "downgrade": "Sider aswir",
+        "current": "Amiran"
+      },
+      "freePlan": {
+        "title": "Baṭel",
+        "description": "I yimdanen alamma d 2 n yimaslaḍen akken ad suddsen kullec",
+        "price": "{}",
+        "priceInfo": "Baṭel i lebda"
+      },
+      "proPlan": {
+        "title": "Pro",
+        "description": "I trebbaɛ timeẓyanin akken ad seferkent isenfaren d tmusni n terbaɛt",
+        "price": "{}",
+        "priceInfo": "I useqdac deg wayyur \nafru s useggas\n\n{} afru s wayyur"
+      },
+      "planLabels": {
+        "itemOne": "Tallunin n umahil",
+        "itemTwo": "Imaslaḍen",
+        "itemThree": "Aḥraz",
+        "itemFour": "Amedhel deg wakud ilaw",
+        "itemFive": "Inebgiwen imaẓragen",
+        "itemSix": "Tiririyin n AI",
+        "itemSeven": "Tugniwin n AI",
+        "itemFileUpload": "Asali n yifuyla",
+        "customNamespace": "Tallunt n yismawen tudmawant",
+        "tooltipFive": "Medhel ɣef yisebtar ufrinen akked wid ur nelli ara d imaslaḍen",
+        "tooltipSix": "I tudert anamek-is amḍan n tririyin ur yettwales ara uwennez-is",
+        "intelligentSearch": "Anadi amegzu",
+        "tooltipSeven": "Yettaǧǧa ad tsagneḍ aḥric seg URL n tallunt n umahil",
+        "customNamespaceTooltip": "URL udmawan n usmel i d-yettwasuffɣen"
+      },
+      "freeLabels": {
+        "itemOne": "Afru i yal tallunt n umahil",
+        "itemTwo": "Alamma d 2",
+        "itemThree": "5 GB",
+        "itemFour": "ih",
+        "itemFive": "ih",
+        "itemSix": "10 i tudert",
+        "itemSeven": "2 i tudert",
+        "itemFileUpload": "Alamma d 7 MB",
+        "intelligentSearch": "Anadi amegzu"
+      },
+      "proLabels": {
+        "itemOne": "Afru i yal tallunt n umahil",
+        "itemTwo": "Alamma d 10",
+        "itemThree": "War talast",
+        "itemFour": "ih",
+        "itemFive": "Alamma d 100",
+        "itemSix": "War talast",
+        "itemSeven": "50 n tugniwin deg wayyur",
+        "itemFileUpload": "War talast",
+        "intelligentSearch": "Anadi amegzu"
+      },
+      "paymentSuccess": {
+        "title": "Tura tesɛiḍ aɣawas {}!",
+        "description": "Afru yedda akken iwata yerna aɣawas yuli ɣer @:appName {}. Tzemreḍ ad twaliḍ talqayt n uɣawas deg usebter n Uɣawas"
+      },
+      "downgradeDialog": {
+        "title": "Tetḥeqqeḍ tebɣiḍ ad tsidreḍ aswir n uɣawas?",
+        "description": "Asader n uswir n uɣawas ad d-yerr amiḍan ɣer uɣawas Baṭel. Imaslaḍen zemren ad sṛuḥen adduf ɣer tallunt-a n umahil yerna yezmer ad yessefk ad tsefḍeḍ kra n tallunt akken ad temṣada d tlast n uḥraz n uɣawas Baṭel.",
+        "downgradeLabel": "Sider aswir n uɣawas"
+      }
+    },
+    "cancelSurveyDialog": {
+      "title": "Neḥzen mi ara truḥeḍ",
+      "description": "Neḥzen mi ara truḥeḍ. Nebɣa ad nsel i tannayt i usnerni n @:appName. Ma ulac aɣilif, efk-d cwiṭ n wakud i tririt ɣef kra n yisteqsiyen.",
+      "commonOther": "Ayen-nniḍen",
+      "otherHint": "Aru tiririt dagi",
+      "questionOne": {
+        "question": "D acu i d sebba n usemmet n ulteɣ n @:appName Pro?",
+        "answerOne": "Azal ɣlay aṭas",
+        "answerTwo": "Timahilin ur wwḍent ara ɣer wayen yettwarǧan",
+        "answerThree": "Ufiɣ-d tafrant yifen ta",
+        "answerFour": "Ur t-seqdceɣ ara aṭas akken ad yuklal azal-is",
+        "answerFive": "Ugur deg umeẓlu neɣ uguren itikniyen"
+      },
+      "questionTwo": {
+        "question": "Acḥal i yezmer ad talseḍ alteɣ ɣer @:appName Pro deg yimal?",
+        "answerOne": "Yezmer lḥal aṭas",
+        "answerTwo": "Yezmer lḥal cwiṭ",
+        "answerThree": "Ur tḥeqqeɣ ara",
+        "answerFour": "Ur cukkeɣ ara",
+        "answerFive": "Ur cukkeɣ ara maḍi"
+      },
+      "questionThree": {
+        "question": "Anta tamahilt n Pro i tesmenyafeḍ ugar deg tallit n ulteɣ?",
+        "answerOne": "Amedhel n waṭas n yiseqdacen",
+        "answerTwo": "Amazray n yileqman ɣef tallit taɣezfant",
+        "answerThree": "Tiririyin n AI war talast",
+        "answerFour": "Adduf ɣer tmudmiwin n AI tidiganin"
+      },
+      "questionFour": {
+        "question": "Amek i tufiḍ tarmit tamatut akked @:appName?",
+        "answerOne": "Tgerrez aṭas",
+        "answerTwo": "Telha",
+        "answerThree": "Talemmast",
+        "answerFour": "Ddaw tlemmast",
+        "answerFive": "Ur iyi-teɛǧib ara"
+      }
+    },
+    "common": {
+      "uploadingFile": "Afaylu la yettali. Ma ulac aɣilif, ur tteffeɣ ara seg usnas",
+      "uploadNotionSuccess": "Afaylu zip n Notion yuli akken iwata. Mi ara tfak tektert, ad d-yaweḍ yimayl n usentem",
+      "reset": "Ales awennez"
+    },
+    "menu": {
+      "appearance": "Timeẓri",
+      "language": "Tutlayt",
+      "user": "Aseqdac",
+      "files": "Ifuyla",
+      "notifications": "Ilɣa",
+      "open": "Ldi iɣewwaren",
+      "logout": "Ffeɣ",
+      "logoutPrompt": "Tetḥeqqeḍ tebɣiḍ ad teffɣeḍ?",
+      "selfEncryptionLogoutPrompt": "Tetḥeqqeḍ tebɣiḍ ad teffɣeḍ? Ma ulac aɣilif, ḍmen belli tneɣleḍ tuffirt n uwgelhen",
+      "syncSetting": "Aɣewwar n umtawi",
+      "cloudSettings": "Iɣewwaren n usigna",
+      "enableSync": "Sermed amtawi",
+      "enableSyncLog": "Sermed asniɣmes n umtawi",
+      "enableSyncLogWarning": "Tanemmirt ɣef tallalt deg tesleḍt n wuguren n umtawi. Ayagi ad yesniɣmes ibeddilen n yisemliyen deg ufaylu adigan. Ma ulac aɣilif, ffeɣ sakin ales alday n usnas seld usermed",
+      "enableEncrypt": "Wgelhen isefka",
+      "cloudURL": "URL agejdan",
+      "webURL": "URL web",
+      "invalidCloudURLScheme": "Aneggaf n URL arameɣtu",
+      "cloudServerType": "Aqeddac n usigna",
+      "cloudServerTypeTip": "Gzu belli ayagi yezmer ad yessufeɣ amiḍan amiran seld ubeddel n uqeddac n usigna",
+      "cloudLocal": "Adigan",
+      "cloudAppFlowy": "@:appName Cloud",
+      "cloudAppFlowySelfHost": "@:appName Cloud s usnezdeɣ udmawan",
+      "appFlowyCloudUrlCanNotBeEmpty": "URL n usigna ur yezmir ara ad yili d ilem",
+      "clickToCopy": "Nɣel ɣer ufus-tira",
+      "selfHostStart": "Ma ur tesɛiḍ ara aqeddac, ma ulac aɣilif rzu ɣer",
+      "selfHostContent": "usemli",
+      "selfHostEnd": "i yiwellihen ɣef wamek ara tesnezdeɣeḍ aqeddac udmawan",
+      "pleaseInputValidURL": "Ma ulac aɣilif, sekcem URL ameɣtu",
+      "changeUrl": "Beddel URL s usnezdeɣ udmawan ɣer {}",
+      "cloudURLHint": "Sekcem URL agejdan n uqeddac",
+      "webURLHint": "Sekcem URL agejdan n uqeddac web",
+      "cloudWSURL": "URL n Websocket",
+      "cloudWSURLHint": "Sekcem tansa Websocket n uqeddac",
+      "restartApp": "Ales asenker",
+      "restartAppTip": "Ales asenker n usnas akken ad ddun yibeddilen. Gzu belli ayagi yezmer ad yessufeɣ amiḍan amiran.",
+      "changeServerTip": "Seld ubeddel n uqeddac, yessefk ad tsiteḍ ɣef tqeffalt n wallus n usenker akken ad ddun yibeddilen",
+      "enableEncryptPrompt": "Sermed awgelhen akken ad tḥerzeḍ isefka s tuffirt-a. Sekles-itt deg umkan aɣelsan; mi ara yettusermed, ur yezmir ara ad yexsi. Ma truḥ, isefka ur zmiren ara ad d-uɣalen. Sit akken ad tneɣleḍ",
+      "inputEncryptPrompt": "Ma ulac aɣilif, sekcem tuffirt n uwgelhen i",
+      "clickToCopySecret": "Sit akken ad tneɣleḍ tuffirt",
+      "configServerSetting": "Swel iɣewwaren n uqeddac",
+      "configServerGuide": "Seld ma tferneḍ `Tazwara taruradt`, ddu ɣer `Iɣewwaren` sakin \"Iɣewwaren n usigna\" akken ad tesweleḍ aqeddac s usnezdeɣ udmawan.",
+      "inputTextFieldHint": "Tuffirt",
+      "historicalUserList": "Amazray n tuqqna n useqdac",
+      "historicalUserListTooltip": "Ta d tabdart n yiseqdacen yekcmen yakan ɣef yibenk-a. Tettbeqqiḍ isem n useqdac d ukaram n yisefka i yal aseqdac.",
+      "openHistoricalUser": "Sit akken ad teldiḍ amiḍan udrig",
+      "customPathPrompt": "Aḥraz n ukaram n yisefka @:appName deg ukaram yemtawan deg usigna am Google Drive yezmer ad d-yawi imihiten. Ma yella taffa n yisefka deg ukaram-a tettwakcem neɣ tettwabeddel seg waṭas n yimukan deg yiwen n wakud, yezmer ad d-yeglu s yimgirrden n umtawi d uxeṣṣer n yisefka",
+      "importAppFlowyData": "Kter isefka seg ukaram uffiɣ n @:appName",
+      "importingAppFlowyDataTip": "Taktert n yisefka tetteddu. Ma ulac aɣilif, ur meddel ara asnas",
+      "importAppFlowyDataDescription": "Nɣel isefka seg ukaram uffiɣ n yisefka @:appName sakin kter-iten ɣer ukaram amiran n yisefka AppFlowy",
+      "importSuccess": "Taktert n ukaram n yisefka @:appName tedda akken iwata",
+      "importFailed": "Taktert n ukaram n yisefka @:appName ur teddi ara",
+      "importGuide": "I wugar n telqayt, ma ulac aɣilif senqed asemli yettwabedren"
+    },
+    "notifications": {
+      "enableNotifications": {
+        "label": "Sermed ilɣa",
+        "hint": "Ssens akken ad tḥebseḍ abeqqeḍ n yilɣa idiganen."
+      },
+      "showNotificationsIcon": {
+        "label": "Sken tignit n yilɣa",
+        "hint": "Ssens akken ad teffreḍ tignit n yilɣa deg ugalis adisan."
+      },
+      "archiveNotifications": {
+        "allSuccess": "Akk ilɣa ttwaɣebṛen akken iwata",
+        "success": "Alɣu yettwaɣbeṛ akken iwata"
+      },
+      "markAsReadNotifications": {
+        "allSuccess": "Akk ilɣa ttwacerḍen amzun ttwaɣṛan akken iwata",
+        "success": "Yettwacreḍ amzun yettwaɣṛa akken iwata"
+      },
+      "action": {
+        "markAsRead": "Creḍ amzun yettwaɣṛa",
+        "multipleChoice": "Fren ugar",
+        "archive": "Ɣbeṛ"
+      },
+      "settings": {
+        "settings": "Iɣewwaren",
+        "markAllAsRead": "Creḍ-iten akk amzun ttwaɣṛan",
+        "archiveAll": "Ɣbeṛ-iten akk"
+      },
+      "emptyInbox": {
+        "title": "Tanaka n tebratin d tilemt!",
+        "description": "Sbadu isektuyen akken ad d-awḍen yilɣa dagi."
+      },
+      "emptyUnread": {
+        "title": "Ulac ilɣa ur nettwaɣṛi ara",
+        "description": "Teɣriḍ akk ilɣa!"
+      },
+      "emptyArchived": {
+        "title": "Ulac ilɣa yettwaɣebṛen",
+        "description": "Ilɣa yettwaɣebṛen ad d-banen dagi."
+      },
+      "tabs": {
+        "inbox": "Tanaka n tebratin",
+        "unread": "Ur nettwaɣṛi ara",
+        "archived": "Yettwaɣebṛen"
+      },
+      "refreshSuccess": "Ilɣa ttwasismeḍen akken iwata",
+      "titles": {
+        "notifications": "Ilɣa",
+        "reminder": "Asektu"
+      }
+    },
+    "appearance": {
+      "resetSetting": "Ales awennez",
+      "fontFamily": {
+        "label": "Tawacult n tsefsit",
+        "search": "Nadi",
+        "defaultFont": "Anagraw"
+      },
+      "themeMode": {
+        "label": "Askar n usentel",
+        "light": "Askar aceɛlal",
+        "dark": "Askar ubrik",
+        "system": "Am unagraw"
+      },
+      "fontScaleFactor": "Tafesna n tsefsit",
+      "displaySize": "Tiddi n ubeqqeḍ",
+      "documentSettings": {
+        "cursorColor": "Ini n teḥnaccaṭ n usemli",
+        "selectionColor": "Ini n tefrayt n usemli",
+        "width": "Tehri n usemli",
+        "changeWidth": "Snifel",
+        "pickColor": "Fren ini",
+        "colorShade": "Tafesna n yini",
+        "opacity": "Tiḍullest",
+        "hexEmptyError": "Ini Hex ur yezmir ara ad yili d ilem",
+        "hexLengthError": "Azal Hex yessefk ad yesɛu 6 n yizwilen",
+        "hexInvalidError": "Azal Hex arameɣtu",
+        "opacityEmptyError": "Tiḍullest ur tezmir ara ad tili d tilemt",
+        "opacityRangeError": "Tiḍullest yessefk ad tili gar 1 d 100",
+        "app": "App",
+        "flowy": "Flowy",
+        "apply": "Snes"
+      },
+      "layoutDirection": {
+        "label": "Tanila n tneɣruft",
+        "hint": "Sefrek tanila n ugbur deg ugdil, seg zelmeḍ ɣer yeffus neɣ seg yeffus ɣer zelmeḍ.",
+        "ltr": "LTR",
+        "rtl": "RTL"
+      },
+      "textDirection": {
+        "label": "Tanila tamezwert n uḍris",
+        "hint": "Fren ma yella aḍris ad yebdu seg zelmeḍ neɣ seg yeffus s wudem amezwer.",
+        "ltr": "LTR",
+        "rtl": "RTL",
+        "auto": "AWURMAN",
+        "fallback": "Am tnila n tneɣruft"
+      },
+      "themeUpload": {
+        "button": "Sali",
+        "uploadTheme": "Sali asentel",
+        "description": "Sali asentel udmawan n @:appName s tqeffalt n wadda.",
+        "loading": "Ma ulac aɣilif, rǧu skud la nesseɣbal yerna nessali asentel...",
+        "uploadSuccess": "Asentel yuli akken iwata",
+        "deletionFailure": "Tukksa n usentel ur teddi ara. Ɛreḍ ad t-tekkseḍ s ufus.",
+        "filePickerDialogTitle": "Fren afaylu .flowy_plugin",
+        "urlUploadFailure": "Ur yeddi ara ulday n URL: {}"
+      },
+      "theme": "Asentel",
+      "builtInsLabel": "Isental usliɣen",
+      "pluginsLabel": "Izegrar",
+      "dateFormat": {
+        "label": "Amasal n uzemz",
+        "local": "Adigan",
+        "us": "US",
+        "iso": "ISO",
+        "friendly": "Agaman",
+        "dmy": "Ass/Ayyur/Aseggas"
+      },
+      "timeFormat": {
+        "label": "Amasal n wakud",
+        "twelveHour": "12 n yisragen",
+        "twentyFourHour": "24 n yisragen"
+      },
+      "showNamingDialogWhenCreatingPage": "Sken tanaka n usemmi mi ara d-tesnulfuḍ asebter",
+      "enableRTLToolbarItems": "Sermed iferdisen RTL deg tfeggagt n yifecka",
+      "members": {
+        "title": "Imaslaḍen",
+        "inviteMembers": "Nced imaslaḍen",
+        "inviteHint": "Nced s yimayl",
+        "sendInvite": "Nced",
+        "copyInviteLink": "Nɣel aseɣwen n tnubga",
+        "label": "Imaslaḍen",
+        "user": "Aseqdac",
+        "role": "Tamlilt",
+        "removeFromWorkspace": "Kkes seg tallunt n umahil",
+        "removeFromWorkspaceSuccess": "Yettwakkes seg tallunt n umahil akken iwata",
+        "removeFromWorkspaceFailed": "Tukksa seg tallunt n umahil ur teddi ara",
+        "owner": "Bab",
+        "guest": "Inebgi",
+        "member": "Amaslaḍ",
+        "memberHintText": "Amaslaḍ yezmer ad yeɣer yerna ad yeẓreg isebtar",
+        "guestHintText": "Inebgi yezmer ad iwennet d ad iẓreg isebtar yettubḍan kan",
+        "emailInvalidError": "Imayl arameɣtu, ma ulac aɣilif senqed sakin ɛreḍ tikkelt-nniḍen",
+        "emailSent": "Imayl yettwazen, ma ulac aɣilif senqed tanaka n tebratin",
+        "members": "imaslaḍen",
+        "membersCount": {
+          "zero": "{} n yimaslaḍen",
+          "one": "{} n umaslaḍ",
+          "other": "{} n yimaslaḍen"
+        },
+        "inviteFailedDialogTitle": "Ali ɣer uɣawas Pro",
+        "inviteFailedMemberLimit": "Tallunt-a n umahil tewweḍ ɣer tlast n uɣawas Baṭel. Ma ulac aɣilif, ali ɣer Pro akken ad tawiḍ ugar n yimaslaḍen.",
+        "inviteFailedMemberLimitMobile": "Tallunt n umahil tewweḍ ɣer tlast n yimaslaḍen.",
+        "memberLimitExceeded": "Talast n yimaslaḍen tewweḍ, akken ad tnecdeḍ ugar n yimaslaḍen, ma ulac aɣilif ",
+        "memberLimitExceededUpgrade": "snerni aɣawas",
+        "memberLimitExceededPro": "Talast n yimaslaḍen tewweḍ, ma tesriḍ ugar n yimaslaḍen nermes ",
+        "memberLimitExceededProContact": "support@appflowy.io",
+        "failedToAddMember": "Timerniwt n umaslaḍ ur teddi ara",
+        "addMemberSuccess": "Amaslaḍ yettwarna akken iwata",
+        "removeMember": "Kkes amaslaḍ",
+        "areYouSureToRemoveMember": "Tetḥeqqeḍ tebɣiḍ ad tekkseḍ amaslaḍ-a?",
+        "inviteMemberSuccess": "Tinubga tettwazen akken iwata",
+        "failedToInviteMember": "Tinubga n umaslaḍ ur teddi ara",
+        "workspaceMembersError": "Ihuh, tella-d tuccḍa",
+        "workspaceMembersErrorDescription": "Ur nezmir ara ad d-nsali tabdart n yimaslaḍen akka tura. Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki",
+        "inviteLinkToAddMember": "Aseɣwen n tnubga i tmerna n yimaslaḍen",
+        "clickToCopyLink": "Sit akken ad tneɣleḍ aseɣwen",
+        "or": "neɣ",
+        "generateANewLink": "sirew aseɣwen amaynut",
+        "inviteMemberByEmail": "Nced amaslaḍ s yimayl",
+        "inviteMemberHintText": "Nced s yimayl",
+        "resetInviteLink": "Ales awennez n useɣwen n tnubga",
+        "resetInviteLinkDescription": "Allus n uwennez ad yessens aseɣwen amiran i yimaslaḍen akk n tallunt yerna ad d-isirew amaynut. Aseɣwen aqbur ur yettɣimi ara d ameɣtu.",
+        "adminPanel": "Agalis n tedbelt",
+        "reset": "Ales awennez",
+        "resetInviteLinkSuccess": "Aseɣwen n tnubga yettwales uwennez-is akken iwata",
+        "resetInviteLinkFailed": "Allus n uwennez n useɣwen n tnubga ur yeddi ara",
+        "resetInviteLinkFailedDescription": "Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki",
+        "memberPageDescription1": "Kcem ɣer",
+        "memberPageDescription2": "i usefrek leqqayen n yinebgiwen d yiseqdacen.",
+        "noInviteLink": "Ulac aseɣwen n tnubga",
+        "copyLink": "Nɣel aseɣwen",
+        "generatedLinkSuccessfully": "Aseɣwen yettwasirew akken iwata",
+        "generatedLinkFailed": "Asirew n useɣwen ur yeddi ara",
+        "resetLinkSuccessfully": "Aseɣwen yettwales uwennez-is akken iwata",
+        "resetLinkFailed": "Allus n uwennez n useɣwen ur yeddi ara"
+      }
+    },
+    "files": {
+      "copy": "Nɣel",
+      "defaultLocation": "Fren akaram amezwer d wadig n uḥraz",
+      "exportData": "Sifeḍ isefka",
+      "doubleTapToCopy": "Sit snat n tikkal akken ad tneɣleḍ abrid",
+      "restoreLocation": "Err-d ɣer ubrid amezwer n @:appName",
+      "customizeLocation": "Ldi akaram-nniḍen",
+      "restartApp": "Ma ulac aɣilif, ales asenker n usnas akken ad ddun yibeddilen.",
+      "exportDatabase": "Sifeḍ taffa n yisefka",
+      "selectFiles": "Fren ifuyla ara yettwasifḍen",
+      "selectAll": "Fren akk",
+      "deselectAll": "Kkes akk tafrayt",
+      "createNewFolder": "Snulfu-d akaram amaynut",
+      "createNewFolderDesc": "Fren anda ara tḥerzeḍ isefka",
+      "defineWhereYourDataIsStored": "Sbadu anda i ttwaḥerzen yisefka",
+      "open": "Ldi",
+      "openFolder": "Ldi akaram yellan",
+      "openFolderDesc": "Ɣer sakin aru ɣer ukaram yellan n @:appName",
+      "folderHintText": "isem n ukaram",
+      "location": "Asnulfu n ukaram amaynut",
+      "locationDesc": "Fren isem i ukaram n yisefka @:appName",
+      "browser": "Snirem",
+      "create": "Snulfu-d",
+      "set": "Sbadu",
+      "folderPath": "Abrid n uḥraz n ukaram",
+      "locationCannotBeEmpty": "Abrid ur yezmir ara ad yili d ilem",
+      "pathCopiedSnackbar": "Abrid n uḥraz n ufaylu yettwanɣel ɣer ufus-tira!",
+      "changeLocationTooltips": "Snifel akaram n yisefka",
+      "change": "Snifel",
+      "openLocationTooltips": "Ldi akaram-nniḍen n yisefka",
+      "openCurrentDataFolder": "Ldi akaram amiran n yisefka",
+      "recoverLocationTooltips": "Ales awennez ɣer ukaram amezwer n yisefka @:appName",
+      "exportFileSuccess": "Asifeḍ n ufaylu yedda akken iwata!",
+      "exportFileFail": "Asifeḍ n ufaylu ur yeddi ara!",
+      "export": "Sifeḍ",
+      "clearCache": "Sfeḍ tazarkatut",
+      "clearCacheDesc": "Ma tufiḍ uguren deg usali n tugniwin neɣ deg ubeqqeḍ n tsefsayin, ɛreḍ ad tsefḍeḍ tazarkatut. Tigawt-a ur tettekkes ara isefka n useqdac.",
+      "areYouSureToClearCache": "Tetḥeqqeḍ tebɣiḍ ad tsefḍeḍ tazarkatut?",
+      "clearCacheSuccess": "Tazarkatut tettwasfeḍ akken iwata!"
+    },
+    "user": {
+      "name": "Isem",
+      "email": "Imayl",
+      "tooltipSelectIcon": "Fren tignit",
+      "selectAnIcon": "Fren tignit",
+      "pleaseInputYourOpenAIKey": "ma ulac aɣilif, sekcem tasarut n AI",
+      "clickToLogout": "Sit akken ad yeffeɣ useqdac amiran"
+    },
+    "mobile": {
+      "personalInfo": "Tilɣa tudmawanin",
+      "username": "Isem n useqdac",
+      "usernameEmptyError": "Isem n useqdac ur yezmir ara ad yili d ilem",
+      "about": "Ɣef",
+      "pushNotifications": "Ilɣa srid",
+      "support": "Tadhelt",
+      "joinDiscord": "Ddu-d yid-neɣ deg Discord",
+      "privacyPolicy": "Tasertit n tbaḍnit",
+      "userAgreement": "Amtawa n useqdac",
+      "termsAndConditions": "Tiwetlin n useqdec",
+      "userprofileError": "Asali n umaɣnu n useqdac ur yeddi ara",
+      "userprofileErrorDescription": "Ma ulac aɣilif, ɛreḍ ad teffɣeḍ sakin ad tkecmeḍ tikkelt-nniḍen akken ad tesneqdeḍ ma yella ugur mazal-it.",
+      "selectLayout": "Fren taneɣruft",
+      "selectStartingDay": "Fren ass amezwaru",
+      "version": "Lqem"
+    }
+  },
+  "grid": {
+    "deleteView": "Tebɣiḍ s tidet ad tekkseḍ tamuɣli-a?",
+    "createView": "Amaynut",
+    "title": {
+      "placeholder": "War azwel"
+    },
+    "settings": {
+      "filter": "Sti",
+      "sort": "Smizzwer",
+      "sortBy": "Smizzwer s",
+      "properties": "Tiɣerwan",
+      "reorderPropertiesTooltip": "Zuɣer akken ad talseḍ asmizzwer n tɣerwan",
+      "group": "Segrew",
+      "addFilter": "Rnu tastayt",
+      "deleteFilter": "Kkes tastayt",
+      "filterBy": "Sti s",
+      "typeAValue": "Aru azal...",
+      "layout": "Taneɣruft",
+      "compactMode": "Askar ussid",
+      "databaseLayout": "Taneɣruft",
+      "viewList": {
+        "zero": "0 n tmuɣliwin",
+        "one": "{count} n tmuɣli",
+        "other": "{count} n tmuɣliwin"
+      },
+      "editView": "Ẓreg tamuɣli",
+      "boardSettings": "Iɣewwaren n tfelwit",
+      "calendarSettings": "Iɣewwaren n uwitay",
+      "createView": "Tamuɣli tamaynut",
+      "duplicateView": "Sleg tamuɣli",
+      "deleteView": "Kkes tamuɣli",
+      "numberOfVisibleFields": "{} ttbanen-d"
+    },
+    "filter": {
+      "empty": "Ulac tistayin turmidin",
+      "addFilter": "Rnu tastayt",
+      "cannotFindCreatableField": "Ur d-yettwaf ara wurti iwatan i tstayt",
+      "conditon": "Tawtilt",
+      "where": "Anda"
+    },
+    "textFilter": {
+      "contains": "Yegber",
+      "doesNotContain": "Ur yegbir ara",
+      "endsWith": "Yettfakka s",
+      "startWith": "Ibeddu s",
+      "is": "D",
+      "isNot": "Mačči d",
+      "isEmpty": "D ilem",
+      "isNotEmpty": "Mačči d ilem",
+      "choicechipPrefix": {
+        "isNot": "Mačči",
+        "startWith": "Ibeddu s",
+        "endWith": "Yettfakka s",
+        "isEmpty": "d ilem",
+        "isNotEmpty": "mačči d ilem"
+      }
+    },
+    "checkboxFilter": {
+      "isChecked": "Yettwaṛcem",
+      "isUnchecked": "Ur yettwaṛcem ara",
+      "choicechipPrefix": {
+        "is": "d"
+      }
+    },
+    "checklistFilter": {
+      "isComplete": "Immed",
+      "isIncomplted": "Ur yemmid ara"
+    },
+    "selectOptionFilter": {
+      "is": "D",
+      "isNot": "Mačči d",
+      "contains": "Yegber",
+      "doesNotContain": "Ur yegbir ara",
+      "isEmpty": "D ilem",
+      "isNotEmpty": "Mačči d ilem"
+    },
+    "dateFilter": {
+      "is": "Deg wass n",
+      "before": "Send",
+      "after": "Seld",
+      "onOrBefore": "Deg neɣ send",
+      "onOrAfter": "Deg neɣ seld",
+      "between": "Gar",
+      "empty": "D ilem",
+      "notEmpty": "Mačči d ilem",
+      "startDate": "Azemz n tezwara",
+      "endDate": "Azemz n taggara",
+      "choicechipPrefix": {
+        "before": "Send",
+        "after": "Seld",
+        "between": "Gar",
+        "onOrBefore": "Deg neɣ send",
+        "onOrAfter": "Deg neɣ seld",
+        "isEmpty": "D ilem",
+        "isNotEmpty": "Mačči d ilem"
+      }
+    },
+    "numberFilter": {
+      "equal": "Yegda",
+      "notEqual": "Ur yegdi ara",
+      "lessThan": "Meẓẓi ɣef",
+      "greaterThan": "Meqqer ɣef",
+      "lessThanOrEqualTo": "Meẓẓi neɣ yegda",
+      "greaterThanOrEqualTo": "Meqqer neɣ yegda",
+      "isEmpty": "D ilem",
+      "isNotEmpty": "Mačči d ilem"
+    },
+    "field": {
+      "label": "Taɣara",
+      "hide": "Ffer taɣara",
+      "show": "Sken taɣara",
+      "insertLeft": "Ger ɣer zelmeḍ",
+      "insertRight": "Ger ɣer yeffus",
+      "duplicate": "Sleg",
+      "delete": "Kkes",
+      "wrapCellContent": "Tuɣalin ɣer yizirig",
+      "clear": "Sfeḍ tibniqin",
+      "switchPrimaryFieldTooltip": "Ur tezmireḍ ara ad tesnifleḍ tawsit n wurti agejdan",
+      "textFieldName": "Aḍris",
+      "checkboxFieldName": "Tanaka n uṛcam",
+      "dateFieldName": "Azemz",
+      "updatedAtFieldName": "Abeddel aneggaru",
+      "createdAtFieldName": "Yettwasnulfa-d deg",
+      "numberFieldName": "Imḍanen",
+      "singleSelectFieldName": "Tafrayt",
+      "multiSelectFieldName": "Tafrayt tagettant",
+      "urlFieldName": "URL",
+      "checklistFieldName": "Tabdart n twuriwin",
+      "relationFieldName": "Assaɣ",
+      "summaryFieldName": "Agzul n AI",
+      "timeFieldName": "Akud",
+      "mediaFieldName": "Ifuyla d yimidyaten",
+      "translateFieldName": "Tasuqilt n AI",
+      "translateTo": "Suɣel ɣer",
+      "numberFormat": "Amasal n umḍan",
+      "dateFormat": "Amasal n uzemz",
+      "includeTime": "Seddu akud",
+      "isRange": "Azemz n taggara",
+      "dateFormatFriendly": "Ayyur Ass, Aseggas",
+      "dateFormatISO": "Aseggas-Ayyur-Ass",
+      "dateFormatLocal": "Ayyur/Ass/Aseggas",
+      "dateFormatUS": "Aseggas/Ayyur/Ass",
+      "dateFormatDayMonthYear": "Ass/Ayyur/Aseggas",
+      "timeFormat": "Amasal n wakud",
+      "invalidTimeFormat": "Amasal d arameɣtu",
+      "timeFormatTwelveHour": "12 n yisragen",
+      "timeFormatTwentyFourHour": "24 n yisragen",
+      "clearDate": "Sfeḍ azemz",
+      "dateTime": "Azemz d wakud",
+      "startDateTime": "Azemz d wakud n tezwara",
+      "endDateTime": "Azemz d wakud n taggara",
+      "failedToLoadDate": "Ur yeddi ara usali n wazal n uzemz",
+      "selectTime": "Fren akud",
+      "selectDate": "Fren azemz",
+      "visibility": "Tibanit",
+      "propertyType": "Tawsit n tɣara",
+      "addSelectOption": "Rnu tanefrunt",
+      "typeANewOption": "Aru tanefrunt tamaynut",
+      "optionTitle": "Tinefrunin",
+      "addOption": "Rnu tanefrunt",
+      "editProperty": "Ẓreg taɣara",
+      "newProperty": "Taɣara tamaynut",
+      "openRowDocument": "Ldi d asebter",
+      "deleteFieldPromptMessage": "Tetḥeqqeḍ?",
+      "clearFieldPromptMessage": "Tetḥeqqeḍ?",
+      "newColumn": "Tigejdit tamaynut",
+      "format": "Amasal",
+      "reminderOnDateTooltip": "Tabniqt-a tesɛa asektu yettusɣewsen",
+      "optionAlreadyExist": "Tanefrunt tella yakan"
+    },
+    "rowPage": {
+      "newField": "Rnu urti amaynut",
+      "fieldDragElementTooltip": "Sit i ulday n wumuɣ",
+      "showHiddenFields": {
+        "one": "Sken {count} n wurti yeffren",
+        "many": "Sken {count} n wurtan yeffren",
+        "other": "Sken {count} n wurtan yeffren"
+      },
+      "hideHiddenFields": {
+        "one": "Ffer {count} n wurti yeffren",
+        "many": "Ffer {count} n wurtan yeffren",
+        "other": "Ffer {count} n wurtan yeffren"
+      },
+      "openAsFullPage": "Ldi d asebter aččuṛan",
+      "viewDatabase": "Wali taffa n yisefka taneṣlit",
+      "moreRowActions": "Ugar n tgawin n yizirig"
+    },
+    "sort": {
+      "ascending": "Amessali",
+      "descending": "Amessader",
+      "by": "S",
+      "empty": "Ulac ismizzweren",
+      "cannotFindCreatableField": "Ur d-yettwaf ara wurti iwatan i usmizzwer",
+      "deleteAllSorts": "Kkes akk ismizzweren",
+      "addSort": "Rnu asmizzwer",
+      "sortsActive": "Ur tezmireḍ ara ad {intention} deg wakud n usmizzwer",
+      "removeSorting": "Kkes ismizzweren",
+      "fieldInUse": "Asmizzwer s wurti-a yella yakan"
+    },
+    "row": {
+      "label": "Izirig",
+      "duplicate": "Sleg",
+      "delete": "Kkes",
+      "titlePlaceholder": "War azwel",
+      "textPlaceholder": "D ilem",
+      "copyProperty": "Taɣara tettwanɣel ɣer ufus-tira",
+      "count": "Amḍan",
+      "newRow": "Izirig amaynut",
+      "loadMore": "Sali ugar",
+      "action": "Tigawt",
+      "add": "Sit akken ad ternuḍ deg wadda",
+      "drag": "Zuɣer i usmutti",
+      "deleteRowPrompt": "Tebɣiḍ s tidet ad tekkseḍ izirig-a? Tigawt-a ur tezmir ara ad tettwasemmet.",
+      "deleteCardPrompt": "Tebɣiḍ s tidet ad tekkseḍ takarḍa-a? Tigawt-a ur tezmir ara ad tettwasemmet.",
+      "dragAndClick": "Zuɣer i usmutti, sit i ulday n wumuɣ",
+      "insertRecordAbove": "Ger akalas nnig-s",
+      "insertRecordBelow": "Ger akalas ddaw-s",
+      "noContent": "Ulac agbur",
+      "reorderRowDescription": "talseḍ asmizzwer n yizirig",
+      "createRowAboveDescription": "d-tesnulfuḍ izirig nnig-s",
+      "createRowBelowDescription": "tegreḍ izirig ddaw-s"
+    },
+    "selectOption": {
+      "create": "Snulfu-d",
+      "purpleColor": "Amidadi",
+      "pinkColor": "Axuxi",
+      "lightPinkColor": "Axuxi afessas",
+      "orangeColor": "Ačinawi",
+      "yellowColor": "Awraɣ",
+      "limeColor": "Azegzaw afessas",
+      "greenColor": "Azegzaw",
+      "aquaColor": "Anili-azegzaw",
+      "blueColor": "Anili",
+      "deleteTag": "Kkes tabzimt",
+      "colorPanelTitle": "Ini",
+      "panelTitle": "Fren tanefrunt neɣ snulfu-d yiwet",
+      "searchOption": "Nadi tanefrunt",
+      "searchOrCreateOption": "Nadi tanefrunt neɣ snulfu-d yiwet",
+      "createNew": "Snulfu-d amaynut",
+      "orSelectOne": "Neɣ fren tanefrunt",
+      "typeANewOption": "Aru tanefrunt tamaynut",
+      "tagName": "Isem n tebzimt"
+    },
+    "checklist": {
+      "taskHint": "Aglam n twuri",
+      "addNew": "Rnu tawuri tamaynut",
+      "submitNewTask": "Snulfu-d",
+      "hideComplete": "Ffer tiwuriwin yemmden",
+      "showComplete": "Sken akk tiwuriwin"
+    },
+    "url": {
+      "launch": "Ldi aseɣwen deg yiminig",
+      "copy": "Nɣel aseɣwen ɣer ufus-tira",
+      "textFieldHint": "Sekcem URL"
+    },
+    "relation": {
+      "relatedDatabasePlaceLabel": "Taffa n yisefka yeqqnen",
+      "relatedDatabasePlaceholder": "Ulac",
+      "inRelatedDatabase": "Deg",
+      "rowSearchTextFieldPlaceholder": "Nadi",
+      "noDatabaseSelected": "Ulac taffa n yisefka yettwafernen, ma ulac aɣilif fren yiwet deg tebdart ddaw-a:",
+      "emptySearchResult": "Ulac ikalasen i d-yettwafen",
+      "linkedRowListLabel": "{count} n yizirigen yeqqnen",
+      "unlinkedRowListLabel": "Qqen izirig-nniḍen"
+    },
+    "menuName": "Iẓiki",
+    "referencedGridPrefix": "Tamuɣli n",
+    "calculate": "Siḍen",
+    "calculationTypeLabel": {
+      "none": "Ulac",
+      "average": "Talemmast",
+      "max": "Afellay",
+      "median": "Azal alemmas",
+      "min": "Adday",
+      "sum": "Aɣrud",
+      "count": "Amḍan",
+      "countEmpty": "Siḍen ilmawen",
+      "countEmptyShort": "ILEM",
+      "countNonEmpty": "Siḍen wid yeččuṛen",
+      "countNonEmptyShort": "YEČČUṚ"
+    },
+    "media": {
+      "rename": "Snifel isem",
+      "download": "Sider",
+      "expand": "Semɣer",
+      "delete": "Kkes",
+      "moreFilesHint": "+{}",
+      "addFileOrImage": "Rnu afaylu neɣ aseɣwen",
+      "attachmentsHint": "{}",
+      "addFileMobile": "Rnu afaylu",
+      "extraCount": "+{}",
+      "deleteFileDescription": "Tebɣiḍ s tidet ad tekkseḍ afaylu-a? Tigawt-a ur tezmir ara ad tettwasemmet.",
+      "showFileNames": "Sken isem n ufaylu",
+      "downloadSuccess": "Afaylu yettwasider",
+      "downloadFailedToken": "Ur yeddi ara usader n ufaylu, tiddest n useqdac ulac-itt",
+      "setAsCover": "Sbadu d taduli",
+      "openInBrowser": "Ldi deg yiminig",
+      "embedLink": "Seddu aseɣwen n ufaylu"
+    }
+  },
+  "document": {
+    "menuName": "Asemli",
+    "date": {
+      "timeHintTextInTwelveHour": "01:00 PM",
+      "timeHintTextInTwentyFourHour": "13:00"
+    },
+    "creating": "Asnulfu...",
+    "slashMenu": {
+      "board": {
+        "selectABoardToLinkTo": "Fren tafelwit ara teqqneḍ",
+        "createANewBoard": "Snulfu-d tafelwit tamaynut"
+      },
+      "grid": {
+        "selectAGridToLinkTo": "Fren iẓiki ara teqqneḍ",
+        "createANewGrid": "Snulfu-d iẓiki amaynut"
+      },
+      "calendar": {
+        "selectACalendarToLinkTo": "Fren awitay ara teqqneḍ",
+        "createANewCalendar": "Snulfu-d awitay amaynut"
+      },
+      "document": {
+        "selectADocumentToLinkTo": "Fren asemli ara teqqneḍ"
+      },
+      "name": {
+        "textStyle": "Aɣanib n uḍris",
+        "list": "Tabdart",
+        "toggle": "Aqluqal",
+        "fileAndMedia": "Afaylu d yimidyaten",
+        "simpleTable": "Tafelwit taḥerfit",
+        "visuals": "Iferdisen n tmuɣli",
+        "document": "Asemli",
+        "advanced": "Leqqayen",
+        "text": "Aḍris",
+        "heading1": "Azwel 1",
+        "heading2": "Azwel 2",
+        "heading3": "Azwel 3",
+        "image": "Tugna",
+        "bulletedList": "Tabdart s tneqqiḍin",
+        "numberedList": "Tabdart s wuṭṭunen",
+        "todoList": "Tabdart n twuriwin",
+        "doc": "Asemli",
+        "linkedDoc": "Aseɣwen ɣer usebter",
+        "grid": "Iẓiki",
+        "linkedGrid": "Iẓiki yeqqnen",
+        "kanban": "Tafelwit Kanban",
+        "linkedKanban": "Tafelwit Kanban yeqqnen",
+        "calendar": "Awitay",
+        "linkedCalendar": "Awitay yeqqnen",
+        "quote": "Tanebdurt",
+        "divider": "Anabraz",
+        "table": "Tafelwit",
+        "callout": "Tanaka n lwelha",
+        "outline": "Agbur",
+        "mathEquation": "Tagda tusnakt",
+        "code": "Tangalt",
+        "toggleList": "Tabdart taqluqalt",
+        "toggleHeading1": "Azwel aqluqal 1",
+        "toggleHeading2": "Azwel aqluqal 2",
+        "toggleHeading3": "Azwel aqluqal 3",
+        "emoji": "Imuji",
+        "aiWriter": "Steqsi AI ɣef wayen tebɣiḍ",
+        "dateOrReminder": "Azemz neɣ asektu",
+        "photoGallery": "Tazeqqa n tugniwin",
+        "file": "Afaylu",
+        "twoColumns": "2 n tgejda",
+        "threeColumns": "3 n tgejda",
+        "fourColumns": "4 n tgejda"
+      },
+      "subPage": {
+        "name": "Asemli",
+        "keyword1": "asebter anaddaw",
+        "keyword2": "asebter",
+        "keyword3": "asebter anaddaw amecṭuḥ",
+        "keyword4": "ger asebter",
+        "keyword5": "seddu asebter",
+        "keyword6": "asebter amaynut",
+        "keyword7": "snulfu-d asebter",
+        "keyword8": "asemli"
+      }
+    },
+    "selectionMenu": {
+      "outline": "Agbur",
+      "codeBlock": "Iḥder n tengalt"
+    },
+    "plugins": {
+      "referencedBoard": "Tafelwit yettwabedren",
+      "referencedGrid": "Iẓiki yettwabedren",
+      "referencedCalendar": "Awitay yettwabedren",
+      "referencedDocument": "Asemli yettwabedren",
+      "aiWriter": {
+        "userQuestion": "Steqsi AI ɣef wayen tebɣiḍ",
+        "continueWriting": "Kemmel tira",
+        "fixSpelling": "Seɣti taɣdira d tjeṛṛumt",
+        "improveWriting": "Selhu tira",
+        "summarize": "Segzel",
+        "explain": "Sefhem",
+        "makeShorter": "Swezzel",
+        "makeLonger": "Siɣzef"
+      },
+      "autoGeneratorMenuItemName": "Amaru n AI",
+      "autoGeneratorTitleName": "AI: Suter i AI ad yaru ayen tebɣiḍ...",
+      "autoGeneratorLearnMore": "Issin ugar",
+      "autoGeneratorGenerate": "Sirew",
+      "autoGeneratorHintText": "Steqsi AI...",
+      "autoGeneratorCantGetOpenAIKey": "Ulamek ara d-tettwawi tsarut n AI",
+      "autoGeneratorRewrite": "Ales tira",
+      "smartEdit": "Steqsi AI",
+      "aI": "AI",
+      "smartEditFixSpelling": "Seɣti taɣdira d tjeṛṛumt",
+      "warning": "⚠️ Tiririyin n AI zemrent ad ilint ur ṣeḥḥant ara neɣ ad sɣelḍent.",
+      "smartEditSummarize": "Segzel",
+      "smartEditImproveWriting": "Selhu tira",
+      "smartEditMakeLonger": "Siɣzef",
+      "smartEditCouldNotFetchResult": "Ulamek ara d-yettwawi ugmuḍ seg AI",
+      "smartEditCouldNotFetchKey": "Ulamek ara d-tettwawi tsarut n AI",
+      "smartEditDisabled": "Qqen AI deg yiɣewwaren",
+      "appflowyAIEditDisabled": "Kcem akken ad tesremdeḍ timahilin n AI",
+      "discardResponse": "Tebɣiḍ s tidet ad tḍeggṛeḍ tiririt n AI?",
+      "createInlineMathEquation": "Snulfu-d tagda",
+      "fonts": "Tisefsayin",
+      "insertDate": "Ger azemz",
+      "emoji": "Imuji",
+      "toggleList": "Tabdart taqluqalt",
+      "emptyToggleHeading": "Azwel aqluqal A{} d ilem. Sit akken ad ternuḍ agbur.",
+      "emptyToggleList": "Tabdart taqluqalt d tilemt. Sit akken ad ternuḍ agbur.",
+      "emptyToggleHeadingWeb": "Azwel aqluqal A{level} d ilem. Sit akken ad ternuḍ agbur",
+      "quoteList": "Tabdart n tnebdurin",
+      "numberedList": "Tabdart s wuṭṭunen",
+      "bulletedList": "Tabdart s tneqqiḍin",
+      "todoList": "Tabdart n twuriwin",
+      "callout": "Tanaka n lwelha",
+      "simpleTable": {
+        "moreActions": {
+          "color": "Ini",
+          "align": "Rigel",
+          "delete": "Kkes",
+          "duplicate": "Sleg",
+          "insertLeft": "Ger ɣer zelmeḍ",
+          "insertRight": "Ger ɣer yeffus",
+          "insertAbove": "Ger nnig-s",
+          "insertBelow": "Ger ddaw-as",
+          "headerColumn": "Tigejdit n tsenṭit",
+          "headerRow": "Izirig n tsenṭit",
+          "clearContents": "Sfeḍ agbur",
+          "setToPageWidth": "Sbadu ɣer tehri n usebter",
+          "distributeColumnsWidth": "Bḍu tehri n tgejda s tgadda",
+          "duplicateRow": "Sleg izirig",
+          "duplicateColumn": "Sleg tigejdit",
+          "textColor": "Ini n uḍris",
+          "cellBackgroundColor": "Ini n ugilal n tebniqt",
+          "duplicateTable": "Sleg tafelwit"
+        },
+        "clickToAddNewRow": "Sit akken ad ternuḍ izirig amaynut",
+        "clickToAddNewColumn": "Sit akken ad ternuḍ tigejdit tamaynut",
+        "clickToAddNewRowAndColumn": "Sit akken ad ternuḍ izirig amaynut d tgejdit tamaynut",
+        "headerName": {
+          "table": "Tafelwit",
+          "alignText": "Rigel aḍris"
+        }
+      },
+      "cover": {
+        "changeCover": "Snifel taduli",
+        "colors": "Initen",
+        "images": "Tugniwin",
+        "clearAll": "Sfeḍ akk",
+        "abstract": "Amadwan",
+        "addCover": "Rnu taduli",
+        "addLocalImage": "Rnu tugna tadigant",
+        "invalidImageUrl": "URL n tugna d arameɣtu",
+        "failedToAddImageToGallery": "Ur yeddi ara usekcem n tugna ɣer tzeqqa",
+        "enterImageUrl": "Sekcem URL n tugna",
+        "add": "Rnu",
+        "back": "Uɣal",
+        "saveToGallery": "Sekles deg tzeqqa",
+        "removeIcon": "Kkes tignit",
+        "removeCover": "Kkes taduli",
+        "pasteImageUrl": "Senteḍ URL n tugna",
+        "or": "NEƔ",
+        "pickFromFiles": "Fren seg yifuyla",
+        "couldNotFetchImage": "Ur yeddi ara usali n tugna",
+        "imageSavingFailed": "Ur yeddi ara usekles n tugna",
+        "addIcon": "Rnu tignit",
+        "changeIcon": "Snifel tignit",
+        "coverRemoveAlert": "Ad tettwakkes seg tduli seld tukksa-ines.",
+        "alertDialogConfirmation": "Tebɣiḍ s tidet ad tkemmleḍ?"
+      },
+      "mathEquation": {
+        "name": "Tagda tusnakt",
+        "addMathEquation": "Rnu tagda TeX",
+        "editMathEquation": "Ẓreg tagda tusnakt"
+      },
+      "optionAction": {
+        "click": "Sit",
+        "toOpenMenu": " i ulday n wumuɣ",
+        "drag": "Zuɣer",
+        "toMove": " i usmutti",
+        "delete": "Kkes",
+        "duplicate": "Sleg",
+        "turnInto": "Selket ɣer",
+        "moveUp": "Sali ɣer ufella",
+        "moveDown": "Smutti ɣer wadda",
+        "color": "Ini",
+        "align": "Rigel",
+        "left": "Zelmeḍ",
+        "center": "Talemmast",
+        "right": "Yeffus",
+        "defaultColor": "Amezwer",
+        "depth": "Talqayt",
+        "copyLinkToBlock": "Nɣel aseɣwen ɣer yiḥder"
+      },
+      "image": {
+        "addAnImage": "Rnu tugniwin",
+        "copiedToPasteBoard": "Aseɣwen n tugna yettwanɣel ɣer ufus-tira",
+        "addAnImageDesktop": "Rnu tugna",
+        "addAnImageMobile": "Sit akken ad ternuḍ yiwet neɣ ugar n tugniwin",
+        "dropImageToInsert": "Sers tugniwin akken ad tent-tegreḍ",
+        "imageUploadFailed": "Ur yeddi ara usali n tugna",
+        "imageDownloadFailed": "Ur yeddi ara usader n tugna, ma ulac aɣilif ɛreḍ tikkelt-nniḍen",
+        "imageDownloadFailedToken": "Ur yeddi ara usader n tugna acku txuṣṣ tiddest n useqdac, ma ulac aɣilif ɛreḍ tikkelt-nniḍen",
+        "errorCode": "Tangalt n tuccḍa"
+      },
+      "photoGallery": {
+        "name": "Tazeqqa n tugniwin",
+        "imageKeyword": "tugna",
+        "imageGalleryKeyword": "tazeqqa n tugniwin",
+        "photoKeyword": "tawlaft",
+        "photoBrowserKeyword": "iminig n tugniwin",
+        "galleryKeyword": "tazeqqa",
+        "addImageTooltip": "Rnu tugna",
+        "changeLayoutTooltip": "Snifel taneɣruft",
+        "browserLayout": "Iminig",
+        "gridLayout": "Iẓiki",
+        "deleteBlockTooltip": "Kkes tazeqqa merra"
+      },
+      "math": {
+        "copiedToPasteBoard": "Tagda tusnakt tettwanɣel ɣer ufus-tira"
+      },
+      "urlPreview": {
+        "copiedToPasteBoard": "Aseɣwen yettwanɣel ɣer ufus-tira",
+        "convertToLink": "Selket ɣer useɣwen yettuseddan"
+      },
+      "outline": {
+        "addHeadingToCreateOutline": "Rnu izwal akken ad d-tesnulfuḍ tafelwit n ugbur.",
+        "noMatchHeadings": "Ulac izwal yemṣadan i d-yettwafen."
+      },
+      "table": {
+        "addAfter": "Rnu seld",
+        "addBefore": "Rnu send",
+        "delete": "Kkes",
+        "clear": "Sfeḍ agbur",
+        "duplicate": "Sleg",
+        "bgColor": "Ini n ugilal"
+      },
+      "contextMenu": {
+        "copy": "Nɣel",
+        "cut": "Gzem",
+        "paste": "Senteḍ",
+        "pasteAsPlainText": "Senteḍ d aḍris aḥerfi"
+      },
+      "action": "Tigawin",
+      "database": {
+        "selectDataSource": "Fren aɣbalu n yisefka",
+        "noDataSource": "Ulac aɣbalu n yisefka",
+        "selectADataSource": "Fren aɣbalu n yisefka",
+        "toContinue": "akken ad tkemmleḍ",
+        "newDatabase": "Taffa n yisefka tamaynut",
+        "linkToDatabase": "Aseɣwen ɣer taffa n yisefka"
+      },
+      "date": "Azemz",
+      "video": {
+        "label": "Tavidyut",
+        "emptyLabel": "Rnu tavidyut",
+        "placeholder": "Senteḍ aseɣwen n tvidyut",
+        "copiedToPasteBoard": "Aseɣwen n tvidyut yettwanɣel ɣer ufus-tira",
+        "insertVideo": "Rnu tavidyut",
+        "invalidVideoUrl": "URL n uɣbalu mazal ur yettusefrak ara.",
+        "invalidVideoUrlYouTube": "YouTube mazal ur yettusefrak ara.",
+        "supportedFormats": "Imasalen yettusefraken: MP4, WebM, MOV, AVI, FLV, MPEG/M4V, H.264"
+      },
+      "file": {
+        "name": "Afaylu",
+        "uploadTab": "Sali",
+        "uploadMobile": "Fren afaylu",
+        "uploadMobileGallery": "Seg tzeqqa n tugniwin",
+        "networkTab": "Seddu aseɣwen",
+        "placeholderText": "Sali neɣ seddu afaylu",
+        "placeholderDragging": "Sers afaylu akken ad yali",
+        "dropFileToUpload": "Sers afaylu i usali",
+        "fileUploadHint": "Zuɣer sakin sers afaylu neɣ sit ɣef ",
+        "fileUploadHintSuffix": "Snirem",
+        "networkHint": "Senteḍ aseɣwen n ufaylu",
+        "networkUrlInvalid": "URL d arameɣtu. Senqed URL sakin ɛreḍ tikkelt-nniḍen.",
+        "networkAction": "Seddu",
+        "fileTooBigError": "Tiddi n ufaylu meqqret aṭas, ma ulac aɣilif sali afaylu ddaw n 10MB",
+        "renameFile": {
+          "title": "Snifel isem n ufaylu",
+          "description": "Sekcem isem amaynut i ufaylu-a",
+          "nameEmptyError": "Isem n ufaylu ur yezmir ara ad yeqqim d ilem."
+        },
+        "uploadedAt": "Yuli ass n {}",
+        "linkedAt": "Aseɣwen yettwarna ass n {}",
+        "failedToOpenMsg": "Ur teddi ara tuldya, afaylu ulac-it"
+      },
+      "subPage": {
+        "handlingPasteHint": " - (asefrek n usenteḍ)",
+        "errors": {
+          "failedDeletePage": "Ur teddi ara tukksa n usebter",
+          "failedCreatePage": "Ur yeddi ara usnulfu n usebter",
+          "failedMovePage": "Ur yeddi ara usmutti n usebter ɣer usemli-a",
+          "failedDuplicatePage": "Ur yeddi ara usleg n usebter",
+          "failedDuplicateFindView": "Ur yeddi ara usleg n usebter - tamuɣli taneṣlit ulac-itt"
+        }
+      },
+      "cannotMoveToItsChildren": "Ulamek ara yettwasmutti ɣer yisebtar-is inaddawen",
+      "linkPreview": {
+        "typeSelection": {
+          "pasteAs": "Senteḍ s talɣa n",
+          "mention": "Abdar",
+          "URL": "URL",
+          "bookmark": "Asɣal",
+          "embed": "Aseddu"
+        },
+        "linkPreviewMenu": {
+          "toMetion": "Selket ɣer ubdar",
+          "toUrl": "Selket ɣer URL",
+          "toEmbed": "Selket ɣer useddu",
+          "toBookmark": "Selket ɣer usɣal",
+          "copyLink": "Nɣel aseɣwen",
+          "replace": "Semselsi",
+          "reload": "Ales asali",
+          "removeLink": "Kkes aseɣwen",
+          "pasteHint": "Senteḍ https://...",
+          "unableToDisplay": "ulamek ara d-iban"
+        }
+      }
+    },
+    "outlineBlock": {
+      "placeholder": "Tafelwit n ugbur"
+    },
+    "textBlock": {
+      "placeholder": "Aru '/' i tludna"
+    },
+    "title": {
+      "placeholder": "War azwel"
+    },
+    "imageBlock": {
+      "placeholder": "Sit akken ad ternuḍ tugna (tugniwin)",
+      "upload": {
+        "label": "Sali",
+        "placeholder": "Sit akken ad tessaliḍ tugna"
+      },
+      "url": {
+        "label": "URL n tugna",
+        "placeholder": "Sekcem URL n tugna"
+      },
+      "ai": {
+        "label": "Sirew tugna s AI",
+        "placeholder": "Ma ulac aɣilif, sekcem aneftaɣ i AI akken ad d-isirew tugna"
+      },
+      "stability_ai": {
+        "label": "Sirew tugna s Stability AI",
+        "placeholder": "Ma ulac aɣilif, sekcem aneftaɣ i Stability AI akken ad d-isirew tugna"
+      },
+      "support": "Talast n tiddi n tugna d 5MB. Imasalen yettusefraken: JPEG, PNG, GIF, SVG",
+      "error": {
+        "invalidImage": "Tugna d tarameɣtut",
+        "invalidImageSize": "Tiddi n tugna yessefk ad tili ddaw n 5MB",
+        "invalidImageFormat": "Amasal n tugna ur yettusefrak ara. Imasalen yettusefraken: JPEG, PNG, JPG, GIF, SVG, WEBP",
+        "invalidImageUrl": "URL n tugna d arameɣtu",
+        "noImage": "Ulac afaylu neɣ akaram am wa",
+        "multipleImagesFailed": "Ur yeddi ara usali n yiwet neɣ ugar n tugniwin, ma ulac aɣilif ɛreḍ tikkelt-nniḍen"
+      },
+      "embedLink": {
+        "label": "Seddu aseɣwen",
+        "placeholder": "Senteḍ neɣ aru aseɣwen n tugna"
+      },
+      "unsplash": {
+        "label": "Unsplash"
+      },
+      "searchForAnImage": "Nadi tugna",
+      "pleaseInputYourOpenAIKey": "ma ulac aɣilif, sekcem tasarut n AI deg usebter n yiɣewwaren",
+      "saveImageToGallery": "Sekles tugna",
+      "failedToAddImageToGallery": "Ur yeddi ara usekles n tugna",
+      "successToAddImageToGallery": "Tugna tettwasekles deg tugniwin",
+      "unableToLoadImage": "Ur yeddi ara usali n tugna",
+      "maximumImageSize": "Tiddi tafellayt n usali n tugna yettusefraken d 10MB",
+      "uploadImageErrorImageSizeTooBig": "Tiddi n tugna yessefk ad tili ddaw n 10MB",
+      "imageIsUploading": "Tugna la tettali",
+      "openFullScreen": "Ldi deg ugdil aččuṛan",
+      "interactiveViewer": {
+        "toolbar": {
+          "previousImageTooltip": "Tugna tuzwirt",
+          "nextImageTooltip": "Tugna tuḍfirt",
+          "zoomOutTooltip": "Semẓi",
+          "zoomInTooltip": "Semɣer",
+          "changeZoomLevelTooltip": "Snifel aswir n zoom",
+          "openLocalImage": "Ldi tugna",
+          "downloadImage": "Sider tugna",
+          "closeViewer": "Mdel ameskan amyigaw",
+          "scalePercentage": "{}%",
+          "deleteImageTooltip": "Kkes tugna"
+        }
+      }
+    },
+    "codeBlock": {
+      "language": {
+        "label": "Tutlayt",
+        "placeholder": "Fren tutlayt",
+        "auto": "Awurman"
+      },
+      "copyTooltip": "Nɣel",
+      "searchLanguageHint": "Nadi tutlayt",
+      "codeCopiedSnackbar": "Tangalt tettwanɣel ɣer ufus-tira!"
+    },
+    "inlineLink": {
+      "placeholder": "Senteḍ neɣ aru aseɣwen",
+      "openInNewTab": "Ldi deg yiccer amaynut",
+      "copyLink": "Nɣel aseɣwen",
+      "removeLink": "Kkes aseɣwen",
+      "url": {
+        "label": "URL n useɣwen",
+        "placeholder": "Sekcem URL n useɣwen"
+      },
+      "title": {
+        "label": "Azwel n useɣwen",
+        "placeholder": "Sekcem azwel n useɣwen"
+      }
+    },
+    "mention": {
+      "placeholder": "Bder amdan neɣ asebter neɣ azemz...",
+      "page": {
+        "label": "Aseɣwen ɣer usebter",
+        "tooltip": "Sit akken ad teldiḍ asebter"
+      },
+      "deleted": "Yettwakkes",
+      "deletedContent": "Agbur-a ulac-it neɣ yettwakkes",
+      "noAccess": "Ulac adduf",
+      "deletedPage": "Asebter yettwakksen",
+      "trashHint": " - deg tqecwalt",
+      "morePages": "ugar n yisebtar"
+    },
+    "toolbar": {
+      "resetToDefaultFont": "Ales awennez ɣer umezwer",
+      "textSize": "Tiddi n uḍris",
+      "textColor": "Ini n uḍris",
+      "h1": "Azwel 1",
+      "h2": "Azwel 2",
+      "h3": "Azwel 3",
+      "alignLeft": "Rigel ɣer zelmeḍ",
+      "alignRight": "Rigel ɣer yeffus",
+      "alignCenter": "Rigel deg tlemmast",
+      "link": "Aseɣwen",
+      "textAlign": "Tarigla n uḍris",
+      "moreOptions": "Ugar n tnefrunin",
+      "font": "Tasefsit",
+      "inlineCode": "Tangalt deg yizirig",
+      "suggestions": "Isumar",
+      "turnInto": "Selket ɣer",
+      "equation": "Tagda",
+      "insert": "Ger",
+      "linkInputHint": "Senteḍ aseɣwen neɣ nadi isebtar",
+      "pageOrURL": "Asebter neɣ URL",
+      "linkName": "Isem n useɣwen",
+      "linkNameHint": "Sekcem isem n useɣwen"
+    },
+    "errorBlock": {
+      "theBlockIsNotSupported": "Ulamek ara yettwasleḍ ugbur n yiḥder",
+      "clickToCopyTheBlockContent": "Sit akken ad tenɣleḍ agbur n yiḥder",
+      "blockContentHasBeenCopied": "Agbur n yiḥder yettwanɣel.",
+      "parseError": "Teḍra-d tuccḍa deg tesleḍt n yiḥder {}.",
+      "copyBlockContent": "Nɣel agbur n yiḥder"
+    },
+    "mobilePageSelector": {
+      "title": "Fren asebter",
+      "failedToLoad": "Ur yeddi ara usali n tebdart n yisebtar",
+      "noPagesFound": "Ulac isebtar i d-yettwafen"
+    },
+    "attachmentMenu": {
+      "choosePhoto": "Fren tawlaft",
+      "takePicture": "Ṭṭef tawlaft",
+      "chooseFile": "Fren afaylu"
+    }
+  },
+  "board": {
+    "column": {
+      "label": "Tigejdit",
+      "createNewCard": "Amaynut",
+      "renameGroupTooltip": "Sit akken ad tesnifleḍ isem n ugraw",
+      "createNewColumn": "Rnu agraw amaynut",
+      "addToColumnTopTooltip": "Rnu takarḍa tamaynut deg ufella",
+      "addToColumnBottomTooltip": "Rnu takarḍa tamaynut deg wadda",
+      "renameColumn": "Snifel isem",
+      "hideColumn": "Ffer",
+      "newGroup": "Agraw amaynut",
+      "deleteColumn": "Kkes",
+      "deleteColumnConfirmation": "Aya ad yekkes agraw-a d akk tkarḍiwin yellan deg-s. Tebɣiḍ s tidet ad tkemmleḍ?"
+    },
+    "hiddenGroupSection": {
+      "sectionTitle": "Igrawen yeffren",
+      "collapseTooltip": "Ffer igrawen yeffren",
+      "expandTooltip": "Wali igrawen yeffren"
+    },
+    "cardDetail": "Ifatusen n tkarḍa",
+    "cardActions": "Tigawin n tkarḍa",
+    "cardDuplicated": "Takarḍa tettwasleg",
+    "cardDeleted": "Takarḍa tettwakkes",
+    "showOnCard": "Sken deg yifatusen n tkarḍa",
+    "setting": "Aɣewwar",
+    "propertyName": "Isem n tɣara",
+    "menuName": "Tafelwit",
+    "showUngrouped": "Sken iferdisen war agraw",
+    "ungroupedButtonText": "War agraw",
+    "ungroupedButtonTooltip": "Yegber tikarḍiwin ur neqqin ara ɣer kra n ugraw",
+    "ungroupedItemsTitle": "Sit akken ad ternuḍ ɣer tfelwit",
+    "groupBy": "Segrew s",
+    "groupCondition": "Tawtilt n usegrew",
+    "referencedBoardPrefix": "Tamuɣli n",
+    "notesTooltip": "Tizmilin daxel",
+    "mobile": {
+      "editURL": "Ẓreg URL",
+      "showGroup": "Sken agraw",
+      "showGroupContent": "Tebɣiḍ s tidet ad teskneḍ agraw-a deg tfelwit?",
+      "failedToLoad": "Ur yeddi ara usali n tmuɣli n tfelwit"
+    },
+    "dateCondition": {
+      "weekOf": "Imalas n {} - {}",
+      "today": "Ass-a",
+      "yesterday": "Iḍelli",
+      "tomorrow": "Azekka",
+      "lastSevenDays": "7 n wussan ineggura",
+      "nextSevenDays": "7 n wussan i d-iteddun",
+      "lastThirtyDays": "30 n wussan ineggura",
+      "nextThirtyDays": "30 n wussan i d-iteddun"
+    },
+    "noGroup": "Ulac taɣara n usegrew",
+    "noGroupDesc": "Timuɣliwin n tfelwit srint taɣara i usegrew akken ad d-banent",
+    "media": {
+      "cardText": "{} {}",
+      "fallbackName": "ifuyla"
+    }
+  },
+  "calendar": {
+    "menuName": "Awitay",
+    "defaultNewCalendarTitle": "War azwel",
+    "newEventButtonTooltip": "Rnu tadyant tamaynut",
+    "navigation": {
+      "today": "Ass-a",
+      "jumpToday": "Ddu ɣer wass-a",
+      "previousMonth": "Ayyur uzwir",
+      "nextMonth": "Ayyur uḍfir",
+      "views": {
+        "day": "Ass",
+        "week": "Imalas",
+        "month": "Ayyur",
+        "year": "Aseggas"
+      }
+    },
+    "mobileEventScreen": {
+      "emptyTitle": "Ulac tidyanin ar tura",
+      "emptyBody": "Sit ɣef tqeffalt n tmerna akken ad d-tesnulfuḍ tadyant deg uzemz-a."
+    },
+    "settings": {
+      "showWeekNumbers": "Sken uṭṭunen n yimalasen",
+      "showWeekends": "Sken taggara n yimalas",
+      "firstDayOfWeek": "Bdu imalas deg",
+      "layoutDateField": "Ssuddes awitay s",
+      "changeLayoutDateField": "Snifel urti n tneɣruft",
+      "noDateTitle": "War azemz",
+      "noDateHint": {
+        "zero": "Tidyanin war azemz ad d-banent da",
+        "one": "{count} n tedyant war azemz",
+        "other": "{count} n tedyanin war azemz"
+      },
+      "unscheduledEventsTitle": "Tidyanin war azemz",
+      "clickToAdd": "Sit akken ad ternuḍ ɣer uwitay",
+      "name": "Iɣewwaren n uwitay",
+      "clickToOpen": "Sit akken ad teldiḍ akalas"
+    },
+    "referencedCalendarPrefix": "Tamuɣli n",
+    "quickJumpYear": "Ddu ɣer",
+    "duplicateEvent": "Sleg tadyant"
+  },
+  "errorDialog": {
+    "title": "Tuccḍa n @:appName",
+    "howToFixFallback": "Nessutur ssmaḥ ɣef wugur-a! Azen aneqqis i d-igellmen tuccḍa deg usebter-nneɣ n GitHub.",
+    "howToFixFallbackHint1": "Nessutur ssmaḥ ɣef wugur-a! Azen aneqqis deg usebter-nneɣ n ",
+    "howToFixFallbackHint2": " anda ara d-teglemeḍ tuccḍa.",
+    "github": "Wali deg GitHub"
+  },
+  "search": {
+    "label": "Nadi",
+    "sidebarSearchIcon": "Nadi sakin ddu s tɣawla ɣer usebter",
+    "searchOrAskAI": "Nadi neɣ steqsi AI",
+    "searchFieldHint": "Nadi neɣ efk asteqsi deg {}...",
+    "askAIAnything": "Steqsi AI ɣef wayen tebɣiḍ",
+    "askAIFor": "Steqsi AI",
+    "searching": "Anadi...",
+    "noResultForSearching": "Ulac amṣada i d-yettwafen",
+    "noResultForSearchingHint": "Ɛreḍ isteqsiyen neɣ awalen n tsarut nniḍen.\n Kra n yisebtar zemren ad ilin deg tqecwalt.",
+    "noResultForSearchingHintWithoutTrash": "Ɛreḍ isteqsiyen neɣ awalen n tsarut nniḍen\n Kra n yisebtar zemren ad ilin deg ",
+    "bestMatch": "Amṣada ifazen",
+    "seeMore": "Wali ugar",
+    "showMore": "Sken ugar",
+    "somethingWentWrong": "Teḍra-d tuccḍa",
+    "pageNotExist": "Asebter-a ulac-it",
+    "tryAgainOrLater": "Ma ulac aɣilif, ɛreḍ tikkelt-nniḍen ticki",
+    "placeholder": {
+      "actions": "Nadi tigawin..."
+    }
+  },
+  "message": {
+    "copy": {
+      "success": "Yettwanɣel ɣer ufus-tira",
+      "fail": "Ur yeddi ara unɣel"
+    }
+  },
+  "unSupportBlock": "Lqem amiran ur yessefrak ara iḥder-a.",
+  "views": {
+    "deleteContentTitle": "Tebɣiḍ s tidet ad tekkseḍ {pageType}?",
+    "deleteContentCaption": "Ma tekkseḍ {pageType}, tzemreḍ ad t-id-terreḍ seg tqecwalt."
+  },
+  "colors": {
+    "custom": "Udmawan",
+    "default": "Amezwer",
+    "red": "Azeggaɣ",
+    "orange": "Ačinawi",
+    "yellow": "Awraɣ",
+    "green": "Azegzaw",
+    "blue": "Anili",
+    "purple": "Amidadi",
+    "pink": "Axuxi",
+    "brown": "Aqehwi",
+    "gray": "Aɣiɣdan"
+  },
+  "emoji": {
+    "emojiTab": "Imuji",
+    "search": "Nadi imuji",
+    "noRecent": "Ulac imuji n melmi kan",
+    "noEmojiFound": "Ulac imuji i d-yettwafen",
+    "filter": "Sti",
+    "random": "Agacuran",
+    "selectSkinTone": "Fren ini n uglim",
+    "remove": "Kkes imuji",
+    "categories": {
+      "smileys": "Imujiyen d yiḥulfan",
+      "people": "imdanen",
+      "animals": "iɣarsiwen",
+      "food": "učči",
+      "activities": "irmad",
+      "places": "idgan",
+      "objects": "tiɣawsiwin",
+      "symbols": "izamulen",
+      "flags": "tikbabin",
+      "nature": "agama",
+      "frequentlyUsed": "yettuseqdacen s waṭas"
+    },
+    "skinTone": {
+      "default": "Amezwer",
+      "light": "Afessas",
+      "mediumLight": "Alemmas-Afessas",
+      "medium": "Alemmas",
+      "mediumDark": "Alemmas-Ubrik",
+      "dark": "Ubrik"
+    },
+    "openSourceIconsFrom": "Tignitin n tengalt yeldin seg"
+  },
+  "inlineActions": {
+    "noResults": "Ulac igmaḍ",
+    "recentPages": "Isebtar n melmi kan",
+    "pageReference": "Tamselɣut n usebter",
+    "docReference": "Tamselɣut n usemli",
+    "boardReference": "Tamselɣut n tfelwit",
+    "calReference": "Tamselɣut n uwitay",
+    "gridReference": "Tamselɣut n yiẓiki",
+    "date": "Azemz",
+    "reminder": {
+      "groupTitle": "Asektu",
+      "shortKeyword": "sekti"
+    },
+    "createPage": "Snulfu-d asebter anaddaw \"{}\""
+  },
+  "datePicker": {
+    "dateTimeFormatTooltip": "Snifel amasal n uzemz d wakud deg yiɣewwaren",
+    "dateFormat": "Amasal n uzemz",
+    "includeTime": "Seddu akud",
+    "isRange": "Azemz n taggara",
+    "timeFormat": "Amasal n wakud",
+    "clearDate": "Sfeḍ azemz",
+    "reminderLabel": "Asektu",
+    "selectReminder": "Fren asektu",
+    "reminderOptions": {
+      "none": "Ulac",
+      "atTimeOfEvent": "Deg wakud n tedyant",
+      "fiveMinsBefore": "5 n tesdatin send",
+      "tenMinsBefore": "10 n tesdatin send",
+      "fifteenMinsBefore": "15 n tesdatin send",
+      "thirtyMinsBefore": "30 n tesdatin send",
+      "oneHourBefore": "1 n usrag send",
+      "twoHoursBefore": "2 n yisragen send",
+      "onDayOfEvent": "Deg wass n tedyant",
+      "oneDayBefore": "1 n wass send",
+      "twoDaysBefore": "2 n wussan send",
+      "oneWeekBefore": "1 n yimalas send",
+      "custom": "Udmawan"
+    }
+  },
+  "relativeDates": {
+    "yesterday": "Iḍelli",
+    "today": "Ass-a",
+    "tomorrow": "Azekka",
+    "oneWeek": "1 n yimalas"
+  },
+  "notificationHub": {
+    "title": "Ilɣa",
+    "closeNotification": "Mdel alɣu",
+    "viewNotifications": "Wali ilɣa",
+    "noNotifications": "Ulac ilɣa ar tura",
+    "mentionedYou": "Tettwabedreḍ",
+    "archivedTooltip": "Ɣbeṛ alɣu-a",
+    "unarchiveTooltip": "Kkes alɣu-a seg uɣbaṛ",
+    "markAsReadTooltip": "Creḍ alɣu-a amzun yettwaɣṛa",
+    "markAsArchivedSucceedToast": "Yettwaɣbeṛ akken iwata",
+    "markAllAsArchivedSucceedToast": "Ttwaɣebṛen akk akken iwata",
+    "markAsReadSucceedToast": "Yettwacreḍ amzun yettwaɣṛa akken iwata",
+    "markAllAsReadSucceedToast": "Ttwacerḍen akk amzun ttwaɣṛan akken iwata",
+    "today": "Ass-a",
+    "older": "Iqdimen ugar",
+    "mobile": {
+      "title": "Imuccḍen"
+    },
+    "emptyTitle": "Kullec yettwaɣṛa!",
+    "emptyBody": "Ulac ilɣa neɣ tigawin yettraǧun. Steɛfu cwiṭ.",
+    "tabs": {
+      "inbox": "Tanaka n tebratin",
+      "upcoming": "I d-iteddun"
+    },
+    "actions": {
+      "markAllRead": "Creḍ-iten akk amzun ttwaɣṛan",
+      "showAll": "Akk",
+      "showUnreads": "Ur nettwaɣṛi ara"
+    },
+    "filters": {
+      "ascending": "Amessali",
+      "descending": "Amessader",
+      "groupByDate": "Segrew s uzemz",
+      "showUnreadsOnly": "Sken kan wid ur nettwaɣṛi ara",
+      "resetToDefault": "Ales awennez ɣer umezwer"
+    }
+  },
+  "reminderNotification": {
+    "title": "Asektu",
+    "message": "Cfu ad tsenqdeḍ aya send ad tettuḍ!",
+    "tooltipDelete": "Kkes",
+    "tooltipMarkRead": "Creḍ amzun yettwaɣṛa",
+    "tooltipMarkUnread": "Creḍ amzun ur yettwaɣṛi ara"
+  },
+  "findAndReplace": {
+    "find": "Nadi",
+    "previousMatch": "Amṣada uzwir",
+    "nextMatch": "Amṣada uḍfir",
+    "close": "Mdel",
+    "replace": "Semselsi",
+    "replaceAll": "Semselsi akk",
+    "noResult": "Ulac igmaḍ",
+    "caseSensitive": "Qader tajṛut n usekkil",
+    "searchMore": "Nadi i wakken ad d-tafeḍ ugar n yigmaḍ"
+  },
+  "error": {
+    "weAreSorry": "Nessutur ssmaḥ",
+    "loadingViewError": "Nettemlili-d ugur deg usali n tmuɣli-a. Ma ulac aɣilif, senqed tuqqna ɣer Internet, sismeḍ asnas, sakin ur ttgukku ara ad tnermseḍ tarbaɛt ma yella wugur yettkemmil.",
+    "syncError": "Isefka ur mtawin ara seg yibenk-nniḍen",
+    "syncErrorHint": "Ma ulac aɣilif, ales alday n usebter-a deg yibenk anda yettwaẓreg tikkelt taneggarut, sakin ldi-t tikkelt-nniḍen deg yibenk amiran.",
+    "clickToCopy": "Sit i unɣel n tengalt n tuccḍa"
+  },
+  "editor": {
+    "bold": "Azuran",
+    "bulletedList": "Tabdart s tneqqiḍin",
+    "bulletedListShortForm": "S tneqqiḍin",
+    "checkbox": "Tanaka n uṛcam",
+    "embedCode": "Tangalt n useddu",
+    "heading1": "A1",
+    "heading2": "A2",
+    "heading3": "A3",
+    "highlight": "Asebrureq",
+    "color": "Ini",
+    "image": "Tugna",
+    "date": "Azemz",
+    "page": "Asebter",
+    "italic": "Yeknan",
+    "link": "Aseɣwen",
+    "numberedList": "Tabdart s wuṭṭunen",
+    "numberedListShortForm": "S wuṭṭunen",
+    "toggleHeading1ShortForm": "A1 aqluqal",
+    "toggleHeading2ShortForm": "A2 aqluqal",
+    "toggleHeading3ShortForm": "A3 aqluqal",
+    "quote": "Tanebdurt",
+    "strikethrough": "Ajerreḍ",
+    "text": "Aḍris",
+    "underline": "Aderrer",
+    "fontColorDefault": "Amezwer",
+    "fontColorGray": "Aɣiɣdan",
+    "fontColorBrown": "Aqehwi",
+    "fontColorOrange": "Ačinawi",
+    "fontColorYellow": "Awraɣ",
+    "fontColorGreen": "Azegzaw",
+    "fontColorBlue": "Anili",
+    "fontColorPurple": "Amidadi",
+    "fontColorPink": "Axuxi",
+    "fontColorRed": "Azeggaɣ",
+    "backgroundColorDefault": "Agilal amezwer",
+    "backgroundColorGray": "Agilal aɣiɣdan",
+    "backgroundColorBrown": "Agilal aqehwi",
+    "backgroundColorOrange": "Agilal ačinawi",
+    "backgroundColorYellow": "Agilal awraɣ",
+    "backgroundColorGreen": "Agilal azegzaw",
+    "backgroundColorBlue": "Agilal anili",
+    "backgroundColorPurple": "Agilal amidadi",
+    "backgroundColorPink": "Agilal axuxi",
+    "backgroundColorRed": "Agilal azeggaɣ",
+    "backgroundColorLime": "Agilal azegzaw afessas",
+    "backgroundColorAqua": "Agilal anili-azegzaw",
+    "done": "Immed",
+    "cancel": "Semmet",
+    "tint1": "Ini 1",
+    "tint2": "Ini 2",
+    "tint3": "Ini 3",
+    "tint4": "Ini 4",
+    "tint5": "Ini 5",
+    "tint6": "Ini 6",
+    "tint7": "Ini 7",
+    "tint8": "Ini 8",
+    "tint9": "Ini 9",
+    "lightLightTint1": "Amidadi",
+    "lightLightTint2": "Axuxi",
+    "lightLightTint3": "Axuxi afessas",
+    "lightLightTint4": "Ačinawi",
+    "lightLightTint5": "Awraɣ",
+    "lightLightTint6": "Azegzaw afessas",
+    "lightLightTint7": "Azegzaw",
+    "lightLightTint8": "Anili-azegzaw",
+    "lightLightTint9": "Anili",
+    "urlHint": "URL",
+    "mobileHeading1": "Azwel 1",
+    "mobileHeading2": "Azwel 2",
+    "mobileHeading3": "Azwel 3",
+    "mobileHeading4": "Azwel 4",
+    "mobileHeading5": "Azwel 5",
+    "mobileHeading6": "Azwel 6",
+    "textColor": "Ini n uḍris",
+    "backgroundColor": "Ini n ugilal",
+    "addYourLink": "Rnu aseɣwen",
+    "openLink": "Ldi aseɣwen",
+    "copyLink": "Nɣel aseɣwen",
+    "removeLink": "Kkes aseɣwen",
+    "editLink": "Ẓreg aseɣwen",
+    "convertTo": "Selket ɣer",
+    "linkText": "Aḍris",
+    "linkTextHint": "Ma ulac aɣilif, sekcem aḍris",
+    "linkAddressHint": "Ma ulac aɣilif, sekcem URL",
+    "highlightColor": "Ini n usebrureq",
+    "clearHighlightColor": "Sfeḍ ini n usebrureq",
+    "customColor": "Ini udmawan",
+    "hexValue": "Azal Hex",
+    "opacity": "Tiḍullest",
+    "resetToDefaultColor": "Ales awennez ɣer yini amezwer",
+    "ltr": "LTR",
+    "rtl": "RTL",
+    "auto": "Awurman",
+    "cut": "Gzem",
+    "copy": "Nɣel",
+    "paste": "Senteḍ",
+    "find": "Nadi",
+    "select": "Fren",
+    "selectAll": "Fren akk",
+    "previousMatch": "Amṣada uzwir",
+    "nextMatch": "Amṣada uḍfir",
+    "closeFind": "Mdel",
+    "replace": "Semselsi",
+    "replaceAll": "Semselsi akk",
+    "regex": "Regex",
+    "caseSensitive": "Qader tajṛut n usekkil",
+    "uploadImage": "Sali tugna",
+    "urlImage": "URL n tugna",
+    "incorrectLink": "Aseɣwen d ucciḍ",
+    "upload": "Sali",
+    "chooseImage": "Fren tugna",
+    "loading": "Asali",
+    "imageLoadFailed": "Ur yeddi ara usali n tugna",
+    "divider": "Anabraz",
+    "table": "Tafelwit",
+    "colAddBefore": "Rnu send",
+    "rowAddBefore": "Rnu send",
+    "colAddAfter": "Rnu seld",
+    "rowAddAfter": "Rnu seld",
+    "colRemove": "Kkes",
+    "rowRemove": "Kkes",
+    "colDuplicate": "Sleg",
+    "rowDuplicate": "Sleg",
+    "colClear": "Sfeḍ agbur",
+    "rowClear": "Sfeḍ agbur",
+    "slashPlaceHolder": "Aru '/' akken ad tegreḍ iḥder, neɣ bdu tira",
+    "typeSomething": "Aru kra...",
+    "toggleListShortForm": "Aqluqal",
+    "quoteListShortForm": "Tanebdurt",
+    "mathEquationShortForm": "Tagda",
+    "codeBlockShortForm": "Tangalt"
+  },
+  "favorite": {
+    "noFavorite": "Ulac asebter amenyif",
+    "noFavoriteHintText": "Zuɣer asebter ɣer zelmeḍ i wakken ad t-ternuḍ ɣer yimenyifen",
+    "removeFromSidebar": "Kkes seg ugalis adisan",
+    "addToSidebar": "Rzi ɣer ugalis adisan"
+  },
+  "cardDetails": {
+    "notesPlaceholder": "Sekcem / i wakken ad tegreḍ iḥder, neɣ bdu tira"
+  },
+  "blockPlaceholders": {
+    "todoList": "Tawuri",
+    "bulletList": "Tabdart",
+    "numberList": "Tabdart",
+    "quote": "Tanebdurt",
+    "heading": "Azwel {}"
+  },
+  "titleBar": {
+    "pageIcon": "Tignit n usebter",
+    "language": "Tutlayt",
+    "font": "Tasefsit",
+    "actions": "Tigawin",
+    "date": "Azemz",
+    "addField": "Rnu urti",
+    "userIcon": "Tignit n useqdac"
+  },
+  "noLogFiles": "Ulac ifuyla n uɣmis",
+  "newSettings": {
+    "myAccount": {
+      "title": "Amiḍan d usnas",
+      "subtitle": "Sagen amaɣnu, sefrek taɣellist n umiḍan, ldi tisura n AI, neɣ kcem ɣer umiḍan.",
+      "profileLabel": "Isem n umiḍan d tugna n umaɣnu",
+      "profileNamePlaceholder": "Sekcem isem",
+      "accountSecurity": "Taɣellist n umiḍan",
+      "2FA": "Asesteb s snat n tsurifin",
+      "aiKeys": "Tisura n AI",
+      "accountLogin": "Tuqqna ɣer umiḍan",
+      "updateNameError": "Amucceḍ n yisem ur yeddi ara",
+      "updateIconError": "Amucceḍ n tignit ur yeddi ara",
+      "aboutAppFlowy": "Ɣef @:appName",
+      "deleteAccount": {
+        "title": "Kkes amiḍan",
+        "subtitle": "Kkes amiḍan d yisefka akk i lebda.",
+        "description": "Kkes amiḍan i lebda yerna kkes adduf seg akk tallunin n umahil.",
+        "deleteMyAccount": "Kkes amiḍan-iw",
+        "dialogTitle": "Kkes amiḍan",
+        "dialogContent1": "Tetḥeqqeḍ tebɣiḍ ad tekkseḍ amiḍan i lebda?",
+        "dialogContent2": "Tigawt-a ur tezmir ara ad tettwasemmet, ad tekkes adduf seg akk tallunin n umahil, ad tesfeḍ akk amiḍan, ula d tallunin n umahil tusligin, yerna ad tettwakkseḍ seg akk tallunin n umahil yettubḍan.",
+        "confirmHint1": "Ma ulac aɣilif, aru \"@:newSettings.myAccount.deleteAccount.confirmHint3\" akken ad tsentmeḍ.",
+        "confirmHint2": "Fehmeɣ belli tigawt-a ur tezmir ara ad d-tuɣal yerna ad tekkes i lebda amiḍan-iw d yisefka akk yeqqnen ɣur-s.",
+        "confirmHint3": "KKES AMIḌAN-IW",
+        "checkToConfirmError": "Yessefk ad tṛecmeḍ tanaka akken ad tsentmeḍ tukksa",
+        "failedToGetCurrentUser": "Ur yezmir ara ad d-yawi imayl n useqdac amiran",
+        "confirmTextValidationFailed": "Aḍris n usentem ur yemṣada ara akked \"@:newSettings.myAccount.deleteAccount.confirmHint3\"",
+        "deleteAccountSuccess": "Amiḍan yettwakkes akken iwata"
+      },
+      "password": {
+        "title": "Awal uffir",
+        "confirmPassword": "Sentem awal uffir",
+        "changePassword": "Snifel awal uffir",
+        "currentPassword": "Awal uffir amiran",
+        "newPassword": "Awal uffir amaynut",
+        "confirmNewPassword": "Sentem awal uffir amaynut",
+        "setupPassword": "Sbadu awal uffir",
+        "error": {
+          "currentPasswordIsRequired": "Awal uffir amiran yettwasra",
+          "newPasswordIsRequired": "Awal uffir amaynut yettwasra",
+          "confirmPasswordIsRequired": "Asentem n wawal uffir yettwasra",
+          "passwordsDoNotMatch": "Awalen uffiren ur mṣadan ara",
+          "newPasswordIsSameAsCurrent": "Awal uffir amaynut ur yezmir ara ad yili yemṣada d wawal uffir amiran",
+          "currentPasswordIsIncorrect": "Awal uffir amiran d arameɣtu",
+          "passwordShouldBeAtLeast6Characters": "Awal uffir yessefk ad yesɛu ma drus {min} n yisekkilen",
+          "passwordCannotBeLongerThan72Characters": "Awal uffir ur yezmir ara ad yezri {max} n yisekkilen"
+        },
+        "toast": {
+          "passwordUpdatedSuccessfully": "Awal uffir yettwamucceḍ akken iwata",
+          "passwordUpdatedFailed": "Amucceḍ n wawal uffir ur yeddi ara",
+          "passwordSetupSuccessfully": "Awal uffir yettusbadu akken iwata",
+          "passwordSetupFailed": "Asbadu n wawal uffir ur yeddi ara"
+        },
+        "hint": {
+          "enterYourPassword": "Sekcem awal uffir",
+          "confirmYourPassword": "Sentem awal uffir",
+          "enterYourCurrentPassword": "Sekcem awal uffir amiran",
+          "enterYourNewPassword": "Sekcem awal uffir amaynut",
+          "confirmYourNewPassword": "Sentem awal uffir amaynut"
+        }
+      },
+      "myAccount": "Amiḍan-iw",
+      "myProfile": "Amaɣnu-iw"
+    },
+    "workplace": {
+      "name": "Tallunt n umahil",
+      "title": "Iɣewwaren n tallunt n umahil",
+      "subtitle": "Sagen timeẓri, asentel, tasefsit, taneɣruft n uḍris, azemz, akud d tutlayt n tallunt n umahil.",
+      "workplaceName": "Isem n tallunt n umahil",
+      "workplaceNamePlaceholder": "Sekcem isem n tallunt n umahil",
+      "workplaceIcon": "Tignit n tallunt n umahil",
+      "workplaceIconSubtitle": "Sali tugna neɣ seqdec imuji i tallunt n umahil. Tignit ad d-tban deg ugalis adisan d yilɣa.",
+      "renameError": "Asnifel n yisem n tallunt n umahil ur yeddi ara",
+      "updateIconError": "Amucceḍ n tignit ur yeddi ara",
+      "chooseAnIcon": "Fren tignit",
+      "appearance": {
+        "name": "Timeẓri",
+        "themeMode": {
+          "auto": "Awurman",
+          "light": "Aceɛlal",
+          "dark": "Ubrik"
+        },
+        "language": "Tutlayt"
+      }
+    },
+    "syncState": {
+      "syncing": "Amtawi iteddu",
+      "synced": "Yemtawi",
+      "noNetworkConnected": "Ulac azeṭṭa yeqqnen"
+    }
+  },
+  "pageStyle": {
+    "title": "Aɣanib n usebter",
+    "layout": "Taneɣruft",
+    "coverImage": "Tugna n tduli",
+    "pageIcon": "Tignit n usebter",
+    "colors": "Initen",
+    "gradient": "Amsexleḍ n yiniten",
+    "backgroundImage": "Tugna n ugilal",
+    "presets": "Izerbuda",
+    "photo": "Tawlaft",
+    "unsplash": "Unsplash",
+    "pageCover": "Taduli n usebter",
+    "none": "Ulac",
+    "openSettings": "Ldi iɣewwaren",
+    "photoPermissionTitle": "@:appName yebɣa ad yekcem ɣer temkarḍit n tewlafin",
+    "photoPermissionDescription": "@:appName yesra adduf ɣer tewlafin akken ad tizmireḍ ad ternuḍ tugniwin ɣer yisemliyen",
+    "cameraPermissionTitle": "@:appName yebɣa ad yekcem ɣer tkamiṛat",
+    "cameraPermissionDescription": "@:appName yesra adduf ɣer tkamiṛat akken ad tizmireḍ ad ternuḍ tugniwin ɣer yisemliyen seg tkamiṛat",
+    "doNotAllow": "Ur ssirig ara",
+    "image": "Tugna"
+  },
+  "commandPalette": {
+    "placeholder": "Nadi neɣ steqsi...",
+    "bestMatches": "Imṣadayen imenyifen",
+    "aiOverview": "Tamuɣli tamatut s AI",
+    "aiOverviewSource": "Iɣbula n temselɣut",
+    "aiOverviewMoreDetails": "Ugar n yifatusen",
+    "aiAskFollowUp": "Steqsi ugar",
+    "pagePreview": "Taskant n ugbur",
+    "clickToOpenPage": "Sit akken ad teldiḍ asebter",
+    "recentHistory": "Amazray n melmi kan",
+    "navigateHint": "i tunigin",
+    "loadingTooltip": "Anadi n yigmaḍ iteddu...",
+    "betaLabel": "BETA",
+    "betaTooltip": "Imir-a, nessefrak kan anadi n yisebtar d ugbur deg yisemliyen",
+    "fromTrashHint": "Seg tqecwalt",
+    "noResultsHint": "Ur nufi ara ayen iɣef tettnadiḍ, ɛreḍ ad tnadiḍ awal-nniḍen.",
+    "clearSearchTooltip": "Sfeḍ asekcem",
+    "location": "Adig",
+    "created": "Yettwasnulfa-d",
+    "edited": "Yettwaẓreg"
+  },
+  "space": {
+    "delete": "Kkes",
+    "deleteConfirmation": "Kkes: ",
+    "deleteConfirmationDescription": "Akk isebtar yellan deg tallunt-a ad ttwakksen yerna ad ttwasmuttin ɣer tqecwalt, yerna akk isebtar i d-yettwasuffɣen ad yettwakkes usuffeɣ-nsen.",
+    "rename": "Snifel isem n tallunt",
+    "changeIcon": "Snifel tignit",
+    "manage": "Sefrek tallunt",
+    "addNewSpace": "Snulfu-d tallunt",
+    "collapseAllSubPages": "Fneẓ akk isebtar inaddawen",
+    "createNewSpace": "Snulfu-d tallunt tamaynut",
+    "createSpaceDescription": "Snulfu-d aṭas n tallunin tizuyaz d tusligin akken ad tessuddseḍ akken iwata amahil.",
+    "spaceName": "Isem n tallunt",
+    "spaceNamePlaceholder": "Amedya: Marketing, Tajenyurt, Tiɣbula talsanin",
+    "permission": "Tasiragt n tallunt",
+    "publicPermission": "Azayez",
+    "publicPermissionDescription": "Akk imaslaḍen n tallunt n umahil s wadduf ummid",
+    "privatePermission": "Uslig",
+    "privatePermissionDescription": "Ur zmiren ara wiyaḍ ad kecmen ɣer tallunt-a",
+    "spaceIconBackground": "Ini n ugilal",
+    "spaceIcon": "Tignit",
+    "dangerZone": "Tamnaḍt n umihi",
+    "unableToDeleteLastSpace": "Ur tezmireḍ ara ad tekkseḍ tallunt taneggarut",
+    "unableToDeleteSpaceNotCreatedByYou": "Ur tezmireḍ ara ad tekkseḍ tallunin i d-snulfan wiyaḍ",
+    "enableSpacesForYourWorkspace": "Sermed tallunin i tallunt n umahil",
+    "title": "Tallunin",
+    "defaultSpaceName": "Amatu",
+    "upgradeSpaceTitle": "Sermed tallunin",
+    "upgradeSpaceDescription": "Snulfu-d aṭas n tallunin tizuyaz d tusligin akken ad tessuddseḍ akken iwata tallunt n umahil.",
+    "upgrade": "Mucceḍ",
+    "upgradeYourSpace": "Snulfu-d aṭas n tallunin",
+    "quicklySwitch": "Zger s tɣawla ɣer tallunt tuḍfirt",
+    "duplicate": "Sleg tallunt",
+    "movePageToSpace": "Smutti asebter ɣer tallunt",
+    "cannotMovePageToDatabase": "Ur tezmireḍ ara ad tesmuttiḍ asebter ɣer taffa n yisefka",
+    "switchSpace": "Snifel tallunt",
+    "spaceNameCannotBeEmpty": "Isem n tallunt ur yezmir ara ad yili d ilem",
+    "success": {
+      "deleteSpace": "Tallunt tettwakkes akken iwata",
+      "renameSpace": "Isem n tallunt yettwasnifel akken iwata",
+      "duplicateSpace": "Tallunt tettwasleg akken iwata",
+      "updateSpace": "Tallunt tettwamucceḍ akken iwata"
+    },
+    "error": {
+      "deleteSpace": "Ur teddi ara tukksa n tallunt",
+      "renameSpace": "Ur yeddi ara usnifel n yisem n tallunt",
+      "duplicateSpace": "Ur yeddi ara usleg n tallunt",
+      "updateSpace": "Ur yeddi ara umucceḍ n tallunt"
+    },
+    "createSpace": "Snulfu-d tallunt",
+    "manageSpace": "Sefrek tallunt",
+    "renameSpace": "Snifel isem n tallunt",
+    "mSpaceIconColor": "Ini n tignit n tallunt",
+    "mSpaceIcon": "Tignit n tallunt"
+  },
+  "publish": {
+    "hasNotBeenPublished": "Asebter-a mazal ur d-yettwasuffeɣ ara",
+    "spaceHasNotBeenPublished": "Asuffeɣ n tallunt mazal ur yettusefrak ara",
+    "reportPage": "Mmel-d asebter",
+    "databaseHasNotBeenPublished": "Asuffeɣ n taffa n yisefka mazal ur yettusefrak ara.",
+    "createdWith": "Yettwasnulfu-d s",
+    "downloadApp": "Sider AppFlowy",
+    "copy": {
+      "codeBlock": "Agbur n yiḥder n tengalt yettwanɣel ɣer ufus-tira",
+      "imageBlock": "Aseɣwen n tugna yettwanɣel ɣer ufus-tira",
+      "mathBlock": "Tagda tusnakt tettwanɣel ɣer ufus-tira",
+      "fileBlock": "Aseɣwen n ufaylu yettwanɣel ɣer ufus-tira"
+    },
+    "containsPublishedPage": "Asebter-a yegber yiwen neɣ ugar n yisebtar i d-yettwasuffɣen. Ma tkemmleḍ, ad yettwakkes usuffeɣ-nsen. Tebɣiḍ ad tkemmleḍ tukksa?",
+    "publishSuccessfully": "Yettwasuffeɣ-d akken iwata",
+    "unpublishSuccessfully": "Asuffeɣ yettwakkes akken iwata",
+    "publishFailed": "Asuffeɣ ur yeddi ara",
+    "unpublishFailed": "Tukksa n usuffeɣ ur teddi ara",
+    "noAccessToVisit": "Ulac adduf ɣer usebter-a...",
+    "createWithAppFlowy": "Snulfu-d asmel web s AppFlowy",
+    "fastWithAI": "D arurad, d afessas s AI.",
+    "tryItNow": "Ɛreḍ tura",
+    "onlyGridViewCanBePublished": "Ala tamuɣli n yiẓiki i izemren ad d-tettwasuffeɣ",
+    "database": {
+      "zero": "Suffeɣ-d {} n tmuɣliwin yettwafernen",
+      "one": "Suffeɣ-d {} n tmuɣli yettwafernen",
+      "many": "Suffeɣ-d {} n tmuɣliwin yettwafernen",
+      "other": "Suffeɣ-d {} n tmuɣliwin yettwafernen"
+    },
+    "mustSelectPrimaryDatabase": "Yessefk ad tettwafren tmuɣli tagejdant",
+    "noDatabaseSelected": "Ulac taffa n yisefka yettwafernen, ma ulac aɣilif fren ma drus yiwet n taffa n yisefka.",
+    "unableToDeselectPrimaryDatabase": "Ur tezmireḍ ara ad tekkseḍ tafrayt n taffa n yisefka tagejdant",
+    "saveThisPage": "Bdu s tmudemt-a",
+    "duplicateTitle": "Anda i tebɣiḍ ad ternuḍ",
+    "selectWorkspace": "Fren tallunt n umahil",
+    "addTo": "Rnu ɣer",
+    "duplicateSuccessfully": "Yettwarna ɣer tallunt n umahil",
+    "duplicateSuccessfullyDescription": "Ur tesɛiḍ ara AppFlowy yettwasbedden? Asader ad yebdu s wudem awurman seld ma tsiteḍ ɣef 'Sider'.",
+    "downloadIt": "Sider",
+    "openApp": "Ldi deg usnas",
+    "duplicateFailed": "Asleg ur yeddi ara",
+    "membersCount": {
+      "zero": "Ulac imaslaḍen",
+      "one": "1 n umaslaḍ",
+      "many": "{count} n yimaslaḍen",
+      "other": "{count} n yimaslaḍen"
+    },
+    "useThisTemplate": "Seqdec tamudemt"
+  },
+  "web": {
+    "continue": "Kemmel",
+    "or": "neɣ",
+    "continueWithGoogle": "Kemmel s Google",
+    "continueWithGithub": "Kemmel s GitHub",
+    "continueWithDiscord": "Kemmel s Discord",
+    "continueWithApple": "Kemmel s Apple ",
+    "moreOptions": "Ugar n tnefrunin",
+    "collapse": "Fneẓ",
+    "signInAgreement": "Mi ara tsiteḍ ɣef \"Kemmel\" sufella, ad tqebleḍ \nayen yerzan AppFlowy: ",
+    "signInLocalAgreement": "Mi ara tsiteḍ ɣef \"Bdu\" sufella, ad tqebleḍ \nayen yerzan AppFlowy: ",
+    "and": "d",
+    "termOfUse": "Tiwetlin",
+    "privacyPolicy": "Tasertit n tbaḍnit",
+    "signInError": "Tuccḍa n unekcum",
+    "login": "Jerred neɣ kcem",
+    "fileBlock": {
+      "uploadedAt": "Yettusali deg {time}",
+      "linkedAt": "Aseɣwen yettwarna deg {time}",
+      "empty": "Sali neɣ seddu afaylu",
+      "uploadFailed": "Asali ur yeddi ara, ma ulac aɣilif ɛreḍ tikkelt-nniḍen",
+      "retry": "Ɛreḍ tikkelt-nniḍen"
+    },
+    "importNotion": "Kter seg Notion",
+    "import": "Kter",
+    "importSuccess": "Yettusali akken iwata",
+    "importSuccessMessage": "Ad d-yaweḍ ulɣu mi ara tfak tektert. Sakin, tzemreḍ ad twaliḍ isebtar yettwakteren deg ugalis adisan.",
+    "importFailed": "Taktert ur teddi ara, ma ulac aɣilif senqed amasal n ufaylu",
+    "dropNotionFile": "Sers afaylu zip n Notion dagi akken ad yettusali, neɣ sit akken ad tesnirmeḍ",
+    "error": {
+      "pageNameIsEmpty": "Isem n usebter d ilem, ma ulac aɣilif ɛreḍ wayeḍ"
+    }
+  },
+  "globalComment": {
+    "comments": "Iwenniten",
+    "addComment": "Rnu awennit",
+    "reactedBy": "s tsedmirt n",
+    "addReaction": "Rnu tasedmirt",
+    "reactedByMore": "d {count} n wiyaḍ",
+    "showSeconds": {
+      "one": "1 n tsint aya",
+      "other": "{count} n tsinin aya",
+      "zero": "Tura kan",
+      "many": "{count} n tsinin aya"
+    },
+    "showMinutes": {
+      "one": "1 n tesdat aya",
+      "other": "{count} n tesdatin aya",
+      "many": "{count} n tesdatin aya"
+    },
+    "showHours": {
+      "one": "1 n usrag aya",
+      "other": "{count} n yisragen aya",
+      "many": "{count} n yisragen aya"
+    },
+    "showDays": {
+      "one": "1 n wass aya",
+      "other": "{count} n wussan aya",
+      "many": "{count} n wussan aya"
+    },
+    "showMonths": {
+      "one": "1 n wayyur aya",
+      "other": "{count} n wayyuren aya",
+      "many": "{count} n wayyuren aya"
+    },
+    "showYears": {
+      "one": "1 n useggas aya",
+      "other": "{count} n yiseggasen aya",
+      "many": "{count} n yiseggasen aya"
+    },
+    "reply": "Err-d",
+    "deleteComment": "Kkes awennit",
+    "youAreNotOwner": "Ur telliḍ ara d bab n uwennit-a",
+    "confirmDeleteDescription": "Tetḥeqqeḍ tebɣiḍ ad tekkseḍ awennit-a?",
+    "hasBeenDeleted": "Yettwakkes",
+    "replyingTo": "Tiririt i",
+    "noAccessDeleteComment": "Ur tesɛiḍ ara tasiragt akken ad tekkseḍ awennit-a",
+    "collapse": "Fneẓ",
+    "readMore": "Ɣer ugar",
+    "failedToAddComment": "Timerniwt n uwennit ur teddi ara",
+    "commentAddedSuccessfully": "Awennit yettwarna akken iwata.",
+    "commentAddedSuccessTip": "Tura kan i terniḍ neɣ terriḍ ɣef uwennit. Tebɣiḍ ad taliḍ ɣer ufella akken ad twaliḍ iwenniten ineggura?"
+  },
+  "template": {
+    "asTemplate": "Sekles d tamudemt",
+    "name": "Isem n tmudemt",
+    "description": "Aglam n tmudemt",
+    "about": "Ɣef tmudemt",
+    "deleteFromTemplate": "Kkes seg tmudmiwin",
+    "preview": "Taskant n tmudemt",
+    "categories": "Taggayin n tmudemt",
+    "isNewTemplate": "Rzi ɣer tmudemt tamaynut",
+    "featured": "Rzi ɣer tmudmiwin yufraren",
+    "relatedTemplates": "Timudmiwin yeqqnen",
+    "requiredField": "{field} yettwasra",
+    "addCategory": "Rnu \"{category}\"",
+    "addNewCategory": "Rnu taggayt tamaynut",
+    "addNewCreator": "Rnu ameskar amaynut",
+    "deleteCategory": "Kkes taggayt",
+    "editCategory": "Ẓreg taggayt",
+    "editCreator": "Ẓreg ameskar",
+    "category": {
+      "name": "Isem n taggayt",
+      "icon": "Tignit n taggayt",
+      "bgColor": "Ini n ugilal n taggayt",
+      "priority": "Tazwart n taggayt",
+      "desc": "Aglam n taggayt",
+      "type": "Anaw n taggayt",
+      "icons": "Tignitin n taggayt",
+      "colors": "Initen n taggayt",
+      "byUseCase": "S tejṛut n useqdec",
+      "byFeature": "S tmahilt",
+      "deleteCategory": "Kkes taggayt",
+      "deleteCategoryDescription": "Tetḥeqqeḍ tebɣiḍ ad tekkseḍ taggayt-a?",
+      "typeToSearch": "Aru akken ad tnadiḍ taggayin..."
+    },
+    "creator": {
+      "label": "Ameskar n tmudemt",
+      "name": "Isem n umeskar",
+      "avatar": "Tugna n umaɣnu n umeskar",
+      "accountLinks": "Iseɣwan n umiḍan n umeskar",
+      "uploadAvatar": "Sit akken ad tsaliḍ tugna n umaɣnu",
+      "deleteCreator": "Kkes ameskar",
+      "deleteCreatorDescription": "Tetḥeqqeḍ tebɣiḍ ad tekkseḍ ameskar-a?",
+      "typeToSearch": "Aru akken ad tnadiḍ imeskaren..."
+    },
+    "uploadSuccess": "Tamudemt tettusali akken iwata",
+    "uploadSuccessDescription": "Tamudemt tettusali akken iwata. Tzemreḍ tura ad tt-twaliḍ deg tzeqqa n tmudmiwin.",
+    "viewTemplate": "Wali tamudemt",
+    "deleteTemplate": "Kkes tamudemt",
+    "deleteSuccess": "Tamudemt tettwakkes akken iwata",
+    "deleteTemplateDescription": "Ayagi ur yettḥaz ara asebter amiran neɣ addad n usuffeɣ. Tetḥeqqeḍ tebɣiḍ ad tekkseḍ tamudemt-a?",
+    "addRelatedTemplate": "Rnu tamudemt yeqqnen",
+    "removeRelatedTemplate": "Kkes tamudemt yeqqnen",
+    "uploadAvatar": "Sali tugna n umaɣnu",
+    "searchInCategory": "Nadi deg {category}",
+    "label": "Timudmiwin"
+  },
+  "fileDropzone": {
+    "dropFile": "Sit neɣ zuɣer afaylu ɣer temnaḍt-a akken ad yettusali",
+    "uploading": "Asali iteddu...",
+    "uploadFailed": "Asali ur yeddi ara",
+    "uploadSuccess": "Asali yedda akken iwata",
+    "uploadSuccessDescription": "Afaylu yettusali akken iwata",
+    "uploadFailedDescription": "Asali n ufaylu ur yeddi ara",
+    "uploadingDescription": "Afaylu la yettusali"
+  },
+  "gallery": {
+    "preview": "Ldi deg ugdil aččuṛan",
+    "copy": "Nɣel",
+    "download": "Sider",
+    "prev": "Uzwir",
+    "next": "Uḍfir",
+    "resetZoom": "Ales awennez n zoom",
+    "zoomIn": "Semɣer",
+    "zoomOut": "Semẓi"
+  },
+  "invitation": {
+    "join": "Ddu ɣer",
+    "on": "deg",
+    "invitedBy": "Yettunced sɣur",
+    "membersCount": {
+      "zero": "{count} n yimaslaḍen",
+      "one": "{count} n umaslaḍ",
+      "many": "{count} n yimaslaḍen",
+      "other": "{count} n yimaslaḍen"
+    },
+    "tip": "Tettunecdeḍ akken ad tedduḍ ɣer tallunt-a n umahil s telɣa n unermis ddaw-a. Ma yella aya mačči d ameɣtu, nermes anedbal akken ad yales tuzzna n tnubga.",
+    "joinWorkspace": "Ddu ɣer tallunt n umahil",
+    "success": "Teddiḍ ɣer tallunt n umahil akken iwata",
+    "successMessage": "Tzemreḍ tura ad tekcmeḍ ɣer yisebtar d tallunin n umahil akk yellan deg-s.",
+    "openWorkspace": "Ldi AppFlowy",
+    "alreadyAccepted": "Tqebleḍ yakan tinubga-a",
+    "errorModal": {
+      "title": "Teḍra-d tuccḍa",
+      "description": "Amiḍan amiran {email} yezmer ur yesɛi ara adduf ɣer tallunt-a n umahil. Ma ulac aɣilif, kcem s umiḍan ameɣtu neɣ nermes bab n tallunt n umahil i tallalt.",
+      "contactOwner": "Nermes bab-is",
+      "close": "Uɣal ɣer usebter agejdan",
+      "changeAccount": "Snifel amiḍan"
+    }
+  },
+  "requestAccess": {
+    "title": "Ulac adduf ɣer usebter-a",
+    "subtitle": "Tzemreḍ ad tsutreḍ adduf sɣur bab n usebter-a. Mi ara yettwaseɣbel, ad tizmireḍ ad twaliḍ asebter.",
+    "requestAccess": "Suter adduf",
+    "backToHome": "Uɣal ɣer usebter agejdan",
+    "tip": "Tura teqqneḍ s yisem n <link/>.",
+    "mightBe": "Yezmer ad tesriḍ <login/> s umiḍan-nniḍen.",
+    "successful": "Asuter yettwazen akken iwata",
+    "successfulMessage": "Ad d-yaweḍ ulɣu mi ara iseɣbel bab-is asuter-a.",
+    "requestError": "Asuter n wadduf ur yeddi ara",
+    "repeatRequestError": "Tsutreḍ yakan adduf ɣer usebter-a"
+  },
+  "approveAccess": {
+    "title": "Seɣbel asuter n unekcum ɣer tallunt n umahil",
+    "requestSummary": "<user/> yessuter ad yeddu ɣer <workspace/> akken ad yekcem ɣer <page/>",
+    "upgrade": "snerni",
+    "downloadApp": "Sider AppFlowy",
+    "approveButton": "Seɣbel",
+    "approveSuccess": "Yettwaseɣbel akken iwata",
+    "approveError": "Aseɣbel ur yeddi ara, ḍmen belli talast n uɣawas n tallunt n umahil ur tettwazger ara",
+    "getRequestInfoError": "Ur nezmir ara ad d-nawi tilɣa n usuter",
+    "memberCount": {
+      "zero": "Ulac imaslaḍen",
+      "one": "1 n umaslaḍ",
+      "many": "{count} n yimaslaḍen",
+      "other": "{count} n yimaslaḍen"
+    },
+    "alreadyProTitle": "Tewwḍeḍ ɣer tlast n uɣawas n tallunt n umahil",
+    "alreadyProMessage": "Suter-asen ad nermsen <email/> akken ad ldin ugar n yimaslaḍen",
+    "repeatApproveError": "Tseɣbleḍ yakan asuter-a",
+    "ensurePlanLimit": "Ḍmen belli talast n uɣawas n tallunt n umahil ur tettwazger ara. Ma tettwazger tlast, <upgrade/> aɣawas n tallunt n umahil neɣ <download/>.",
+    "requestToJoin": "yessuter ad yeddu ɣer",
+    "asMember": "d amaslaḍ"
+  },
+  "upgradePlanModal": {
+    "title": "Ali ɣer Pro",
+    "message": "{name} yewweḍ ɣer tlast n yimaslaḍen baṭel. Ali ɣer uɣawas Pro akken ad tnecdeḍ ugar n yimaslaḍen.",
+    "upgradeSteps": "Amek ara tesnerniḍ aɣawas deg AppFlowy:",
+    "step1": "1. Ddu ɣer Yiɣewwaren",
+    "step2": "2. Sit ɣef 'Aɣawas'",
+    "step3": "3. Fren 'Snifel aɣawas'",
+    "appNote": "Tazmilt: ",
+    "actionButton": "Snerni",
+    "downloadLink": "Sider asnas",
+    "laterButton": "Ticki",
+    "refreshNote": "Seld usnerni yeddan akken iwata, sit <refresh/> akken ad tesremdeḍ timahilin timaynutin.",
+    "refresh": "dagi"
+  },
+  "breadcrumbs": {
+    "label": "Abrid n tunigin"
+  },
+  "time": {
+    "justNow": "Tura kan",
+    "seconds": {
+      "one": "1 n tsint",
+      "other": "{count} n tsinin"
+    },
+    "minutes": {
+      "one": "1 n tesdat",
+      "other": "{count} n tesdatin"
+    },
+    "hours": {
+      "one": "1 n usrag",
+      "other": "{count} n yisragen"
+    },
+    "days": {
+      "one": "1 n wass",
+      "other": "{count} n wussan"
+    },
+    "weeks": {
+      "one": "1 n yimalas",
+      "other": "{count} n yimalasen"
+    },
+    "months": {
+      "one": "1 n wayyur",
+      "other": "{count} n wayyuren"
+    },
+    "years": {
+      "one": "1 n useggas",
+      "other": "{count} n yiseggasen"
+    },
+    "ago": "aya",
+    "yesterday": "Iḍelli",
+    "today": "Ass-a"
+  },
+  "members": {
+    "zero": "Ulac imaslaḍen",
+    "one": "1 n umaslaḍ",
+    "many": "{count} n yimaslaḍen",
+    "other": "{count} n yimaslaḍen"
+  },
+  "tabMenu": {
+    "close": "Mdel",
+    "closeDisabledHint": "Ur tezmireḍ ara ad tmedleḍ iccer yettwarzin, ma ulac aɣilif serreḥ-as deg tazwara",
+    "closeOthers": "Mdel iccaren-nniḍen",
+    "closeOthersHint": "Ayagi ad yemdel akk iccaren ur nettwarzi ara anagar wa",
+    "closeOthersDisabledHint": "Akk iccaren ttwarzin, ulac iccaren ara yettwamedlen",
+    "favorite": "Rnu ɣer yimenyifen",
+    "unfavorite": "Kkes seg yimenyifen",
+    "favoriteDisabledHint": "Tamuɣli-a ur tezmir ara ad tettwarnu ɣer yimenyifen",
+    "pinTab": "Rzi",
+    "unpinTab": "Serreḥ"
+  },
+  "openFileMessage": {
+    "success": "Afaylu yeldi akken iwata",
+    "fileNotFound": "Afaylu ulac-it",
+    "noAppToOpenFile": "Ulac asnas ara yeldin afaylu-a",
+    "permissionDenied": "Ulac tasiragt akken ad yeldi ufaylu-a",
+    "unknownError": "Ur yeddi ara ulday n ufaylu"
+  },
+  "inviteMember": {
+    "requestInviteMembers": "Nced ɣer tallunt n umahil",
+    "inviteFailedMemberLimit": "Tewwḍeḍ ɣer tlast n yimaslaḍen, ma ulac aɣilif ",
+    "upgrade": "snerni aɣawas",
+    "addEmail": "imayl@amedya.com, imayl2@amedya.com...",
+    "requestInvites": "Azen tinubgiwin",
+    "inviteAlready": "Tnecdeḍ yakan imayl-a: {email}",
+    "inviteSuccess": "Tinubga tettwazen akken iwata",
+    "description": "Sekcem imaylen ddaw-a s ticcert gar-asen. Tiɛkwamin qqnent ɣer umḍan n yimaslaḍen.",
+    "emails": "Imayl"
+  },
+  "quickNote": {
+    "label": "Tazmilt taruradt",
+    "quickNotes": "Tizmilin tiruradin",
+    "search": "Nadi deg tzmilin tiruradin",
+    "collapseFullView": "Fneẓ tamuɣli tummidt",
+    "expandFullView": "Semɣer tamuɣli tummidt",
+    "createFailed": "Asnulfu n tzmilt taruradt ur yeddi ara",
+    "quickNotesEmpty": "Ulac tizmilin tiruradin",
+    "emptyNote": "Tazmilt tilemt",
+    "deleteNotePrompt": "Tazmilt yettwafernen ad tettwakkes i lebda. Tetḥeqqeḍ tebɣiḍ ad tt-tekkseḍ?",
+    "addNote": "Tazmilt tamaynut",
+    "noAdditionalText": "Ulac aḍris-nniḍen"
+  },
+  "subscribe": {
+    "upgradePlanTitle": "Semzazal sakin fren aɣawas",
+    "yearly": "Aseggasan",
+    "save": "Segfer {discount}%",
+    "monthly": "Ayyuran",
+    "priceIn": "Azal s ",
+    "free": "Baṭel",
+    "pro": "Pro",
+    "freeDescription": "I yimdanen alamma d 2 n yimaslaḍen akken ad suddsen kullec",
+    "proDescription": "I trebbaɛ timeẓyanin akken ad seferkent isenfaren d tmusni n terbaɛt",
+    "proDuration": {
+      "monthly": "i umaslaḍ deg wayyur\nafru s wayyur",
+      "yearly": "i umaslaḍ deg wayyur\nafru s useggas"
+    },
+    "cancel": "Sider aswir",
+    "changePlan": "Ali ɣer uɣawas Pro",
+    "everythingInFree": "Ayen akk yellan deg Baṭel +",
+    "currentPlan": "Amiran",
+    "freeDuration": "i lebda",
+    "freePoints": {
+      "first": "1 n tallunt n umahil n umedhel alamma d 2 n yimaslaḍen",
+      "second": "Isebtar d yiḥedran war talast",
+      "three": "5 GB n uḥraz",
+      "four": "Anadi amegzu",
+      "five": "20 n tririyin n AI",
+      "six": "Asnas aziraz",
+      "seven": "Amedhel deg wakud ilaw"
+    },
+    "proPoints": {
+      "first": "Aḥraz war talast",
+      "second": "Alamma d 10 n yimaslaḍen n tallunt n umahil",
+      "three": "Tiririyin n AI war talast",
+      "four": "Asali n yifuyla war talast",
+      "five": "Tallunt n yismawen tudmawant"
+    },
+    "cancelPlan": {
+      "title": "Neḥzen mi ara truḥeḍ",
+      "success": "Alteɣ yettwasemmet akken iwata",
+      "description": "Neḥzen mi ara truḥeḍ. Nebɣa ad nsel i tannayt i usnerni n AppFlowy. Ma ulac aɣilif, efk-d cwiṭ n wakud i tririt ɣef kra n yisteqsiyen.",
+      "commonOther": "Ayen-nniḍen",
+      "otherHint": "Aru tiririt dagi",
+      "questionOne": {
+        "question": "D acu i d sebba n usemmet n ulteɣ n AppFlowy Pro?",
+        "answerOne": "Azal ɣlay aṭas",
+        "answerTwo": "Timahilin ur wwḍent ara ɣer wayen yettwarǧan",
+        "answerThree": "Ufiɣ-d tafrant yifen ta",
+        "answerFour": "Ur t-seqdceɣ ara aṭas akken ad yuklal azal-is",
+        "answerFive": "Ugur deg umeẓlu neɣ uguren itikniyen"
+      },
+      "questionTwo": {
+        "question": "Acḥal i yezmer ad talseḍ alteɣ ɣer AppFlowy Pro deg yimal?",
+        "answerOne": "Yezmer lḥal aṭas",
+        "answerTwo": "Yezmer lḥal cwiṭ",
+        "answerThree": "Ur tḥeqqeɣ ara",
+        "answerFour": "Ur cukkeɣ ara",
+        "answerFive": "Ur cukkeɣ ara maḍi"
+      },
+      "questionThree": {
+        "question": "Anta tamahilt n Pro i tesmenyafeḍ ugar deg tallit n ulteɣ?",
+        "answerOne": "Amedhel n waṭas n yiseqdacen",
+        "answerTwo": "Amazray n yileqman ɣef tallit taɣezfant",
+        "answerThree": "Tiririyin n AI war talast",
+        "answerFour": "Adduf ɣer tmudmiwin n AI tidiganin"
+      },
+      "questionFour": {
+        "question": "Amek i tufiḍ tarmit tamatut akked AppFlowy?",
+        "answerOne": "Tgerrez aṭas",
+        "answerTwo": "Telha",
+        "answerThree": "Talemmast",
+        "answerFour": "Ddaw tlemmast",
+        "answerFive": "Ur iyi-teɛǧib ara"
+      }
+    }
+  },
+  "ai": {
+    "contentPolicyViolation": "Asuter-a yettwagdel s tmentilt n ugbur amḥulfu.",
+    "textLimitReachedDescription": "Tallunt n umahil tfuk tiririyin n AI tibaṭliyin. Ali ɣer uɣawas Pro neɣ aɣ amarnu n AI akken ad tawiḍ tiririyin war talast",
+    "imageLimitReachedDescription": "Tseqdceḍ akk amur abaṭli n tugniwin n AI. Ma ulac aɣilif, ali ɣer uɣawas Pro neɣ aɣ amarnu n AI akken ad tawiḍ tiririyin war talast",
+    "limitReachedAction": {
+      "textDescription": "Tallunt n umahil tfuk tiririyin n AI tibaṭliyin. Akken ad tawiḍ ugar n tririyin, ma ulac aɣilif,",
+      "imageDescription": "Tseqdceḍ akk amur abaṭli n tugniwin n AI. Ma ulac aɣilif,",
+      "upgrade": "ali",
+      "toThe": "ɣer",
+      "proPlan": "uɣawas Pro",
+      "orPurchaseAn": "neɣ aɣ",
+      "aiAddon": "amarnu n AI"
+    },
+    "editing": "Aẓrag",
+    "analyzing": "Tasleḍt",
+    "continueWritingEmptyDocumentTitle": "Tuccḍa deg ukemmel n tira",
+    "continueWritingEmptyDocumentDescription": "Nesɛa ugur deg usnerni n ugbur n usemli. Aru tazwart tameẓyant sakin ad nkemmel seg din!",
+    "more": "Ugar",
+    "customPrompt": {
+      "browsePrompts": "Snirem ineftaɣen",
+      "usePrompt": "Seqdec aneftaɣ",
+      "featured": "Yufraren",
+      "custom": "Udmawan",
+      "customPrompt": "Ineftaɣen udmawanen",
+      "databasePrompts": "Sali ineftaɣen seg taffa n yisefka tudmawant",
+      "selectDatabase": "Fren taffa n yisefka",
+      "promptDatabase": "Taffa n yisefka n yineftaɣen",
+      "configureDatabase": "Swel taffa n yisefka",
+      "title": "Azwel",
+      "content": "Agbur",
+      "example": "Amedya",
+      "category": "Taggayt",
+      "selectField": "Fren urti",
+      "loading": "Asali",
+      "invalidDatabase": "Taffa n yisefka tarameɣtut",
+      "invalidDatabaseHelp": "Ḍmen belli taffa n yisefka tesɛa ma drus snat n tɣerwan n uḍris:\n ◦ Yiwet i yisem n uneftaɣ\n ◦ Yiwet i ugbur n uneftaɣ\nTzemreḍ daɣen ad ternuḍ tiɣerwan n umedya d taggayt n uneftaɣ ma tebɣiḍ.",
+      "noResults": "Ulac aneftaɣ yettwafen",
+      "all": "Akk",
+      "development": "Asnefli",
+      "writing": "Tira",
+      "healthAndFitness": "Tazmert d waddal",
+      "business": "Iweẓla",
+      "marketing": "Marketing",
+      "travel": "Asikel",
+      "others": "Ayen-nniḍen",
+      "prompt": "Aneftaɣ",
+      "promptExample": "Amedya n uneftaɣ",
+      "sampleOutput": "Amedya n ugmuḍ",
+      "contentSeo": "Agbur/SEO",
+      "emailMarketing": "Marketing s yimayl",
+      "paidAds": "Adellel s ufru",
+      "prCommunication": "PR/Taɣwalt",
+      "recruiting": "Asemres",
+      "sales": "Aznuzu",
+      "socialMedia": "Izeḍwa inmettiyen",
+      "strategy": "Tasuddest",
+      "caseStudies": "Tizrawin n tegnit",
+      "salesCopy": "Aḍris n uznuzu",
+      "education": "Asegmi",
+      "work": "Amahil",
+      "podcastProduction": "Afares n upudkast",
+      "copyWriting": "Tira n udellel",
+      "customerSuccess": "Amures n yimsaɣen"
+    }
+  },
+  "autoUpdate": {
+    "criticalUpdateTitle": "Amucceḍ yettwasra akken ad tkemmleḍ",
+    "criticalUpdateDescription": "Nga-d iselhuyen akken ad nesnerni tarmit n useqdec! Ma ulac aɣilif, mucceḍ seg {currentVersion} ɣer {newVersion} akken ad tkemmleḍ aseqdec n usnas.",
+    "criticalUpdateButton": "Mucceḍ",
+    "bannerUpdateTitle": "Lqem amaynut yewjed!",
+    "bannerUpdateDescription": "Awi-d timahilin d yiseɣtiyen ineggura. Sit ɣef \"Mucceḍ\" akken ad tesbeddeḍ tura",
+    "bannerUpdateButton": "Mucceḍ",
+    "settingsUpdateTitle": "Lqem amaynut ({newVersion}) yewjed!",
+    "settingsUpdateDescription": "Lqem amiran: {currentVersion} (Lqem unṣib) → {newVersion}",
+    "settingsUpdateButton": "Mucceḍ",
+    "settingsUpdateWhatsNew": "D acu i d amaynut"
+  },
+  "lockPage": {
+    "lockPage": "Yettusekkweṛ",
+    "reLockPage": "Ales asekkweṛ",
+    "lockTooltip": "Asebter yettusekkweṛ akken ad yettwagdel uẓrag s tuccḍa. Sit akken ad tekkseḍ asekkweṛ.",
+    "pageLockedToast": "Asebter yettusekkweṛ. Aẓrag yensa alamma as-yekkes yiwen asekkweṛ.",
+    "lockedOperationTooltip": "Asebter yettusekkweṛ akken ad yettwagdel uẓrag s tuccḍa."
+  },
+  "suggestion": {
+    "accept": "Qbel",
+    "keep": "Eǧǧ",
+    "discard": "Anef",
+    "close": "Mdel",
+    "tryAgain": "Ɛreḍ tikkelt-nniḍen",
+    "rewrite": "Ales tira",
+    "insertBelow": "Ger ddaw-as"
+  },
+  "shareTab": {
+    "accessLevel": {
+      "view": "Tamuɣli",
+      "comment": "Awennit",
+      "edit": "Aẓrag",
+      "fullAccess": "Adduf ummid"
+    },
+    "inviteByEmail": "Nced s yimayl",
+    "invite": "Nced",
+    "anyoneAtWorkspace": "Yal yiwen deg {workspace}",
+    "anyoneInGroupWithLinkCanEdit": "Yal yiwen deg ugraw-a yesɛan aseɣwen yezmer ad yeẓreg",
+    "copyLink": "Nɣel aseɣwen",
+    "copiedLinkToClipboard": "Aseɣwen yettwanɣel ɣer ufus-tira",
+    "removeAccess": "Kkes adduf",
+    "turnIntoMember": "Err d amaslaḍ",
+    "you": "(Nekk)",
+    "guest": "Inebgi",
+    "onlyFullAccessCanInvite": "Ala aseqdac yesɛan adduf ummid i izemren ad yenced wiyaḍ",
+    "invitationSent": "Tinubga tettwazen",
+    "emailAlreadyInList": "Imayl yella yakan deg tebdart",
+    "upgradeToProToInviteGuests": "Ma ulac aɣilif, ali ɣer uɣawas Pro akken ad tnecdeḍ ugar n yinebgiwen",
+    "maxGuestsReached": "Tewwḍeḍ ɣer umḍan afellay n yinebgiwen",
+    "removedGuestSuccessfully": "Inebgi yettwakkes akken iwata",
+    "updatedAccessLevelSuccessfully": "Aswir n wadduf yettwamucceḍ akken iwata",
+    "turnedIntoMemberSuccessfully": "Yuɣal d amaslaḍ akken iwata",
+    "peopleAboveCanAccessWithLink": "Imdanen n ufella zemren ad kecmen s useɣwen",
+    "cantMakeChanges": "Ur yezmir ara ad yeg ibeddilen",
+    "canMakeAnyChanges": "Yezmer ad yeg akk ibeddilen",
+    "generalAccess": "Adduf amatu",
+    "peopleWithAccess": "Imdanen yesɛan adduf",
+    "peopleAboveCanAccessWithTheLink": "Imdanen n ufella zemren ad kecmen s useɣwen",
+    "upgrade": "Snerni",
+    "toProPlanToInviteGuests": " ɣer uɣawas Pro akken ad tnecdeḍ inebgiwen ɣer usebter-a",
+    "upgradeToInviteGuest": {
+      "title": {
+        "owner": "Ali akken ad tnecdeḍ inebgi",
+        "member": "Ali akken ad tnecdeḍ inebgi",
+        "guest": "Ali akken ad tnecdeḍ inebgi"
+      },
+      "description": {
+        "owner": "Tallunt n umahil tella tura deg uɣawas Baṭel. Ali ɣer uɣawas Pro akken ad tsirgeḍ i yiseqdacen uffiɣen ad kecmen ɣer usebter-a d inebgiwen.",
+        "member": "Kra seg wid yettwanecden llan beṛṛa n tallunt n umahil. Akken ad ten-tnecdeḍ d inebgiwen, ma ulac aɣilif, nermes bab n tallunt n umahil akken ad yali ɣer uɣawas Pro.",
+        "guest": "Kra seg wid yettwanecden llan beṛṛa n tallunt n umahil. Akken ad ten-tnecdeḍ d inebgiwen, ma ulac aɣilif, nermes bab n tallunt n umahil akken ad yali ɣer uɣawas Pro."
+      }
+    }
+  },
+  "shareSection": {
+    "shared": "Yettubḍa yid-i"
+  }
+}
