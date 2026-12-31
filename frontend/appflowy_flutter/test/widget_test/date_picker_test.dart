@@ -178,6 +178,34 @@ void main() {
       );
 
   group('AppFlowy date picker:', () {
+    testWidgets('editing the time preserves a day-first date in en-US',
+        (tester) async {
+      DateTime? submitted;
+      await tester.pumpWidget(
+        WidgetTestApp(
+          child: DateTimeTextField(
+            dateTime: DateTime(2026, 3, 7, 9),
+            includeTime: true,
+            dateFormat: DateFormatPB.DayMonthYear,
+            timeFormat: TimeFormatPB.TwentyFourHour,
+            showHint: false,
+            onSubmitted: (value) => submitted = value,
+          ),
+        ),
+      );
+      await tester.pumpAndSettle();
+      expect(find.text('07/03/2026'), findsOneWidget);
+
+      await tester.enterText(
+        find.byKey(const ValueKey('date_time_text_field_time')),
+        '14:35',
+      );
+      await tester.testTextInput.receiveAction(TextInputAction.done);
+      await tester.pumpAndSettle();
+
+      expect(submitted, DateTime(2026, 3, 7, 14, 35));
+    });
+
     testWidgets('default state', (tester) async {
       await tester.pumpWidget(
         const WidgetTestApp(

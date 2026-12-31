@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../desktop_date_picker.dart';
+import '../utils/parse_time.dart';
 import 'date_picker.dart';
 
 class DateTimeTextField extends StatefulWidget {
@@ -199,16 +200,22 @@ class _DateTimeTextFieldState extends State<DateTimeTextField> {
 
   void onTimeTextFieldSubmitted() {
     // this happens in the middle of a date range selection
-    if (widget.dateTime == null) {
+    final selectedDate = widget.dateTime;
+    if (selectedDate == null) {
       widget.refreshTextController?.refresh();
       statesController.update(WidgetState.error, true);
       return;
     }
-    final adjustedTimeStr =
-        "${dateTextController.text} ${timeTextController.text.trim()}";
-    final dateTime = parseDateTimeStr(adjustedTimeStr);
+    final date = dateTextController.text.trim();
+    final time = timeTextController.text.trim();
+    // Respect pending date edits, but never reinterpret an unchanged date.
+    final dateTime = date == dateFormat.format(selectedDate)
+        ? parseTimeOnDate(selectedDate, time)
+        : parseDateTimeStr('$date $time');
 
-    if (dateTime == null) {
+    if (dateTime == null ||
+        dateTime.isBefore(kFirstDay) ||
+        dateTime.isAfter(kLastDay)) {
       statesController.update(WidgetState.error, true);
       return;
     }
