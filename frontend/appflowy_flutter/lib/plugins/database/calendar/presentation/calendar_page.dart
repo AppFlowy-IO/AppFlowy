@@ -12,6 +12,7 @@ import 'package:appflowy/plugins/database/grid/presentation/layout/sizes.dart';
 import 'package:appflowy/plugins/database/tab_bar/desktop/setting_menu.dart';
 import 'package:appflowy/plugins/database/tab_bar/tab_bar_view.dart';
 import 'package:appflowy/features/workspace/logic/workspace_bloc.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy_backend/protobuf/flowy-database2/protobuf.dart';
 import 'package:appflowy_backend/protobuf/flowy-folder/view.pb.dart';
 import 'package:calendar_view/calendar_view.dart';
@@ -300,7 +301,7 @@ class _CalendarPageState extends State<CalendarPage> {
             child: Row(
               children: [
                 FlowyText.medium(
-                  DateFormat('MMMM y', context.locale.toLanguageTag())
+                  DateFormat('MMMM y', context.locale.toSafeDateFormatLocale())
                       .format(currentMonth),
                 ),
                 if (UniversalPlatform.isMobile) ...[
@@ -350,7 +351,8 @@ class _CalendarPageState extends State<CalendarPage> {
 
   Widget _headerWeekDayBuilder(day) {
     // incoming day starts from Monday, the symbols start from Sunday
-    final symbols = DateFormat.EEEE(context.locale.toLanguageTag()).dateSymbols;
+    final symbols =
+        DateFormat.EEEE(context.locale.toSafeDateFormatLocale()).dateSymbols;
     String weekDayString = symbols.WEEKDAYS[(day + 1) % 7];
 
     if (UniversalPlatform.isMobile) {

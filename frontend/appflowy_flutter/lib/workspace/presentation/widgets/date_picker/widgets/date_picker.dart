@@ -1,3 +1,4 @@
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:easy_localization/easy_localization.dart';
 import 'package:flowy_infra/theme_extension.dart';
 import 'package:flutter/material.dart';
@@ -129,7 +130,7 @@ class _DatePickerState extends State<DatePicker> {
         ),
         calendarBuilders: CalendarBuilders(
           dowBuilder: (context, day) {
-            final locale = context.locale.toLanguageTag();
+            final locale = context.locale.toSafeDateFormatLocale();
             final label = DateFormat.E(locale).format(day);
             return Padding(
               padding: const EdgeInsets.only(bottom: 8.0),

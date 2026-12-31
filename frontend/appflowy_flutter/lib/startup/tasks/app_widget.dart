@@ -4,6 +4,7 @@ import 'package:appflowy/mobile/application/mobile_router.dart';
 import 'package:appflowy/plugins/document/application/document_appearance_cubit.dart';
 import 'package:appflowy/shared/clipboard_state.dart';
 import 'package:appflowy/shared/easy_localiation_service.dart';
+import 'package:appflowy/shared/fallback_localizations_delegate.dart';
 import 'package:appflowy/shared/feature_flags.dart';
 import 'package:appflowy/shared/icon_emoji_picker/icon_picker.dart';
 import 'package:appflowy/startup/startup.dart';
@@ -242,7 +243,12 @@ class _ApplicationWidgetState extends State<ApplicationWidget> {
                     theme: state.lightTheme,
                     darkTheme: state.darkTheme,
                     themeMode: state.themeMode,
-                    localizationsDelegates: context.localizationDelegates,
+                    localizationsDelegates: [
+                      ...context.localizationDelegates,
+                      const FallbackMaterialLocalizationsDelegate(),
+                      const FallbackCupertinoLocalizationsDelegate(),
+                      const FallbackWidgetsLocalizationsDelegate(),
+                    ],
                     supportedLocales: context.supportedLocales,
                     locale: state.locale,
                     routerConfig: routerConfig,

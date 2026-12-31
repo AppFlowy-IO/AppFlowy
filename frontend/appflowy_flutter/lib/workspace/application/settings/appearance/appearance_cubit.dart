@@ -6,6 +6,7 @@ import 'package:appflowy/generated/locale_keys.g.dart';
 import 'package:appflowy/startup/startup.dart';
 import 'package:appflowy/user/application/user_settings_service.dart';
 import 'package:appflowy/util/color_to_hex_string.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:appflowy/workspace/application/appearance_defaults.dart';
 import 'package:appflowy/workspace/application/settings/appearance/base_appearance.dart';
 import 'package:appflowy/workspace/presentation/widgets/dialogs.dart';
@@ -199,10 +200,7 @@ class AppearanceSettingsCubit extends Cubit<AppearanceSettingsState> {
   /// Updates the current locale and notify the listeners the locale was
   /// changed. Fallback to [en] locale if [newLocale] is not supported.
   void setLocale(BuildContext context, Locale newLocale) {
-    if (!context.supportedLocales.contains(newLocale)) {
-      // Log.warn("Unsupported locale: $newLocale, Fallback to locale: en");
-      newLocale = const Locale('en', 'US');
-    }
+    newLocale = newLocale.resolveSupportedLocale(context.supportedLocales);
 
     context.setLocale(newLocale).catchError((e) {
       Log.warn('Catch error in setLocale: $e}');
@@ -422,7 +420,10 @@ class AppearanceSettingsState with _$AppearanceSettingsState {
       textDirection: AppFlowyTextDirection.fromTextDirectionPB(textDirectionPB),
       enableRtlToolbarItems: enableRtlToolbarItems,
       themeMode: _themeModeFromPB(themeModePB),
-      locale: Locale(localePB.languageCode, localePB.countryCode),
+      locale: Locale(
+        localePB.languageCode,
+        localePB.countryCode.isEmpty ? null : localePB.countryCode,
+      ),
       isMenuCollapsed: isMenuCollapsed,
       menuOffset: menuOffset,
       dateFormat: dateFormat,

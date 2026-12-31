@@ -3,6 +3,7 @@ import 'package:appflowy/mobile/presentation/database/mobile_calendar_events_emp
 import 'package:appflowy/plugins/database/application/row/row_cache.dart';
 import 'package:appflowy/plugins/database/calendar/application/calendar_bloc.dart';
 import 'package:appflowy/plugins/database/calendar/presentation/calendar_event_card.dart';
+import 'package:appflowy/util/locale_extension.dart';
 import 'package:calendar_view/calendar_view.dart';
 import 'package:collection/collection.dart';
 import 'package:easy_localization/easy_localization.dart';
@@ -57,7 +58,7 @@ class _MobileCalendarEventsScreenState
         child: const Text('+'),
       ),
       appBar: FlowyAppBar(
-        titleText: DateFormat.yMMMMd(context.locale.toLanguageTag())
+        titleText: DateFormat.yMMMMd(context.locale.toSafeDateFormatLocale())
             .format(widget.date),
       ),
       body: BlocProvider<CalendarBloc>.value(
